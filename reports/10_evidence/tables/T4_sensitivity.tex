@@ -1,0 +1,20 @@
+\begin{table*}[tb]
+\centering
+\small
+\caption{Changing one flight rule at a time}
+\label{tab:refly-T4}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Rule & REFLY & Baseline & Both & Mean flights saved & Mean cost saved \\
+\midrule
+Original & 351 & 151 & 151 & 0.728 (0.620 to 0.833) & 40.04 (34.39 to 45.80) \\
+Paid repeats & 351 & 152 & 152 & 0.737 (0.629 to 0.842) & 40.58 (34.88 to 46.35) \\
+No flight cap & 432 & 431 & 431 & 2.527 (2.422 to 2.633) & 156.61 (151.04 to 162.23) \\
+Lower fee & 351 & 151 & 151 & 0.728 (0.620 to 0.833) & 28.39 (24.23 to 32.65) \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize The baseline is reassign-and-refly. Each row uses the same 432 service events. Each mean and its 95\% interval uses the indicated shared cases. The unlimited condition keeps the one-use catalogue. The lower dispatch fee changes from 20 to 4 units.\end{minipage}
+\end{table*}

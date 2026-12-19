@@ -1,0 +1,20 @@
+\begin{table*}[tb]
+\centering
+\small
+\caption{Charges on all cases and joint completions}
+\label{tab:refly-T6}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Condition & REFLY & Greedy & Reassign & Both with greedy & Cost saved vs greedy \\
+\midrule
+Independent failures & 60.12 & 45.00 & 18.71 & 302 & 0.67 (-0.32 to 1.71) \\
+Shared outage & 60.24 & 45.67 & 18.71 & 305 & 0.92 (-0.11 to 1.96) \\
+Screen & 60.63 & 46.80 & 18.60 & 308 & 0.65 (-0.31 to 1.68) \\
+Second withdrawal & 59.05 & 40.26 & 11.27 & 127 & 1.30 (-0.26 to 3.00) \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Mean charges cover all 432 scheduled cases including failed work. The last column uses greedy minus REFLY only when both recovered. Its descriptive 95\% intervals all include zero.\end{minipage}
+\end{table*}

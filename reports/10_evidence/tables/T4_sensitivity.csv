@@ -1,0 +1,5 @@
+Rule,REFLY,Baseline,Both,Mean flights saved,Mean cost saved
+Original,351,151,151,0.728 (0.620 to 0.833),40.04 (34.39 to 45.80)
+Paid repeats,351,152,152,0.737 (0.629 to 0.842),40.58 (34.88 to 46.35)
+No flight cap,432,431,431,2.527 (2.422 to 2.633),156.61 (151.04 to 162.23)
+Lower fee,351,151,151,0.728 (0.620 to 0.833),28.39 (24.23 to 32.65)

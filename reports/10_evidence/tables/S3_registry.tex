@@ -1,0 +1,20 @@
+\begin{table*}[tb]
+\centering
+\small
+\caption{Exposure to the second withdrawal}
+\label{tab:refly-S3}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Policy & Exposed & Recovered after exposure & Unexposed & Recovered unexposed \\
+\midrule
+REFLY & 372 & 148 & 60 & 15 \\
+Nominal replay & 258 & 44 & 174 & 15 \\
+Reassign-and-refly & 102 & 0 & 330 & 15 \\
+Trip-aware greedy & 321 & 116 & 111 & 15 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Exposure follows the first attempted action and depends on the policy. All 15 shared recoveries with reassign-and-refly required no work. No joint savings estimate is available after actual exposure.\end{minipage}
+\end{table*}

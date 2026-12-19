@@ -1,0 +1,21 @@
+\begin{table*}[tb]
+\centering
+\small
+\caption{Verified recovery plans after a service withdrawal}
+\label{tab:refly-T1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Policy & 0 & 1 & 2 & Plans & Over two & Impossible & Declined & Timeout \\
+\midrule
+REFLY & 133 & 133 & 85 & 351 & 81 & 0 & 0 & 0 \\
+Nominal replay & 52 & 97 & 95 & 244 & 188 & 0 & 0 & 0 \\
+Reassign-and-refly & 25 & 53 & 73 & 151 & 280 & 1 & 0 & 0 \\
+Trip-aware greedy & 133 & 109 & 82 & 324 & 0 & 0 & 108 & 0 \\
+Three-start greedy & 133 & 110 & 81 & 324 & 0 & 0 & 107 & 1 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Each policy had two seconds on the same 432 events. Columns 0 to 2 count new flights. A greedy refusal is a heuristic decision. Timeout means no verified plan arrived. The 133 zero-flight REFLY plans include 25 already valid cases.\end{minipage}
+\end{table*}

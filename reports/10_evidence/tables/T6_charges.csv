@@ -1,0 +1,5 @@
+Condition,REFLY,Greedy,Reassign,Both with greedy,Cost saved vs greedy
+Independent failures,60.12,45.00,18.71,302,0.67 (-0.32 to 1.71)
+Shared outage,60.24,45.67,18.71,305,0.92 (-0.11 to 1.96)
+Screen,60.63,46.80,18.60,308,0.65 (-0.31 to 1.68)
+Second withdrawal,59.05,40.26,11.27,127,1.30 (-0.26 to 3.00)

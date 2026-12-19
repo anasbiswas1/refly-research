@@ -1,0 +1,4 @@
+Policy,Scheduled,No flight,One flight,Two flights,Plans,Over two,Impossible
+REFLY,576,7,70,162,239,335,2
+Nominal replay,576,7,70,162,239,335,2
+Reassign-and-refly,576,5,41,149,195,376,5

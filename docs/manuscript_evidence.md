@@ -1,0 +1,43 @@
+# REFLY manuscript evidence
+
+[Source revision 6cbc33e](https://github.com/anasbiswas1/refly-research/tree/6cbc33e51f2856143086997a8860c584c5089f86) · [Results](../reports/10_evidence/results.md) · [Claim sources](../reports/10_evidence/claims.csv) · [Input checksums](../reports/10_evidence/sources.csv)
+
+The six main tables and five supplementary tables are editable. Include the booktabs and graphicx packages for the LaTeX fragments. Vector figures and PNG previews show the same data. Figures from earlier releases retain their original files.
+
+## Tables
+
+- **T1** Verified recovery plans after a service withdrawal · [CSV](../reports/10_evidence/tables/T1_planners.csv) · [LaTeX](../reports/10_evidence/tables/T1_planners.tex)
+- **T2** Savings on jointly verified service plans · [CSV](../reports/10_evidence/tables/T2_savings.csv) · [LaTeX](../reports/10_evidence/tables/T2_savings.tex)
+- **T3** Planning with identical replay permissions · [CSV](../reports/10_evidence/tables/T3_greedy.csv) · [LaTeX](../reports/10_evidence/tables/T3_greedy.tex)
+- **T4** Changing one flight rule at a time · [CSV](../reports/10_evidence/tables/T4_sensitivity.csv) · [LaTeX](../reports/10_evidence/tables/T4_sensitivity.tex)
+- **T5** Verified simulated recoveries under a two-flight limit · [CSV](../reports/10_evidence/tables/T5_execution.csv) · [LaTeX](../reports/10_evidence/tables/T5_execution.tex)
+- **T6** Charges on all cases and joint completions · [CSV](../reports/10_evidence/tables/T6_charges.csv) · [LaTeX](../reports/10_evidence/tables/T6_charges.tex)
+- **S1** Secondary comparison after a camera withdrawal · [CSV](../reports/10_evidence/tables/S1_camera.csv) · [LaTeX](../reports/10_evidence/tables/S1_camera.tex)
+- **S2** Planning times and proof status · [CSV](../reports/10_evidence/tables/S2_timing.csv) · [LaTeX](../reports/10_evidence/tables/S2_timing.tex)
+- **S3** Exposure to the second withdrawal · [CSV](../reports/10_evidence/tables/S3_registry.csv) · [LaTeX](../reports/10_evidence/tables/S3_registry.tex)
+- **S4** Where the net gain over greedy arose · [CSV](../reports/10_evidence/tables/S4_stages.csv) · [LaTeX](../reports/10_evidence/tables/S4_stages.tex)
+- **S5** Supported plans by access to images and flight allowance · [CSV](../reports/10_evidence/tables/S5_replay.csv) · [LaTeX](../reports/10_evidence/tables/S5_replay.tex)
+
+[View all tables and source links](../reports/10_evidence/tables.md)
+
+## Figures
+
+**Figure 1.** Minimum-flight recovery. Each required panel needs two distinct trusted views. Failure of an exhaustive flight test differs from an interrupted price search. [PDF](../figures/10_evidence/method.pdf) · [PNG](../figures/10_evidence/method.png)
+
+**Figure 2.** Paired service results. Rows show REFLY and columns show reassign-and-refly. Only the upper left three-by-three block contributes to the savings estimates. [PDF](../figures/10_evidence/flight_pairs.pdf) · [PNG](../figures/10_evidence/flight_pairs.png)
+
+**Figure 3.** Service recovery under the original two-flight allowance. All planning cases are synthetic. [PDF](../figures/06_confirmation/service_recovery.pdf) · [PNG](../figures/06_confirmation/service_recovery.png)
+
+**Figure 4.** Variation across planning farms. Shared cases and additional plans answer separate questions. [PDF](../figures/06_confirmation/farm_differences.pdf) · [PNG](../figures/06_confirmation/farm_differences.png)
+
+**Figure 5.** Plans available as the flight limit changes. The curve uses the original farms and the one-use catalogue. [PDF](../figures/09_sensitivity/flight_limits.pdf) · [PNG](../figures/09_sensitivity/flight_limits.png)
+
+**Figure 6.** Paired simulated completions on the separate execution farms. Each condition reuses the same farms. [PDF](../figures/08_execution/completion_gain.pdf) · [PNG](../figures/08_execution/completion_gain.png)
+
+**Figure 7.** Exploratory breakdown of simulated completions by when greedy declined or both policies started. [PDF](../figures/08_execution/greedy_stages.pdf) · [PNG](../figures/08_execution/greedy_stages.png)
+
+## Reading order
+
+Start with the paired flight and cost results. Use the equal-permission greedy comparison to discuss the search algorithm. Report the uncapped analysis alongside the two-flight result. Use the separate execution sample to discuss what happens when actions fail.
+
+Rebuild with notebook 10 after restoring releases 04 through 09. The portable package includes the source tables. Full traces, receipt logs, code and tests are available at the source revision.

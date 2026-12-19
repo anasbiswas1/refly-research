@@ -1,0 +1,20 @@
+\begin{table*}[tb]
+\centering
+\small
+\caption{Where the net gain over greedy arose}
+\label{tab:refly-S4}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Condition & Early refusal gains & Both started & REFLY only & Greedy only & Total net \\
+\midrule
+Independent failures & 43 & 321 & 6 & 3 & 46 \\
+Shared outage & 43 & 321 & 6 & 2 & 47 \\
+Screen & 38 & 324 & 6 & 2 & 42 \\
+Second withdrawal & 7 & 321 & 29 & 4 & 32 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Exploratory breakdown. Early gains count REFLY completions after greedy declined before work. The two exclusive counts are restricted to pairs where both acted. Total net is early gains plus REFLY only minus greedy only.\end{minipage}
+\end{table*}

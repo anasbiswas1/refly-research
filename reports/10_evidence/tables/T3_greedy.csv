@@ -1,0 +1,3 @@
+Comparator,Matched,More flights,Refused,Combined,Equal flights,Mean cost gap
+Trip-aware greedy,324,24,27,51/351,300,0.352
+Three-start greedy,324,23,27,50/351,301,0.330

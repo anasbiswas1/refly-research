@@ -104,3 +104,9 @@ REFLY spent more per scheduled case than greedy in every condition. All four mat
 [Supplementary planning results](../reports/09_sensitivity/summary.md) reuse the service cases from the planning study. With two flights, full-price repeats changed the reassign-and-refly feasible count from 151 to 152. On the original one-use catalogue without a cap, REFLY supported 432 cases against 431. It saved 1,089 flights across 431 common cases.
 
 The two-flight limit matters for the number of feasible plans. Savings in flight count persisted when it was removed. The comparison changes access to replay. It does not identify an algorithmic gain over greedy. The original timed findings remain unchanged.
+
+## Evidence for the manuscript
+
+<!-- manuscript-evidence-6cbc33e51f2856143086997a8860c584c5089f86 -->
+
+[Tables, figures and claims](manuscript_evidence.md) use the existing study releases. Keep the 151 paired savings cases separate from the 200 additional plans. Compare search quality against greedy with the same replay rights. Report the change under an unlimited budget and the higher execution charges alongside the completion gains. No new study cases were added.

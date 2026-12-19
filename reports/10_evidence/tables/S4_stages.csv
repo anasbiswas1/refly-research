@@ -1,0 +1,5 @@
+Condition,Early refusal gains,Both started,REFLY only,Greedy only,Total net
+Independent failures,43,321,6,3,46
+Shared outage,43,321,6,2,47
+Screen,38,324,6,2,42
+Second withdrawal,7,321,29,4,32

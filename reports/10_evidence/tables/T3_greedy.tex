@@ -1,0 +1,18 @@
+\begin{table*}[tb]
+\centering
+\small
+\caption{Planning with identical replay permissions}
+\label{tab:refly-T3}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Comparator & Matched & More flights & Refused & Combined & Equal flights & Mean cost gap \\
+\midrule
+Trip-aware greedy & 324 & 24 & 27 & 51/351 & 300 & 0.352 \\
+Three-start greedy & 324 & 23 & 27 & 50/351 & 301 & 0.330 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Count a longer plan or a refusal only among 351 verified REFLY plans. The cost gap uses only equal-flight pairs. The three-start timeout fell outside these 351 cases.\end{minipage}
+\end{table*}

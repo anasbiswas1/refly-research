@@ -1,0 +1,5 @@
+Condition,REFLY,Nominal,Reassign,Greedy,Gain vs greedy per 100
+Independent failures,351,229,103,305,10.65 (6.94 to 14.58)
+Shared outage,354,235,103,307,10.88 (6.94 to 14.81)
+Screen,352,229,99,310,9.72 (6.48 to 13.43)
+Second withdrawal,163,59,15,131,7.41 (4.63 to 10.19)

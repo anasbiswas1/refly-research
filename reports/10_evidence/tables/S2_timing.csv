@@ -1,0 +1,7 @@
+Loss,Method,Plans,Proofs,Censored,First,Proof,Capped,P90
+Service,REFLY,351,431,1,47.06,55.97,56.53,155.00
+Service,Row scan,351,431,1,48.34,58.86,59.18,155.24
+Service,Binary model,286,350,82,253.04,354.00,552.10,2000.00
+Camera,REFLY,239,576,0,21.83,44.84,45.12,94.11
+Camera,Row scan,239,576,0,22.09,44.51,44.78,89.37
+Camera,Binary model,239,576,0,194.18,221.97,222.04,417.77

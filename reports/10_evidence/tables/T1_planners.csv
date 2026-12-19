@@ -1,0 +1,6 @@
+Policy,0,1,2,Plans,Over two,Impossible,Declined,Timeout
+REFLY,133,133,85,351,81,0,0,0
+Nominal replay,52,97,95,244,188,0,0,0
+Reassign-and-refly,25,53,73,151,280,1,0,0
+Trip-aware greedy,133,109,82,324,0,0,108,0
+Three-start greedy,133,110,81,324,0,0,107,1
