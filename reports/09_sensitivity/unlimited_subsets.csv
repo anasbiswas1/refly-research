@@ -1,0 +1,4 @@
+subset,scheduled,a_feasible,other_feasible,both,a_only,other_only,neither,net,fewer,equal,tie,higher_cost,lower_cost,matched_a_flights,matched_other_flights,matched_a_cost100,matched_other_cost100,saved_flights,saved100,extra_per_100,mean_flights_saved,mean_cost_saved
+REFLY only within two,200,200,199,199,1,0,0,1,199,0,0,0,199,214,959,1468388,6001430,745,4533042,0.5,3.74371859296,227.791055276
+Both within two,151,151,151,151,0,0,0,0,86,65,52,0,99,89,199,464811,1069435,110,604624,0,0.728476821192,40.0413245033
+Neither within two,81,81,81,81,0,0,0,0,72,9,2,0,79,310,544,1963442,3575722,234,1612280,0,2.88888888889,199.04691358

@@ -1,0 +1,27 @@
+{
+  "key": "9568b247784160a20100f505776fe4fbf2d5dba2dadc5635022fe92cbacb8bcf",
+  "design": {
+    "commit08": "9f57d89dff87a03843c02f7cdf0c01f7c3fb7c69",
+    "release08": "905988a8a5ea1c947ff5b05c5b77fa27acc790a9616f4b0a531a2d6b4ccb6fe7",
+    "release05": "775865f924f72060e248c1636b0cf6e2ddc1891359fcdb932cbbbf805f34aac0",
+    "code": {
+      "src/sensitivity.py": "c3c4efad1acacb3d35c3e75461d5ecc248408ed95a4b840c85ccf24d319556f5",
+      "src/sensitivity_engine.py": "31628ef79162f7a9c11badb9ac1357382d994db83b36ad30355e9d635ac48615",
+      "docs/sensitivity_09.md": "f555c61967d45d59375ac929c9b6af4c7b4fa5f38f9647b43856700da7996d6c"
+    },
+    "farms": 144,
+    "sources": [
+      "P0",
+      "P1",
+      "P2"
+    ],
+    "cap": 2,
+    "fees": [
+      4.0,
+      20.0
+    ],
+    "seconds_per_solve": 30,
+    "draws": 10000,
+    "seed": 72931
+  }
+}

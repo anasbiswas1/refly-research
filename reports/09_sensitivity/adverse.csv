@@ -1,0 +1,2 @@
+scenario,farm,stratum,source,affected,copies_used,a_status,a_feasible,a_flights,a_cost100,other_status,other_feasible,other_flights,other_cost100,scheduled,both,a_only,other_only,neither,net,saved_flights,saved100,fewer,equal,tie,higher_cost,lower_cost
+lower_fee,1,0,P2,True,,optimal,1,1,4778,optimal,1,2,3676,1,1,0,0,0,0,1,-1102,1,0,0,1,0

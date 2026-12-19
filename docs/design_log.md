@@ -96,3 +96,11 @@ These results remain separate from the two-second planning experiment. The share
 [Tables and paired examples](../reports/08_execution/summary.md) reproduce the 48-farm simulation and add an exploratory breakdown by first action. Under independent failures, REFLY completed 46 more cases than greedy. In 43 of those net gains greedy declined before attempting work. In the second-withdrawal scenario the net difference after both acted was 25.
 
 REFLY spent more per scheduled case than greedy in every condition. All four matched cost intervals against greedy include zero. After actual exposure to the second loss, reassign-and-refly completed no cases, so no shared savings estimate exists there. The execution study stays separate from the primary planning results.
+
+## Sensitivity to the flight rules
+
+<!-- sensitivity-9568b247784160a20100f505776fe4fbf2d5dba2dadc5635022fe92cbacb8bcf -->
+
+[Supplementary planning results](../reports/09_sensitivity/summary.md) reuse the service cases from the planning study. With two flights, full-price repeats changed the reassign-and-refly feasible count from 151 to 152. On the original one-use catalogue without a cap, REFLY supported 432 cases against 431. It saved 1,089 flights across 431 common cases.
+
+The two-flight limit matters for the number of feasible plans. Savings in flight count persisted when it was removed. The comparison changes access to replay. It does not identify an algorithmic gain over greedy. The original timed findings remain unchanged.
