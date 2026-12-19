@@ -1,0 +1,9 @@
+cause,policy,comparator,events,matched,policy_only,comparator_only,neither,mean_flights,mean_comparator_flights,mean_flights_saved,sum_flights_saved,mean_cost,mean_comparator_cost,mean_cost_saved,sum_cost_saved,fewer,more,cheaper,costlier,scope,mean_extra_budgets,sum_extra_budgets,farms_with_gain,unresolved_events
+camera,a,c,32,31,0,0,1,2,2.322580645,0.3225806452,10,103.6090323,118.8512903,15.24225806,472.51,9,0,20,0,dispatch limit removed,,,,0
+camera,b,c,32,31,0,0,1,2,2.322580645,0.3225806452,10,103.6090323,118.8512903,15.24225806,472.51,9,0,20,0,dispatch limit removed,,,,0
+camera,a,b,32,31,0,0,1,2,2,0,0,103.6090323,103.6090323,0,0,0,0,0,0,dispatch limit removed,,,,0
+service,a,c,24,23,1,0,0,0.9565217391,2.608695652,1.652173913,38,53.82043478,143.2608696,89.44043478,2057.13,17,0,18,0,dispatch limit removed,,,,0
+service,b,c,24,23,1,0,0,1.565217391,2.608695652,1.043478261,24,86.97913043,143.2608696,56.28173913,1294.48,12,0,15,0,dispatch limit removed,,,,0
+service,a,b,24,24,0,0,0,0.9166666667,1.5,0.5833333333,14,52.41125,84.18833333,31.77708333,762.65,10,0,13,0,dispatch limit removed,,,,0
+camera,a,repeat,32,18,6,0,8,1.555555556,1.722222222,0.1666666667,3,79.49166667,92.96722222,13.47555556,242.56,3,0,12,0,two flights with repeat routes,0.28125,9,4,0
+service,a,repeat,24,10,13,0,1,0.7,1.2,0.5,5,35.745,59.741,23.996,239.96,4,0,5,0,two flights with repeat routes,1.333333333,32,7,0

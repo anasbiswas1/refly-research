@@ -1,0 +1,9 @@
+cause,policy,label,n,zero,one,two,above_two_proved,impossible,greedy_refusal,above_two_in_separate_run,no_plan,solved,mean_flights_solved,mean_cost_solved,total_cost_solved
+camera,a,Proposed,32,1,6,17,7,1,0,7,8,24,1.666666667,87.67041667,2104.09
+camera,b,No historic reprocessing,32,1,6,17,7,1,0,7,8,24,1.666666667,87.67041667,2104.09
+camera,c,Reassign-and-refly,32,0,5,13,13,1,0,13,14,18,1.722222222,93.00166667,1674.03
+camera,d,Trip-aware greedy,32,1,5,10,0,1,15,15,16,16,1.5625,77.379375,1238.07
+service,a,Proposed,24,10,7,6,1,0,0,1,1,23,0.8260869565,45.57695652,1048.27
+service,b,No historic reprocessing,24,6,5,9,4,0,0,4,4,20,1.15,66.164,1323.28
+service,c,Reassign-and-refly,24,3,2,5,13,1,0,13,14,10,1.2,59.837,598.37
+service,d,Trip-aware greedy,24,10,6,5,0,0,3,3,3,21,0.7619047619,40.0152381,840.32

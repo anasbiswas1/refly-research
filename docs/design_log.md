@@ -30,3 +30,11 @@ Decisions.
    115 and 13 at two flights).
 4. Notebook 02 runs the four policies on the 8 development farms. If the saving comes mainly from service
    withdrawals, the paper is built on service revocation. Plan v3 follows notebook 02 and has no calendar.
+
+## Amendment 1 · Recovery after processing-service revocation
+
+Notebook 01 reproduced eight farms and the exhaustive checks. Notebook 02 used 56 withdrawals on those same development farms. These records guide the design only.
+
+With two flights allowed, REFLY solved 23 of 24 service withdrawals, compared with 20 without historic replay, 10 for refly and 21 for greedy. Over the 10 shared REFLY and refly successes, mean savings were 0.500 flights and 24.092 cost units. The 13 additional repairs are separate. Camera savings were 0.167 flights and 13.510 units on 18 shared successes. Service gains in feasible budgets appeared on 7 farms.
+
+Focus on service revocation. Greedy missed two solvable service cases and took an extra flight once. Most of the refly contrast reflects access to replay. Keep greedy as the main rival, camera loss as a secondary comparison and timing as a secondary outcome. Allowing full-price repeat routes kept the flight comparison unchanged. The separate unlimited-dispatch sensitivity saved 38 flights on 23 shared service cases. Use new farms for the timing pilot. See plan_v3.md and timing_pilot.md.
