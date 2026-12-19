@@ -1,0 +1,18 @@
+{
+  "execution": "0dcc6a64ca8bd34b1844f87f6d840eb68c72796c18232b0ff43d94caa0e755ad",
+  "files": {
+    "reports/08_execution/resources.csv": "0c63404e1473ec8f6a7feb42cfb058aab4224b2bed25d2510365123e142cb966",
+    "reports/08_execution/cost_by_outcome.csv": "9ffd8a47ec16a7ff4f3b64df90c987d07c20a5ab5548528bdd70f0ab7fc43aa9",
+    "reports/08_execution/paired_cases.csv": "6a0b2a2a7d4ef2f8c053a96fa5a59824065c324e9ff308a06b7b834548c2405c",
+    "reports/08_execution/start_groups.csv": "91a35871bdb1201e4afe7a1edf086b359650b1545a3be555a5ff08a5a06b0df7",
+    "reports/08_execution/greedy_stages.csv": "0d0a7ebf798ff9e860f44dc6f5aa5e5afa9b7e65184d363230e6f9adcdbda2a5",
+    "reports/08_execution/examples.csv": "e1b05bb320ec6ce7c8a3a1a18b19a79f056d7102772c8ea5b4302671d8982c23",
+    "reports/08_execution/example_steps.csv": "5cdb04dcb01509df9833b4bcd86ac0548a1fbd21b68aa18edc9324c8bbf16ec8",
+    "reports/08_execution/summary.md": "d16200bf98cfd966005500c901926f98b2b1abd24ac654cc393865349f3a63d1",
+    "figures/08_execution/completion_gain.png": "2f54ed9d261dc32fa5167607f1d04f4f2028ef631b96d22c23dddd273b21b5c5",
+    "figures/08_execution/completion_gain.pdf": "c0503ba5670567d5330c9f2f9626e27caa30804d556d4ae345cbf32ade78f048",
+    "figures/08_execution/greedy_stages.png": "fd5226df922437f10a55df715331866b63a2b28d9ceb925991987e00b010bbe9",
+    "figures/08_execution/greedy_stages.pdf": "4bb376d15788fc585ee7cb37c845a8aaacfc1bb365d7d07178bea6b3a291c455"
+  },
+  "id": "905988a8a5ea1c947ff5b05c5b77fa27acc790a9616f4b0a531a2d6b4ccb6fe7"
+}

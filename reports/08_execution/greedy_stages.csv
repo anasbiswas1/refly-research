@@ -1,0 +1,5 @@
+scenario,n,net,greedy_declined_before_work,completed_after_initial_refusal,both_started,started_a_only,started_d_only,after_both_started,same_first,same_first_a_only,same_first_d_only,same_first_immediate_refusal
+independent,432,46,51,43,321,6,3,3,279,4,2,0
+outage,432,47,51,43,321,6,2,4,279,3,1,0
+occluder,432,42,48,38,324,6,2,4,285,4,2,0
+registry,432,32,51,7,321,29,4,25,279,26,1,16

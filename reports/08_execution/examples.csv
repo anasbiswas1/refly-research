@@ -1,0 +1,7 @@
+rule,eligible,uid,method,status,start_missing,first_missing,end_missing,withdrawn,flights,failed_flights,processing,cost100
+second_loss_same_start,26,02_P2_0_registry_a,a,complete,14,34,0,P2 P1,2,0,7,10483
+second_loss_same_start,26,02_P2_0_registry_d,d,greedy_refusal,14,34,34,P2 P1,0,0,1,100
+failed_flight_greedy_wins,3,42_P1_2_independent_a,a,over_budget,3,3,2,P1,2,1,2,11228
+failed_flight_greedy_wins,3,42_P1_2_independent_d,d,complete,3,2,0,P1,2,0,3,11239
+tie_after_work,183,07_P0_0_independent_a,a,complete,3,0,0,P0,0,0,1,100
+tie_after_work,183,07_P0_0_independent_d,d,complete,3,0,0,P0,0,0,1,100

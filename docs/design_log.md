@@ -88,3 +88,11 @@ The [execution protocol](execution_07.md) uses 48 separate synthetic farms. Acro
 [Execution results](../reports/07_execution/summary.md) · [Manifest](../reports/07_execution/manifest.json) · [Paired estimates](../reports/07_execution/estimates.csv)
 
 These results remain separate from the two-second planning experiment. The shared outage, screen and second revocation are modelling choices for this stress study.
+
+## Comparing recovery after attempted work
+
+<!-- execution-tables-0dcc6a64ca8bd34b1844f87f6d840eb68c72796c18232b0ff43d94caa0e755ad -->
+
+[Tables and paired examples](../reports/08_execution/summary.md) reproduce the 48-farm simulation and add an exploratory breakdown by first action. Under independent failures, REFLY completed 46 more cases than greedy. In 43 of those net gains greedy declined before attempting work. In the second-withdrawal scenario the net difference after both acted was 25.
+
+REFLY spent more per scheduled case than greedy in every condition. All four matched cost intervals against greedy include zero. After actual exposure to the second loss, reassign-and-refly completed no cases, so no shared savings estimate exists there. The execution study stays separate from the primary planning results.
