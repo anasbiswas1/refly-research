@@ -1,0 +1,3 @@
+uid,farm,source,cause,method,start_failed,status,censored,refusal_reason,flights,cost100,lower100,upper100,first_s,proof_s,capped_s
+128_P1_scan_0,128,P1,service,scan,False,verified,True,,2.0,17843.0,13843.0,17843.0,0.29018801200027156,,2.0
+128_P1_a_0,128,P1,service,a,False,verified,True,,2.0,17843.0,13843.0,17843.0,0.2136077169998316,,2.0

@@ -1,0 +1,16 @@
+{
+  "contract": "3ebfcc051e74ef1b8cfd5945762ba4c5161eaeee199f7499f4aec34f0add4223",
+  "freeze": "55f95d128ef75212435a1a6f54a7a4b42bca0f82d4ecaab537c21ffb9f6824f5",
+  "calls": 7056,
+  "invalid_farms": 0,
+  "timeouts": 85,
+  "claims": {
+    "joint_verified_savings": true,
+    "joint_proved_subset_savings": true
+  },
+  "sessions": 1,
+  "hosts": 1,
+  "started_utc": "2026-12-19T17:48:13.802802+00:00",
+  "last_record_utc": "2026-12-19T18:10:03.501009+00:00",
+  "charged_worker_seconds": 1021.6715073579849
+}
