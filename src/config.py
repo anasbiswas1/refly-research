@@ -166,3 +166,41 @@ P3B_PRICE_TRIALS = 256
 P3B_PRICE_SEED = 11383
 P3B_REGRESSION = ((18,"P2","b"), (24,"P1","a"), (25,"P1","a"),
                   (27,"P1","a"), (28,"P0","a"), (30,"P2","a"))
+
+# Notebook 04. The prior config bytes above belong to the 03b measurement contract.
+P4_PILOT_COMMIT = "72c6a4d2b3566b4158028128de59d464a823f377"
+P4_PILOT_ID = "16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e"
+P4_PREVIOUS_ID = "cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc"
+P4_PILOT = P3B_REPORTS / P4_PILOT_ID
+P4_CHECKSUM = "138c2eff718008613fc67ae26c538fd6d81440808ef247a806fbe3751ed11acd"
+P4_REFERENCES = {
+    V3_PLAN: "4e1b5d9d1da211903616bc949ce88c5705cf04dffa86784a5c9bae81bdc49e63",
+    PILOT_PLAN: "c8f09b86ca144e0b599cbf9d434782d552e7f2f60263de61eb230a9acd3a2ea5"}
+P4_CONFIG_BYTES = 7683
+P4_DIR = REPORTS / "04_freeze"
+P4_LOCK = P4_DIR / "freeze.json"
+P4_ORDER = P4_DIR / "order.csv"
+P4_GATES = P4_DIR / "pilot_gates.csv"
+P4_PRECISION = P4_DIR / "pilot_precision.csv"
+P4_PROTOCOL = DOCS / "freeze_04.md"
+P4_TEST = "test_study_freeze.py"
+P4_SOURCES = SERVICES + CAMERAS
+P4_METHODS = P3_METHODS
+P4_MODULES = P3B_MODULES + ("retry_regression", "retry_report", "study_design",
+                           "study_analysis", "study_freeze")
+P4_STRATA = tuple((n, r, a) for n in P3_LAYOUTS for r in CFG["retention"]
+                  for a in CFG["concentration"])
+P4_N, P4_SECONDS = 144, 2
+P4_PER = P4_N // len(P4_STRATA)
+P4_ORDER_KEY = "order"
+P4_ALPHA = 0.025
+P4_NULL = 0.0
+P4_ROUND_TOL = 1e-8
+P4_STRESS_N = 48
+P4_STRESS_REPLICATES = 3
+P4_TRIP_SUCCESS, P4_PROCESS_SUCCESS = 0.85, 0.90
+P5_DATA = DATA / "05_confirmation"
+P5_REPORTS = REPORTS / "05_confirmation"
+P5_MANIFEST = P5_REPORTS / "manifest.json"
+P5_ENGINE = SRC / "confirmation_engine.py"
+P5_TEST = "test_confirmation.py"

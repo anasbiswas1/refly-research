@@ -56,3 +56,15 @@ The earlier Colab pilot stopped on HOLD with 91 of 96 service proofs and 43 of 4
 PROVISIONAL. Deadline in seconds — 2. Provisional farms — 144. Pilot namespace — refly3-time-r2. Confirmation and stress namespaces remain reserved. No confirmation cases opened.
 
 [Decision, proof rules and exclusions](03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e.md) · [Order, streams and code digests](../reports/03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e/manifest.json) · [Precision estimates](../reports/03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e/precision.csv).
+
+## Confirmation design · 2026-12-19T17:32:52+00:00
+
+<!-- freeze-55f95d128ef75212435a1a6f54a7a4b42bca0f82d4ecaab537c21ffb9f6824f5 -->
+
+The Colab retry at `72c6a4d` passed the earlier proof rules. The original HOLD remains in the record. The three gated methods each proved 96 of 96 service decisions at two seconds. The binary model proved 71 at that deadline. All 128 events agreed with both references by 30 seconds. These are pilot results.
+
+Freeze 144 new farms, 2 seconds per method, 7,056 calls and the paired farm analysis. Rotate the seven methods across both farm and source. Keep confirmation in `refly3-test` and stress in `refly3-stress`. No held-out outcomes were used here.
+
+[Protocol and exclusions](freeze_04.md) · [Order and source hashes](../reports/04_freeze/freeze.json) · [Analysis](../src/study_analysis.py)
+
+Freeze ID `55f95d128ef75212435a1a6f54a7a4b42bca0f82d4ecaab537c21ffb9f6824f5`

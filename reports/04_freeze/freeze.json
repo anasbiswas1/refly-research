@@ -1,0 +1,164 @@
+{
+  "id": "55f95d128ef75212435a1a6f54a7a4b42bca0f82d4ecaab537c21ffb9f6824f5",
+  "record": {
+    "alpha": 0.025,
+    "analysis": "study_analysis.analyse",
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 72931,
+    "calls": 7056,
+    "camera_events": 576,
+    "comparator": "c",
+    "deadline_s": 2,
+    "excluded_namespaces": [
+      "refly-v2-calibration-only",
+      "refly3-time",
+      "refly3-time-r2",
+      "refly3-fixture"
+    ],
+    "farms": 144,
+    "greedy": "d",
+    "hashes": {
+      "docs/freeze_04.md": "17c02dda6ebf0d1fc203398979bec1b4199f9274911461fb7c94f359c6f62777",
+      "docs/plan_v3.md": "4e1b5d9d1da211903616bc949ce88c5705cf04dffa86784a5c9bae81bdc49e63",
+      "docs/timing_pilot.md": "c8f09b86ca144e0b599cbf9d434782d552e7f2f60263de61eb230a9acd3a2ea5",
+      "reports/03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e/checksums.json": "138c2eff718008613fc67ae26c538fd6d81440808ef247a806fbe3751ed11acd",
+      "reports/03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e/decision.json": "a778a314a85a32b20549357489e32a77edc47264e1cbb54de584a3db1a6d4c3a",
+      "reports/04_freeze/order.csv": "9caa8cc36f58fa9f2886a9d93352601637665d9039d59f609514f2a9f06eb859",
+      "reports/04_freeze/pilot_gates.csv": "0ce6a3d6a959821052c08499a9ff85d687503ca2a2184de4ff0c380dedb13b6e",
+      "reports/04_freeze/pilot_precision.csv": "a3a0d4da04491664acb0b01028c5a406acd8e224d0da1fb225d75f4cf19bf57a",
+      "src/agent.py": "3607a43390ff1c1ffd9c9a10d454810348ad93a11451a5b674700ec068809e9f",
+      "src/baselines.py": "2b5d761cf0d71d0d292025a9715ed6a34f3cc64f9cd7ba9ef6f5793ca77fc45b",
+      "src/compile.py": "bdf29238f36c0817d64817bdc5918075d9c323c0c0864acdbfcf7443021e538d",
+      "src/config.py": "a53c737cf2cca5093f467a2c774557915aaa00902564ddd3c056247e61bb2427",
+      "src/exchange.py": "5f63414e7781ff3c59af9df2fec32b77304cc0c0ad46a02e48b40241bc92e7cb",
+      "src/milp.py": "d9f399595a3a9a2b3711003eae21e768440773faf7932fd0c229ba6ec13bd61a",
+      "src/pilot_engine.py": "0a3232f12783184b1815cadd413951f3f7dd6ea1b340dc1e0406f78b85b8016b",
+      "src/pilot_methods.py": "45d14c1ea93dfd817bd71db438de28be6ce5a824bdef8c613ecc981a0e1837a6",
+      "src/pilot_scene.py": "e3a3169271232ade657236b53425e7b6b51218e3fa41f115072a8b206c997a19",
+      "src/repair.py": "5830ede173c79d0ad5b8897dfb36875c4cc639e1e98d5179b301f9e1fd8dc95d",
+      "src/retry_engine.py": "e251fd91dc9f9b125e1149e791cacdcc9b4805526d37f82a827be6cc41ef1c83",
+      "src/retry_methods.py": "ab68508bbedadcc58ae40c6a573d56fa0a986b41efd01dccc55dcd6fccb905e2",
+      "src/retry_regression.py": "b4429db7b96fb74813e4a57470792afa3f1f8ce3eae69f0031f8876cd1d85458",
+      "src/retry_report.py": "b646954f07a7a44a1b2bae2bc9e4a34deaf2745c242218323205767e7152f004",
+      "src/scene.py": "d005e9f0daeb37f61d7753907a0db9b669bdaf32abb270438bd8d0777ffe9d53",
+      "src/study_analysis.py": "a3174a0a4d5010e08afd5fce786abc1ecadd8cf7d14be8f7fc36cf9adb87dd64",
+      "src/study_design.py": "ad9403c59c0b342fe33b8ec3f00117742bd501c835b609eec70e93811a7adf4c",
+      "src/study_freeze.py": "98eb31672d33daf0c785185c8ac3df91a61dc092160731621b0971172d5bef1f",
+      "src/verify.py": "9c0a6f63e399aab9947d1130f93fb9c1dda33f89ace2ff39444f058f70805bb7",
+      "tests/test_study_freeze.py": "aee7bea795de5c4cf3444b1fed9dcf4e3802f888598f4e77c88fa5927590463a"
+    },
+    "lower_threshold": 0.0,
+    "max_new_flights": 2,
+    "max_undefined": 0.01,
+    "methods": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "multi",
+      "binary",
+      "scan"
+    ],
+    "order": [
+      "scan",
+      "a",
+      "binary",
+      "multi",
+      "c",
+      "d",
+      "b"
+    ],
+    "per_stratum": 18,
+    "pilot": "16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e",
+    "pilot_commit": "72c6a4d2b3566b4158028128de59d464a823f377",
+    "pilot_contract": "e1dd17e7958e89e86048f1cb29ad4458b87f9e4230e7e951d0e0caff67056178",
+    "pilot_platform": {
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "gap": 0,
+      "integrality": 1e-06,
+      "limit": 30,
+      "numpy": "2.4.6",
+      "platform": "x86_64",
+      "python": "3.13.18",
+      "scipy": "1.16.3",
+      "threads": 1
+    },
+    "previous": "cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc",
+    "primary_effects": [
+      "flights",
+      "cost"
+    ],
+    "prior_timed_hours": 0.38708943370751514,
+    "replay_limit_s": 30,
+    "rotation": "(farm + source_index) % 7",
+    "service_events": 432,
+    "sources": [
+      "P0",
+      "P1",
+      "P2",
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "status": "DESIGN_FROZEN",
+    "strata": [
+      [
+        64,
+        0.25,
+        "balanced"
+      ],
+      [
+        64,
+        0.25,
+        "concentrated"
+      ],
+      [
+        64,
+        0.75,
+        "balanced"
+      ],
+      [
+        64,
+        0.75,
+        "concentrated"
+      ],
+      [
+        128,
+        0.25,
+        "balanced"
+      ],
+      [
+        128,
+        0.25,
+        "concentrated"
+      ],
+      [
+        128,
+        0.75,
+        "balanced"
+      ],
+      [
+        128,
+        0.75,
+        "concentrated"
+      ]
+    ],
+    "streams": [
+      "geometry",
+      "archive",
+      "retention",
+      "service",
+      "fees",
+      "blocks",
+      "bands",
+      "order",
+      "outcomes"
+    ],
+    "stress": "refly3-stress",
+    "stress_farms": 48,
+    "test": "refly3-test",
+    "threads": 1,
+    "utc": "2026-12-19T17:32:52+00:00"
+  }
+}
