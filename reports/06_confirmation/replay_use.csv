@@ -1,0 +1,6 @@
+image_source,events,zero_flights,trips,historic_jobs,nominal_jobs,fresh_jobs
+already valid,25,25,0.0,0.0,0.0,0.0
+both,142,40,148.0,506.0,922.0,236.0
+historic only,107,50,74.0,337.0,0.0,111.0
+no replay,25,0,35.0,0.0,0.0,45.0
+nominal only,52,18,46.0,0.0,336.0,67.0

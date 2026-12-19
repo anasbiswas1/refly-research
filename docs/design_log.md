@@ -68,3 +68,13 @@ Freeze 144 new farms, 2 seconds per method, 7,056 calls and the paired farm anal
 [Protocol and exclusions](freeze_04.md) · [Order and source hashes](../reports/04_freeze/freeze.json) · [Analysis](../src/study_analysis.py)
 
 Freeze ID `55f95d128ef75212435a1a6f54a7a4b42bca0f82d4ecaab537c21ffb9f6824f5`
+
+## Confirmation results and table reconstruction
+
+<!-- confirmation-tables-775865f924f72060e248c1636b0cf6e2ddc1891359fcdb932cbbbf805f34aac0 -->
+
+The paired service study found 200 REFLY-only plans and 0 refly-only plans in 432 scheduled withdrawals. Both policies proved prices in 151 shared repairs. Total savings on these repairs were 110 flights and 6,046.24 cost units. Trip-aware greedy used more flights or missed a feasible repair on 51 of 351 REFLY successes.
+
+[Tables and checks](../reports/06_confirmation/summary.md) · [Original measurements](../reports/05_confirmation/summary.md)
+
+Keep fee sensitivity and any later price proof outside the two-second analysis. Check execution with a separate sample.

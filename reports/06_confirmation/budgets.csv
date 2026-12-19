@@ -1,0 +1,7 @@
+cause,max_flights,scheduled,a,b,c,nominal_gain,historic_gain
+camera,0,576,7,7,5,2,0
+camera,1,576,77,77,46,31,0
+camera,2,576,239,239,195,44,0
+service,0,432,133,52,25,27,81
+service,1,432,266,149,78,71,117
+service,2,432,351,244,151,93,107

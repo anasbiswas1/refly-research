@@ -1,0 +1,22 @@
+{
+  "cache_key": "66abbe9a85fc7619685509e5cc61e381c75884f9a0504ae7e354f3791e2a6780",
+  "confirmed": "775865f924f72060e248c1636b0cf6e2ddc1891359fcdb932cbbbf805f34aac0",
+  "files": {
+    "figures/06_confirmation/farm_differences.pdf": "ca84a349f6042cc8ec8279ea4fa570b583129c8485934e37c650a002333fd48d",
+    "figures/06_confirmation/farm_differences.png": "77f218eb7f8322f0b7c89961e80375206d63f203a2a310b2ef692110846633ca",
+    "figures/06_confirmation/service_recovery.pdf": "18e5b28df385e0c00e909082a3c6817010f29631c78f708e7d02b94e57c8ed4d",
+    "figures/06_confirmation/service_recovery.png": "902f18f3ba40c86071750d0d9f7fecf5c0dc95513087fefc36c4c7506881725b",
+    "reports/06_confirmation/budgets.csv": "4150dcf928495dc2090de7e12ae545424fe20921a4bf86e67e526d9d7cf5cdf4",
+    "reports/06_confirmation/examples.csv": "e03b38a4d13fe056f6310f71517ad9a9b80a7395e4e089f895cf6ec4b05d7737",
+    "reports/06_confirmation/fee_sensitivity.csv": "32f7b884771a955ba0bb99a767807ac67882c3b94c9415a104194fc82b4ab03a",
+    "reports/06_confirmation/flight_pairs.csv": "d4b33cf280bfc327a83a6a75c7d1ba1c4fc8fa8b45a604bb4cea45098cf2583d",
+    "reports/06_confirmation/paired_totals.csv": "db339015404a96c1e96f31795175094d58399fcbf4f2ff94b7156ce46b5ac4c7",
+    "reports/06_confirmation/plan_components.csv": "3be2568e7d5413f81b732c18fad74c4263e6e2ac487ab61666dc90e124afe2b1",
+    "reports/06_confirmation/replay_use.csv": "80ce21ae11ee9864f057cbddba0433d5b1cca1ac6a2e11d736aa491a387725cb",
+    "reports/06_confirmation/service_farms.csv": "d36d55ec8152961dc3c3088194911846c9f935e019eac9749935d363730c85a5",
+    "reports/06_confirmation/summary.md": "480fbeffcaf533f25ad386ef295779008fdc4a1d0f2e73dc5e7dd61f6d28863d",
+    "reports/06_confirmation/supplementary_binary.csv": "4020d0fa929cbac20003ac7f674b7d760361f0550a006d98ee5b1f6d1bdea70f",
+    "src/confirmation_replay.py": "2c2e597c24e8bb901cfba3c7a8c7b4ee51953341ac754b76f65cc1736cce9819"
+  },
+  "freeze": "55f95d128ef75212435a1a6f54a7a4b42bca0f82d4ecaab537c21ffb9f6824f5"
+}

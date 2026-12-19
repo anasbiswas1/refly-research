@@ -1,0 +1,78 @@
+cause,right,refly,rival,events
+camera,b,no plan,no plan,337
+camera,b,0,0,7
+camera,b,1,1,70
+camera,b,2,2,162
+camera,c,no plan,no plan,337
+camera,c,0,0,5
+camera,c,0,1,2
+camera,c,1,no plan,5
+camera,c,1,1,39
+camera,c,1,2,26
+camera,c,2,no plan,39
+camera,c,2,2,123
+camera,d,no plan,no plan,337
+camera,d,0,0,7
+camera,d,1,no plan,1
+camera,d,1,1,54
+camera,d,1,2,15
+camera,d,2,no plan,70
+camera,d,2,2,92
+camera,multi,no plan,no plan,337
+camera,multi,0,0,7
+camera,multi,1,no plan,1
+camera,multi,1,1,60
+camera,multi,1,2,9
+camera,multi,2,no plan,68
+camera,multi,2,2,94
+camera,binary,no plan,no plan,337
+camera,binary,0,0,7
+camera,binary,1,1,70
+camera,binary,2,2,162
+camera,scan,no plan,no plan,337
+camera,scan,0,0,7
+camera,scan,1,1,70
+camera,scan,2,2,162
+service,b,no plan,no plan,81
+service,b,0,no plan,20
+service,b,0,0,52
+service,b,0,1,45
+service,b,0,2,16
+service,b,1,no plan,42
+service,b,1,1,52
+service,b,1,2,39
+service,b,2,no plan,45
+service,b,2,2,40
+service,c,no plan,no plan,81
+service,c,0,no plan,55
+service,c,0,0,25
+service,c,0,1,29
+service,c,0,2,24
+service,c,1,no plan,76
+service,c,1,1,24
+service,c,1,2,33
+service,c,2,no plan,69
+service,c,2,2,16
+service,d,no plan,no plan,81
+service,d,0,0,133
+service,d,1,1,109
+service,d,1,2,24
+service,d,2,no plan,27
+service,d,2,2,58
+service,multi,no plan,no plan,81
+service,multi,0,0,133
+service,multi,1,1,110
+service,multi,1,2,23
+service,multi,2,no plan,27
+service,multi,2,2,58
+service,binary,no plan,no plan,81
+service,binary,0,no plan,1
+service,binary,0,0,132
+service,binary,1,no plan,25
+service,binary,1,1,108
+service,binary,2,no plan,39
+service,binary,2,2,46
+service,scan,no plan,no plan,81
+service,scan,0,0,133
+service,scan,1,1,133
+service,scan,2,2,85

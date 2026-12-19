@@ -1,0 +1,36 @@
+example,farm,source,uid,method,affected,status,flights,minimum,historic,nominal,fresh,flight100,processing100,cost100,lower100,upper100,refusal_reason,verified_jobs
+replay replaces two flights,4,P1,004_P1_a_0,a,True,optimal,0.0,0.0,1.0,5.0,0.0,0.0,1200.0,1200.0,1200.0,1200.0,,"[58,455,470,716,722,737]"
+replay replaces two flights,4,P1,004_P1_b_0,b,True,optimal,0.0,0.0,0.0,6.0,0.0,0.0,1200.0,1200.0,1200.0,1200.0,,"[455,464,470,716,722,737]"
+replay replaces two flights,4,P1,004_P1_c_0,c,True,optimal,2.0,2.0,0.0,0.0,6.0,12891.0,1200.0,14091.0,14091.0,14091.0,,"[43,54,527,536,542,695,698,713]"
+replay replaces two flights,4,P1,004_P1_d_0,d,True,verified,0.0,,1.0,5.0,0.0,0.0,1200.0,1200.0,,1200.0,,"[58,455,470,716,722,737]"
+replay replaces two flights,4,P1,004_P1_multi_0,multi,True,verified,0.0,,1.0,5.0,0.0,0.0,1200.0,1200.0,,1200.0,,"[58,455,470,716,722,737]"
+extra recovery,0,P0,000_P0_a_0,a,True,optimal,2.0,2.0,0.0,6.0,2.0,7986.0,1600.0,9586.0,9586.0,9586.0,,"[9,17,93,150,192,195,198,228,276,324]"
+extra recovery,0,P0,000_P0_b_0,b,True,optimal,2.0,2.0,0.0,6.0,2.0,7986.0,1600.0,9586.0,9586.0,9586.0,,"[9,17,93,150,192,195,198,228,276,324]"
+extra recovery,0,P0,000_P0_c_0,c,True,refused,,,,,,,,,,,two flights insufficient,
+extra recovery,0,P0,000_P0_d_0,d,True,verified,2.0,,0.0,6.0,3.0,7965.0,1800.0,9765.0,,9765.0,,"[10,17,93,159,165,192,195,198,228,276,321]"
+extra recovery,0,P0,000_P0_multi_0,multi,True,verified,2.0,,0.0,6.0,3.0,7965.0,1800.0,9765.0,,9765.0,,"[10,17,93,159,165,186,198,201,228,276,324]"
+greedy sends an extra trip,1,P2,001_P2_a_0,a,True,optimal,1.0,1.0,0.0,1.0,2.0,6078.0,300.0,6378.0,6378.0,6378.0,,"[42,405,510,516]"
+greedy sends an extra trip,1,P2,001_P2_b_0,b,True,optimal,1.0,1.0,0.0,1.0,2.0,6078.0,300.0,6378.0,6378.0,6378.0,,"[42,405,510,516]"
+greedy sends an extra trip,1,P2,001_P2_c_0,c,True,optimal,2.0,2.0,0.0,0.0,2.0,6676.0,200.0,6876.0,6876.0,6876.0,,"[6,11,129,168]"
+greedy sends an extra trip,1,P2,001_P2_d_0,d,True,verified,2.0,,0.0,0.0,2.0,6676.0,200.0,6876.0,,6876.0,,"[6,11,129,168]"
+greedy sends an extra trip,1,P2,001_P2_multi_0,multi,True,verified,2.0,,0.0,0.0,2.0,6676.0,200.0,6876.0,,6876.0,,"[6,11,129,168]"
+greedy misses a feasible case,4,P0,004_P0_a_0,a,True,optimal,2.0,2.0,2.0,2.0,3.0,10554.0,700.0,11254.0,11254.0,11254.0,,"[15,52,60,66,210,459,468,651,663]"
+greedy misses a feasible case,4,P0,004_P0_b_0,b,True,optimal,2.0,2.0,0.0,2.0,6.0,12652.0,800.0,13452.0,13452.0,13452.0,,"[41,52,459,468,477,486,489,498,651,663]"
+greedy misses a feasible case,4,P0,004_P0_c_0,c,True,refused,,,,,,,,,,,two flights insufficient,
+greedy misses a feasible case,4,P0,004_P0_d_0,d,True,greedy refusal,,,,,,,,,,,,
+greedy misses a feasible case,4,P0,004_P0_multi_0,multi,True,greedy refusal,,,,,,,,,,,,
+tie after loss,8,P0,008_P0_a_0,a,True,optimal,2.0,2.0,0.0,0.0,4.0,10206.0,400.0,10606.0,10606.0,10606.0,,"[22,43,273,525,531,540]"
+tie after loss,8,P0,008_P0_b_0,b,True,optimal,2.0,2.0,0.0,0.0,4.0,10206.0,400.0,10606.0,10606.0,10606.0,,"[22,43,273,525,531,540]"
+tie after loss,8,P0,008_P0_c_0,c,True,optimal,2.0,2.0,0.0,0.0,4.0,10206.0,400.0,10606.0,10606.0,10606.0,,"[22,43,273,525,531,540]"
+tie after loss,8,P0,008_P0_d_0,d,True,greedy refusal,,,,,,,,,,,,
+tie after loss,8,P0,008_P0_multi_0,multi,True,greedy refusal,,,,,,,,,,,,
+neither policy repairs,8,P1,008_P1_a_0,a,True,refused,,,,,,,,,,,two flights insufficient,
+neither policy repairs,8,P1,008_P1_b_0,b,True,refused,,,,,,,,,,,two flights insufficient,
+neither policy repairs,8,P1,008_P1_c_0,c,True,refused,,,,,,,,,,,two flights insufficient,
+neither policy repairs,8,P1,008_P1_d_0,d,True,greedy refusal,,,,,,,,,,,,
+neither policy repairs,8,P1,008_P1_multi_0,multi,True,greedy refusal,,,,,,,,,,,,
+open price,128,P1,128_P1_a_0,a,True,verified,2.0,2.0,15.0,16.0,4.0,10843.0,7000.0,17843.0,13843.0,17843.0,,"[19,74,114,116,126,134,136,140,144,148,152,156,160,166,168,172,174,278,287,311,350,392,605,740,743,755,758,896,905,908,935,1256,1265,1271,1274,1448,1463]"
+open price,128,P1,128_P1_b_0,b,True,refused,,,,,,,,,,,two flights insufficient,
+open price,128,P1,128_P1_c_0,c,True,refused,,,,,,,,,,,two flights insufficient,
+open price,128,P1,128_P1_d_0,d,True,greedy refusal,,,,,,,,,,,,
+open price,128,P1,128_P1_multi_0,multi,True,greedy refusal,,,,,,,,,,,,
