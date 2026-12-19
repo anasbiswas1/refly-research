@@ -1,0 +1,20 @@
+test,panels,catalogue,rows,optimum,greedy
+brute force over all job subsets,2,micro,16,2152,2152.0
+brute force over all job subsets,2,micro,11,2348,2348.0
+brute force over all job subsets,2,micro,10,2075,2075.0
+brute force over all job subsets,2,micro,16,2308,2308.0
+brute force over all job subsets,2,micro,16,2146,2146.0
+brute force over all job subsets,2,micro,16,2438,2438.0
+brute force over all job subsets,2,micro,16,2134,2134.0
+brute force over all job subsets,2,micro,16,2253,2253.0
+two exact formulations agree,8,main,60,5116,5116.0
+two exact formulations agree,8,main,64,5568,5868.0
+two exact formulations agree,8,main,64,5624,5624.0
+two exact formulations agree,8,main,64,3741,3741.0
+two exact formulations agree,8,main,56,3743,3743.0
+two exact formulations agree,8,main,44,4058,4058.0
+two exact formulations agree,8,main,64,5853,5953.0
+two exact formulations agree,8,main,64,5447,5447.0
+variation: exact solve and greedy reproduction,9,variation,52,8437,13791.0
+variation: exact solve and greedy reproduction,9,variation,42,8604,13781.0
+checker rejects every one-job deletion of an optimal plan,8,main,64,3451,

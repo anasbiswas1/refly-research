@@ -1,0 +1,16 @@
+{
+  "verdict": "GO, variation catalogue only",
+  "config_sha256_16": "6223145cf59a162e",
+  "main_mean_gap": {
+    "50": 0.0854,
+    "100": 0.1047,
+    "200": 0.0612,
+    "300": 0.0676
+  },
+  "variation_mean_gap": {
+    "50": 0.5396,
+    "100": 0.3027
+  },
+  "main_rule_met": false,
+  "variation_rule_met": true
+}

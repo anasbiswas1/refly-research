@@ -1,0 +1,32 @@
+farm,source,eligible,priced,exact,status,added,extra_cost
+0,A,6,5,True,two flights,"[3,41,99,489,498,699]",10520.0
+0,B,54,10,True,two flights,"[12,16,183,213,699]",9055.0
+0,C,5,3,True,two flights,"[35,52,348,393,399,420,645,660,666]",11510.0
+0,D,12,6,True,two flights,"[29,42,336,501,519,702]",11180.0
+0,P0,45,17,True,two flights,"[12,17,56,66,177,222,417,702]",9349.0
+1,B,0,0,True,more than two required,,
+1,C,8,4,True,two flights,"[36,49,430,436,634,640]",9588.0
+1,D,0,0,True,more than two required,,
+1,P2,108,51,False,two flights,"[12,23,64,82,119,200,299,422,452,461,659,665]",10267.0
+2,A,20,4,True,two flights,"[7,18,133,139,232]",8578.0
+2,B,54,8,True,two flights,"[11,19,172,196,241,517]",8430.0
+2,C,0,0,True,more than two required,,
+2,D,3,1,True,two flights,"[36,53,409,412,502,508,670,676,688]",11605.0
+2,P0,27,18,True,two flights,"[18,40,59,63,232,454,469,508]",11576.0
+2,P2,48,20,True,two flights,"[8,31,143,200,203,275,347,503,509,515,629]",10016.0
+3,A,5,2,True,two flights,"[21,51,283,505,646,661,664]",10063.0
+3,D,5,2,True,two flights,"[21,40,283,487,496,502,508]",10966.0
+4,A,15,2,True,two flights,"[23,38,277,430,439,445]",9045.0
+4,C,0,0,True,more than two required,,
+4,D,7,4,True,two flights,"[20,41,256,478,487,490,496,499,610]",11097.0
+4,P0,16,6,True,two flights,"[9,52,157,655,658,664]",10422.0
+4,P1,110,14,True,two flights,"[6,23,63,67,130,283,610]",8192.0
+5,B,9,6,True,two flights,"[28,40,191,344,491,494,497]",11332.0
+5,C,0,0,True,more than two required,,
+5,D,2,2,True,two flights,"[40,44,152,476,482,485,491,572]",11777.0
+6,A,12,4,True,two flights,"[9,55,156,723,738]",10224.0
+6,B,24,5,True,two flights,"[0,18,69,231,399]",8968.0
+6,C,2,1,True,two flights,"[37,53,204,417,423,426,669,675,681]",11676.0
+6,D,0,0,True,more than two required,,
+6,P1,0,0,True,more than two required,,
+7,A,0,0,True,more than two required,,

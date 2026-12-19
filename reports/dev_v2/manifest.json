@@ -1,0 +1,39 @@
+{
+  "created": "2026-12-18",
+  "scope": "Simulation development only",
+  "observed_runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "source_and_companion_sha256": {
+    "REFLY_v2_Colab.ipynb": "64fe7d03e73b994a039a8a9bb3901fb37f69771a4557b0c5714a54b65339c551",
+    "Reprocess_or_Refly_Research_Plan.docx": "50cc92cf0124dd61cb0f179169045afa4abf0eae3f7348a4ad20f4d1bfbdfc1c",
+    "REFLY_Research-20261218T155836Z-1-001.zip": "455423ab6aa8ddf87be2e40c5655eeab994be9dd49d0dc51c47c4c0674e1bff9"
+  },
+  "row_counts": {
+    "legacy": 16,
+    "paired": 32,
+    "responses": 56,
+    "extension": 31,
+    "milp": 56,
+    "route_check": 31,
+    "followup": 2
+  },
+  "sha256": {
+    "README.md": "73f2a8f04d2d1c9875d0ced12c81039b5dd49d1bc925c31f4439a27dd5c3cfeb",
+    "decisions.csv": "0d0dd301cbfe26f36d414a553cf7d9a30077bc5533a1d76d8d3849b400c5c7d2",
+    "development.json": "2ba5c4cbab9c18799b506ea4f44d0f2b95ea7e6f5a19e5dfb0269348b5e38656",
+    "extension.csv": "1725298e4d8537d3f15a8f19e0dd68968f2c910d31411b23b7eb4b19fa095bda",
+    "followup.csv": "85570585e1f52731719194a1494373826ce2300f6b0516c2479a26153f134a50",
+    "legacy.csv": "4e7d7b52e69d3c7bf3325e0885a52951b6ae41c01e7bd4335455aa9783a3850f",
+    "milp.csv": "ba37b607fe194b120733ea5e139e7c2a1818d5467111fc003ab39663a8ccd5f9",
+    "novelty_matrix.csv": "bf8a8b1e996a6740330d104896eb5c5fa5eaba899fd468fac07fbbb2b1fca972",
+    "paired.csv": "a6d2f0ec5ed9af8c1206a500f888b85dfd2598a742eedc8f86ef2b642db14dec",
+    "querylog.csv": "9d34eb7f1b92c445d8798a420ae97ca66b16f0dce78d92ba3fb318f0a80e8049",
+    "recovery.png": "401d57805391af9d3d9ac0db9029c0178cc20197d2d3ba55e4db7aed541ae7a7",
+    "responses.csv": "b85c6ec9ef92ac26f3d5f7d68e6e98e0fce258724b3fc554aba862af2cd520b4",
+    "route_check.csv": "08f87224fa5bec5ea4b535c1f1dce03788a4faa42bcb0cd24ba44b4345354c34"
+  }
+}

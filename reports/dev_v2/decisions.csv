@@ -1,0 +1,57 @@
+farm,source,source_type,result,trips,first_cost,needs_second_pass,followup_cost,followup_proved,final_cost,mip_status,mip_trips,mip_cost
+0,A,camera,two flights,2,10520,False,,,10520,optimal,2,10520
+0,B,camera,two flights,2,9055,False,,,9055,optimal,2,9055
+0,C,camera,two flights,2,11510,False,,,11510,optimal,2,11510
+0,D,camera,two flights,2,11180,False,,,11180,optimal,2,11180
+0,P0,service,two flights,2,9349,False,,,9349,optimal,2,9349
+0,P1,service,processing only,0,1800,False,,,1800,optimal,0,1800
+0,P2,service,one flight,1,6432,False,,,6432,optimal,1,6432
+1,A,camera,one flight,1,5324,False,,,5324,optimal,1,5324
+1,B,camera,more than two required,,,False,,,,infeasible,,
+1,C,camera,two flights,2,9588,False,,,9588,optimal,2,9588
+1,D,camera,more than two required,,,False,,,,infeasible,,
+1,P0,service,one flight,1,4791,False,,,4791,optimal,1,4791
+1,P1,service,one flight,1,5005,False,,,5005,optimal,1,5005
+1,P2,service,two flights,2,10267,True,10267,True,10267,optimal,2,10267
+2,A,camera,two flights,2,8578,False,,,8578,optimal,2,8578
+2,B,camera,two flights,2,8430,False,,,8430,optimal,2,8430
+2,C,camera,more than two required,,,False,,,,infeasible,,
+2,D,camera,two flights,2,11605,False,,,11605,optimal,2,11605
+2,P0,service,two flights,2,11576,False,,,11576,optimal,2,11576
+2,P1,service,one flight,1,4893,False,,,4893,optimal,1,4893
+2,P2,service,two flights,2,10016,False,,,10016,optimal,2,10016
+3,A,camera,two flights,2,10063,False,,,10063,optimal,2,10063
+3,B,camera,one flight,1,6497,False,,,6497,optimal,1,6497
+3,C,camera,one flight,1,5494,False,,,5494,optimal,1,5494
+3,D,camera,two flights,2,10966,False,,,10966,optimal,2,10966
+3,P0,service,processing only,0,1000,False,,,1000,optimal,0,1000
+3,P1,service,already valid,0,0,False,,,0,optimal,0,0
+3,P2,service,processing only,0,1600,False,,,1600,optimal,0,1600
+4,A,camera,two flights,2,9045,False,,,9045,optimal,2,9045
+4,B,camera,one flight,1,6805,False,,,6805,optimal,1,6805
+4,C,camera,more than two required,,,False,,,,infeasible,,
+4,D,camera,two flights,2,11097,False,,,11097,optimal,2,11097
+4,P0,service,two flights,2,10422,False,,,10422,optimal,2,10422
+4,P1,service,two flights,2,8192,False,,,8192,optimal,2,8192
+4,P2,service,processing only,0,1400,False,,,1400,optimal,0,1400
+5,A,camera,processing only,0,100,False,,,100,optimal,0,100
+5,B,camera,two flights,2,11332,False,,,11332,optimal,2,11332
+5,C,camera,more than two required,,,False,,,,infeasible,,
+5,D,camera,two flights,2,11777,False,,,11777,optimal,2,11777
+5,P0,service,one flight,1,6591,False,,,6591,optimal,1,6591
+5,P1,service,processing only,0,200,False,,,200,optimal,0,200
+5,P2,service,one flight,1,4372,False,,,4372,optimal,1,4372
+6,A,camera,two flights,2,10224,False,,,10224,optimal,2,10224
+6,B,camera,two flights,2,8968,False,,,8968,optimal,2,8968
+6,C,camera,two flights,2,11676,False,,,11676,optimal,2,11676
+6,D,camera,more than two required,,,False,,,,infeasible,,
+6,P0,service,one flight,1,4421,False,,,4421,optimal,1,4421
+6,P1,service,more than two required,,,False,,,,infeasible,,
+6,P2,service,already valid,0,0,False,,,0,optimal,0,0
+7,A,camera,more than two required,,,False,,,,infeasible,,
+7,B,camera,catalogue infeasible,,,False,,,,infeasible,,
+7,C,camera,one flight,1,4137,False,,,4137,optimal,1,4137
+7,D,camera,one flight,1,6438,False,,,6438,optimal,1,6438
+7,P0,service,processing only,0,500,False,,,500,optimal,0,500
+7,P1,service,already valid,0,0,False,,,0,optimal,0,0
+7,P2,service,processing only,0,2200,True,2000,True,2000,optimal,0,2000
