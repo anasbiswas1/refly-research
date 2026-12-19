@@ -46,3 +46,13 @@ Focus on service revocation. Greedy missed two solvable service cases and took a
 HOLD. Deadline in seconds — undetermined. Provisional farms — 192. Pilot namespace — refly3-time. Confirmation and stress namespaces remain reserved. No confirmation cases opened.
 
 [Decision, proof rules and exclusions](03_timing/cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc.md) · [Order, streams and code digests](../reports/03_timing/cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc/manifest.json) · [Precision estimates](../reports/03_timing/cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc/precision.csv).
+
+## Timing pilot 03b · 2026-12-19 UTC
+
+<!-- timing-16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e -->
+
+The earlier Colab pilot stopped on HOLD with 91 of 96 service proofs and 43 of 48 on the larger layout. Six old pricing cases were checked separately. The revised enumerators keep the least expensive eligible product per raw, extract mandatory jobs, remove implied requirements and solve independent job groups. The row scan shares these reductions. The raw-pair model and the greedy policies remain unchanged.
+
+PROVISIONAL. Deadline in seconds — 2. Provisional farms — 144. Pilot namespace — refly3-time-r2. Confirmation and stress namespaces remain reserved. No confirmation cases opened.
+
+[Decision, proof rules and exclusions](03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e.md) · [Order, streams and code digests](../reports/03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e/manifest.json) · [Precision estimates](../reports/03b_timing/16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e/precision.csv).

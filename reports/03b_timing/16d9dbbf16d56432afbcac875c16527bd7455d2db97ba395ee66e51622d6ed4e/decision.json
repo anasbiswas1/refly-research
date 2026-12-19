@@ -1,0 +1,30 @@
+{
+  "status": "PROVISIONAL",
+  "flags": [],
+  "deadline": 2,
+  "precision_size": 144,
+  "estimated_compute_hours": 0.38708943370751514,
+  "namespace": "refly3-time-r2",
+  "contract": "e1dd17e7958e89e86048f1cb29ad4458b87f9e4230e7e951d0e0caff67056178",
+  "measurements": "2aac00d9fb517a06f10d6a11c54a61348fcb8d947b2b9acdb08c495c25950a52",
+  "analysis": "b646954f07a7a44a1b2bae2bc9e4a34deaf2745c242218323205767e7152f004",
+  "version": "16d9dbbf16d56432afbcac875c16527bd7455d2db97ba395ee66e51622d6ed4e",
+  "prior": "cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc",
+  "regression_digest": "12a19238c717b2e835516216b354026a346cf0c1ec66f8d60f7f3e9559e66acf",
+  "platform": {
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "platform": "x86_64",
+    "threads": 1,
+    "gap": 0,
+    "limit": 30,
+    "integrality": 1e-06
+  },
+  "bootstrap_seed": 72931,
+  "draws": 10000,
+  "started": 992,
+  "timeouts": 0,
+  "attempts": 992
+}

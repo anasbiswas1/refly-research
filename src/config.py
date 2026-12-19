@@ -152,3 +152,17 @@ P3_TEST = "test_timing.py"
 P3_ENGINE = SRC / "pilot_engine.py"
 P3_MODULES = CORE + ("baselines","pilot_scene","pilot_methods","pilot_engine")
 P3_WARM = "refly3-fixture"
+
+# Notebook 03b. Separate storage and seeds for the second timing pilot.
+NS_TIMING_RETRY = "refly3-time-r2"
+P3B_DATA = DATA / "03b_timing"
+P3B_REPORTS = REPORTS / "03b_timing"
+P3B_DECISIONS = DOCS / "03b_timing"
+P3B_ENGINE = SRC / "retry_engine.py"
+P3B_MODULES = P3_MODULES + ("retry_methods", "retry_engine")
+P3B_TEST = "test_retry.py"
+P3B_ANALYSIS_TEST = "test_retry_analysis.py"
+P3B_PRICE_TRIALS = 256
+P3B_PRICE_SEED = 11383
+P3B_REGRESSION = ((18,"P2","b"), (24,"P1","a"), (25,"P1","a"),
+                  (27,"P1","a"), (28,"P0","a"), (30,"P2","a"))

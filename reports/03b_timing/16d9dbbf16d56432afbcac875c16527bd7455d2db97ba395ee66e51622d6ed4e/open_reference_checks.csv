@@ -1,0 +1,34 @@
+uid,deadline,method,verified,flights,cost100,closed_references,comparison
+00_P0_binary_0,2,binary,False,,,"scan,a",no plan before deadline
+00_P0_binary_1,2,binary,False,,,"a,scan",no plan before deadline
+01_P2_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+02_P0_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+02_P0_binary_1,2,binary,False,,,"scan,a",no plan before deadline
+04_P2_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+06_P1_binary_0,2,binary,False,,,"scan,a",no plan before deadline
+07_P2_binary_0,2,binary,False,,,"a,scan",reference refusal
+11_P1_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+12_P2_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+13_P0_binary_0,2,binary,False,,,"scan,a",no plan before deadline
+13_P0_binary_1,2,binary,False,,,"a,scan",no plan before deadline
+14_P0_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+14_P0_binary_1,2,binary,False,,,"scan,a",no plan before deadline
+16_P1_binary_0,2,binary,False,,,"a,scan",reference refusal
+17_P1_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+19_P0_binary_0,2,binary,False,,,"scan,a",reference refusal
+19_P0_binary_1,2,binary,False,,,"a,scan",reference refusal
+20_P1_binary_0,2,binary,False,,,"a,scan",reference refusal
+20_P2_binary_0,2,binary,False,,,"scan,a",no plan before deadline
+21_P0_binary_0,2,binary,False,,,"a,scan",reference refusal
+21_P0_binary_1,2,binary,False,,,"scan,a",reference refusal
+22_P0_binary_0,2,binary,False,,,"scan,a",reference refusal
+22_P0_binary_1,2,binary,False,,,"a,scan",reference refusal
+23_P2_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+26_P1_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+26_P2_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+27_P1_binary_0,2,binary,False,,,"scan,a",no plan before deadline
+28_P2_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+29_P1_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+30_P0_binary_0,2,binary,False,,,"a,scan",no plan before deadline
+30_P0_binary_1,2,binary,False,,,"scan,a",no plan before deadline
+31_P1_binary_0,2,binary,False,,,"scan,a",no plan before deadline
