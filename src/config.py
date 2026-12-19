@@ -22,7 +22,7 @@ DEV_V2 = REPORTS / "dev_v2"              # v2 development evidence, unchanged
 GO_NO_GO = REPORTS / "go_no_go"          # go/no-go results, unchanged
 
 # ---------------------------------------------------------------- versions
-SUITE_VERSION = 0                        # notebook 00: layout only; notebook 01 ports the prototype core
+SUITE_VERSION = 1                        # frozen port with development comparisons
 
 # ---------------------------------------------------------------- study constants carried from plan v2
 CAMERAS = ("A", "B", "C", "D")
@@ -38,3 +38,95 @@ GO_NO_GO_CONFIG_HASH = "6223145cf59a162e"
 NS_TIMING = "refly2-time"
 NS_TEST = "refly2-test"
 NS_STRESS = "refly2-stress"
+
+# Development settings and paths for the two notebook stages.
+NS_DEV = "refly-v2-calibration-only"
+NS_DEV_FEES = "fees-v2"
+DEV_SIZE = 64
+DEV_GRID = {DEV_SIZE: (4, 16)}
+DEV_BANDS = (False, True)
+COST_SCALE = 100
+DEV_DISPATCH = int(DISPATCH_FEES[1])
+DEV_PRICES = tuple(round(COST_SCALE * p) for p in PROCESSING_FEES)
+DEV_LOSSES = tuple(range(1, 1 + len(CAMERAS) + len(SERVICES)))
+DEV_SURVEY_BLOCKS = 32
+PRICE_CAP = 32
+PRICE_FOLLOWUP = 4096
+DEFAULT_NODE_CAP = 200
+EXCHANGE_ROUNDS = 2
+EXCHANGE_DEPTH = 2
+REFERENCE_SECONDS = 8
+EXTENDED_SECONDS = 30
+TINY_COUNT = 128
+TINY_EXPECTED = ((83, 45), (115, 13))
+V2_MANIFEST = DEV_V2 / "manifest.json"
+V2_RECORDS = DEV_V2 / "development.json"
+V2_NOTEBOOK = ARCHIVE / "REFLY_v2_Colab.ipynb"
+CORE = ("config", "scene", "compile", "verify", "repair", "exchange", "agent", "milp")
+PORT_CACHE = DATA / "01_port_core"
+BASE_CACHE = DATA / "02_dev_baselines"
+PORT_REPORT = REPORTS / "01_reproduction.csv"
+DESIGN_LOG = DOCS / "design_log.md"
+V3_PLAN = DOCS / "plan_v3.md"
+PILOT_PLAN = DOCS / "timing_pilot.md"
+POLICIES = {"a": "Proposed", "b": "No historic reprocessing",
+            "c": "Reassign-and-refly", "d": "Trip-aware greedy"}
+CAUSES = ("camera", "service")
+TABLES = {k: REPORTS / ("02_" + k + ".csv") for k in
+          ("decisions", "counts", "savings", "greedy", "farms", "extensions", "extended_savings", "mechanism")}
+PORT_TEST = "test_port.py"
+BASE_TEST = "test_baselines.py"
+NS_TIMING_V3 = "refly3-time"
+NS_TEST_V3 = "refly3-test"
+NS_STRESS_V3 = "refly3-stress"
+
+# Keep the original geometry and hash stable.
+import hashlib, json
+CFG = dict(
+    version='go-no-go-v1',
+    sizes=[50, 100, 200, 300],
+    grid={50: (5, 10), 100: (10, 10), 200: (10, 20), 300: (15, 20)},
+    test_grid={2: (1, 2), 8: (2, 4), 9: (1, 9)},
+    concentration=['balanced', 'concentrated'],
+    retention=[0.25, 0.75],
+    maps_per_cell=3,
+    variation_sizes=[50, 100],
+    variation_maps_per_cell=2,
+    panel=dict(dx=2.2, dy=6.0, z=1.2, tilt=25.0, half=0.5, jitter=0.2, rotate=10.0),
+    camera=dict(fov=60.0, max_range=16.0, max_incidence=65.0),
+    pair_angle=PAIR_ANGLE_DEG,
+    historic=dict(spacing=12.0, alt=(11.0, 13.0), off_nadir=(0.0, 30.0), share=(0.5, 0.8), jitter=2.0),
+    trips=dict(block=(2, 4), shots=3, alt=(8.0, 10.0), back=(4.0, 6.0), lateral=3.0, jitter=0.7),
+    band_trips=dict(lengths=(2, 4), shots_per_block=2, lateral=2.5),
+    cost=dict(dispatch=DISPATCH_FEES[0], per_m=0.5, per_shot=1.0, fees=PROCESSING_FEES, variation_dispatch=DISPATCH_FEES[1]),
+    concentrated_share=0.8,
+    cameras=CAMERAS,
+    services=SERVICES,
+    milp_seconds=120.0,
+    variation_milp_seconds=180.0,
+    lazy_seconds=60.0,
+    lazy_sizes=[300],
+    rule=dict(min_gap=0.05, decision_sizes=(200, 300), growth_from=50, growth_to=300, variation_size=100),
+)
+CFG_HASH = hashlib.sha256(json.dumps(CFG, sort_keys=True, default=str).encode()).hexdigest()[:16]
+assert CFG_HASH == GO_NO_GO_CONFIG_HASH
+
+# Fixed input records for dev_map. The recovery study never draws test farms here.
+LEGACY_TABLE = '''key,panels,concentration,retention,seed,best_cost,best_bound,trip_cost,trip_count
+variation_N50_balanced_R25_m0,50,balanced,0.25,150886970114960,43108,43108,51654,10
+variation_N50_balanced_R25_m1,50,balanced,0.25,151311454379290,74116,40842,50843,10
+variation_N50_balanced_R75_m0,50,balanced,0.75,102084949445727,40479,38806,49745,10
+variation_N50_balanced_R75_m1,50,balanced,0.75,251802118725225,39386,39386,42397,8
+variation_N50_concentrated_R25_m0,50,concentrated,0.25,1022641630971,44077,44077,44238,8
+variation_N50_concentrated_R25_m1,50,concentrated,0.25,93147494750198,51338,43310,58768,11
+variation_N50_concentrated_R75_m0,50,concentrated,0.75,243813838426184,44417,41670,45834,8
+variation_N50_concentrated_R75_m1,50,concentrated,0.75,175382884745187,44166,43284,46857,9
+variation_N100_balanced_R25_m0,100,balanced,0.25,193115416576957,79533,78807,87627,13
+variation_N100_balanced_R25_m1,100,balanced,0.25,249970541306939,86212,86212,107899,16
+variation_N100_balanced_R75_m0,100,balanced,0.75,251752768689054,96012,80972,98611,16
+variation_N100_balanced_R75_m1,100,balanced,0.75,90829246191096,140945,84017,96126,14
+variation_N100_concentrated_R25_m0,100,concentrated,0.25,136371068114242,149529,83642,100684,16
+variation_N100_concentrated_R25_m1,100,concentrated,0.25,221761544493816,75783,75783,88159,14
+variation_N100_concentrated_R75_m0,100,concentrated,0.75,97445092311392,126234,76156,90887,14
+variation_N100_concentrated_R75_m1,100,concentrated,0.75,137307784719808,113842,80539,95168,16
+'''
