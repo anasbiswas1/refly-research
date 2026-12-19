@@ -78,3 +78,13 @@ The paired service study found 200 REFLY-only plans and 0 refly-only plans in 43
 [Tables and checks](../reports/06_confirmation/summary.md) · [Original measurements](../reports/05_confirmation/summary.md)
 
 Keep fee sensitivity and any later price proof outside the two-second analysis. Check execution with a separate sample.
+
+## Separate execution stress simulation
+
+<!-- stress-12d8828c00d43c0e8e8c06754e3af819e4aaf61a52962ff6bda32a6ac6b19897 -->
+
+The [execution protocol](execution_07.md) uses 48 separate synthetic farms. Across the four conditions it recorded 6,912 policy episodes and checked 37,737 receipts. The controller pays for all attempts. A plan counts as a completed repair only after verification of the executed work.
+
+[Execution results](../reports/07_execution/summary.md) · [Manifest](../reports/07_execution/manifest.json) · [Paired estimates](../reports/07_execution/estimates.csv)
+
+These results remain separate from the two-second planning experiment. The shared outage, screen and second revocation are modelling choices for this stress study.

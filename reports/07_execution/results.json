@@ -1,0 +1,11 @@
+{
+  "key": "12d8828c00d43c0e8e8c06754e3af819e4aaf61a52962ff6bda32a6ac6b19897",
+  "episodes": 6912,
+  "farms": 48,
+  "invalid_farms": 0,
+  "receipts": 37737,
+  "failed_flights": 632,
+  "failed_processing": 4047,
+  "open_price_decisions": 135,
+  "compute_seconds": 1218.1628664940017
+}
