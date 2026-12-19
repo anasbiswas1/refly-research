@@ -38,3 +38,11 @@ Notebook 01 reproduced eight farms and the exhaustive checks. Notebook 02 used 5
 With two flights allowed, REFLY solved 23 of 24 service withdrawals, compared with 20 without historic replay, 10 for refly and 21 for greedy. Over the 10 shared REFLY and refly successes, mean savings were 0.500 flights and 24.092 cost units. The 13 additional repairs are separate. Camera savings were 0.167 flights and 13.510 units on 18 shared successes. Service gains in feasible budgets appeared on 7 farms.
 
 Focus on service revocation. Greedy missed two solvable service cases and took an extra flight once. Most of the refly contrast reflects access to replay. Keep greedy as the main rival, camera loss as a secondary comparison and timing as a secondary outcome. Allowing full-price repeat routes kept the flight comparison unchanged. The separate unlimited-dispatch sensitivity saved 38 flights on 23 shared service cases. Use new farms for the timing pilot. See plan_v3.md and timing_pilot.md.
+
+## Timing pilot · 2026-12-19 UTC
+
+<!-- timing-cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc -->
+
+HOLD. Deadline in seconds — undetermined. Provisional farms — 192. Pilot namespace — refly3-time. Confirmation and stress namespaces remain reserved. No confirmation cases opened.
+
+[Decision, proof rules and exclusions](03_timing/cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc.md) · [Order, streams and code digests](../reports/03_timing/cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc/manifest.json) · [Precision estimates](../reports/03_timing/cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc/precision.csv).

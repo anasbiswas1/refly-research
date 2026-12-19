@@ -1,0 +1,30 @@
+{
+  "status": "HOLD",
+  "flags": [
+    "No candidate meets the three proof-rate gates. Improve the search and use a new timing namespace."
+  ],
+  "deadline": null,
+  "precision_size": 192,
+  "estimated_compute_hours": null,
+  "namespace": "refly3-time",
+  "contract": "58b77c05e54ef88773fe370cb17cc313b5a6c808f54796b51ba484cef8319d6c",
+  "measurements": "105f70576a7c6ff9ca429d1739116a187fd78dfc8eb375bc39cbdacce400e94b",
+  "analysis": "73bcff3fb92c216e467e6b1b9557d91109871a5bb1562abbf00d0d9a84207e7b",
+  "version": "cbef97e8cc2350ad27155e5f02601dc684c1fef7fc67a89a7f25caff54234dbc",
+  "platform": {
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "platform": "x86_64",
+    "threads": 1,
+    "gap": 0,
+    "limit": 30,
+    "integrality": 1e-06
+  },
+  "bootstrap_seed": 72931,
+  "draws": 10000,
+  "started": 992,
+  "timeouts": 13,
+  "attempts": 992
+}

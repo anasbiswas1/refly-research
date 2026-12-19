@@ -1,0 +1,5 @@
+metric,numerator,denominator,estimate,bootstrap_sd,undefined,undefined_share,target,raw_required
+flights,32,40,0.8,0.1103560978,0,0,0.1,149.7113724
+cost,1930.93,40,48.27325,6.127258466,0,0,5,184.6096987
+completion,42,96,0.4375,0.02463124269,0,0,0.05,29.83285101
+greedy,5,82,0.06097560976,0.02152738045,0,0,0.05,22.78790943

@@ -1,0 +1,13 @@
+uid,deadline,method,verified,flights,cost100,closed_references,comparison
+24_P1_scan_0,30,scan,True,1,9351,binary,incumbent matches optimum
+24_P1_a_0,30,a,True,1,9351,binary,incumbent matches optimum
+25_P1_scan_0,30,scan,True,1,10743,binary,incumbent above optimum
+25_P1_a_0,30,a,True,1,10743,binary,incumbent above optimum
+27_P1_scan_0,30,scan,True,2,15954,binary,incumbent matches optimum
+27_P1_a_0,30,a,True,2,15954,binary,incumbent matches optimum
+28_P0_scan_0,30,scan,True,2,16989,binary,incumbent matches optimum
+28_P0_a_0,30,a,True,2,16989,binary,incumbent matches optimum
+28_P0_a_1,30,a,True,2,16989,binary,incumbent matches optimum
+28_P0_scan_1,30,scan,True,2,16989,binary,incumbent matches optimum
+30_P2_scan_0,30,scan,True,1,11213,binary,incumbent matches optimum
+30_P2_a_0,30,a,True,1,11213,binary,incumbent matches optimum

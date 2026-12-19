@@ -1,0 +1,10682 @@
+{
+ "namespace": "refly3-time",
+ "modules": {
+  "config": "55f3bcd57d3fb9851a79c44cd2c84cc1e3e7c63e5eacf3c3f0485dedc58bd0f8",
+  "scene": "d005e9f0daeb37f61d7753907a0db9b669bdaf32abb270438bd8d0777ffe9d53",
+  "compile": "bdf29238f36c0817d64817bdc5918075d9c323c0c0864acdbfcf7443021e538d",
+  "verify": "9c0a6f63e399aab9947d1130f93fb9c1dda33f89ace2ff39444f058f70805bb7",
+  "repair": "5830ede173c79d0ad5b8897dfb36875c4cc639e1e98d5179b301f9e1fd8dc95d",
+  "exchange": "5f63414e7781ff3c59af9df2fec32b77304cc0c0ad46a02e48b40241bc92e7cb",
+  "agent": "3607a43390ff1c1ffd9c9a10d454810348ad93a11451a5b674700ec068809e9f",
+  "milp": "d9f399595a3a9a2b3711003eae21e768440773faf7932fd0c229ba6ec13bd61a",
+  "baselines": "2b5d761cf0d71d0d292025a9715ed6a34f3cc64f9cd7ba9ef6f5793ca77fc45b",
+  "pilot_scene": "e3a3169271232ade657236b53425e7b6b51218e3fa41f115072a8b206c997a19",
+  "pilot_methods": "45d14c1ea93dfd817bd71db438de28be6ce5a824bdef8c613ecc981a0e1837a6",
+  "pilot_engine": "0a3232f12783184b1815cadd413951f3f7dd6ea1b340dc1e0406f78b85b8016b"
+ },
+ "deadlines": [
+  2,
+  5,
+  10,
+  20,
+  30
+ ],
+ "farms": [
+  {
+   "spec": {
+    "farm": 0,
+    "stratum": 0,
+    "rep": 0,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 145922750715841,
+     "archive": 254848834863225,
+     "retention": 44478819931987,
+     "service": 201810484933440,
+     "fees": 154883161105004,
+     "blocks": 220865092000290,
+     "bands": 260808389576281,
+     "order": 268669699860009,
+     "outcomes": 224613804646134
+    }
+   },
+   "runs": [
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "00_P0_scan_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "00_P0_a_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "00_P0_d_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "00_P0_c_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "00_P0_b_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "00_P0_binary_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "00_P0_multi_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "00_P0_binary_1"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "00_P0_a_1"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "00_P0_scan_1"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "00_P1_a_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "00_P1_d_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "00_P1_c_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "00_P1_b_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "00_P1_binary_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "00_P1_multi_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "00_P1_scan_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "00_P2_d_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "00_P2_c_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "00_P2_b_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "00_P2_binary_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "00_P2_multi_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "00_P2_scan_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "00_P2_a_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "00_A_c_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "00_A_b_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "00_A_binary_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "00_A_multi_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "00_A_scan_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "00_A_a_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "00_A_d_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "00_B_b_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "00_B_binary_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "00_B_multi_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "00_B_scan_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "00_B_a_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "00_B_d_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "00_B_c_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "00_C_binary_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "00_C_multi_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "00_C_scan_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "00_C_a_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "00_C_d_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "00_C_c_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "00_C_b_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "00_D_multi_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "00_D_scan_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "00_D_a_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "00_D_d_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "00_D_c_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "00_D_b_0"
+    },
+    {
+     "farm": 0,
+     "stratum": 0,
+     "size": 64,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "00_D_binary_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 1,
+    "stratum": 0,
+    "rep": 1,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 253893211822566,
+     "archive": 162439688856215,
+     "retention": 53901931079267,
+     "service": 250064894232461,
+     "fees": 143225365722177,
+     "blocks": 99787632591236,
+     "bands": 134951125297969,
+     "order": 59735967302896,
+     "outcomes": 222641121923751
+    }
+   },
+   "runs": [
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "01_P0_scan_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "01_P0_a_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "01_P0_d_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "01_P0_c_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "01_P0_b_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "01_P0_binary_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "01_P0_multi_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "01_P0_binary_1"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "01_P0_a_1"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "01_P0_scan_1"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "01_P1_a_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "01_P1_d_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "01_P1_c_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "01_P1_b_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "01_P1_binary_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "01_P1_multi_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "01_P1_scan_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "01_P2_d_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "01_P2_c_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "01_P2_b_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "01_P2_binary_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "01_P2_multi_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "01_P2_scan_0"
+    },
+    {
+     "farm": 1,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "01_P2_a_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 2,
+    "stratum": 0,
+    "rep": 2,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 127789811501322,
+     "archive": 264714220059787,
+     "retention": 170596381766974,
+     "service": 206588682039028,
+     "fees": 111532661390388,
+     "blocks": 48290521281914,
+     "bands": 264395045576573,
+     "order": 27001595237477,
+     "outcomes": 39423929161181
+    }
+   },
+   "runs": [
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "02_P0_c_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "02_P0_b_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "02_P0_binary_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "02_P0_multi_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "02_P0_scan_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "02_P0_a_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "02_P0_d_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "02_P0_a_1"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "02_P0_scan_1"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "02_P0_binary_1"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "02_P1_b_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "02_P1_binary_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "02_P1_multi_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "02_P1_scan_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "02_P1_a_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "02_P1_d_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "02_P1_c_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "02_P2_binary_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "02_P2_multi_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "02_P2_scan_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "02_P2_a_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "02_P2_d_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "02_P2_c_0"
+    },
+    {
+     "farm": 2,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "02_P2_b_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 3,
+    "stratum": 0,
+    "rep": 3,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 250162098122484,
+     "archive": 38421581358681,
+     "retention": 221449849626972,
+     "service": 233905474597164,
+     "fees": 70654417935711,
+     "blocks": 173015919085489,
+     "bands": 142648633392922,
+     "order": 217990748721792,
+     "outcomes": 264824268989159
+    }
+   },
+   "runs": [
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "03_P0_multi_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "03_P0_scan_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "03_P0_a_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "03_P0_d_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "03_P0_c_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "03_P0_b_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "03_P0_binary_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "03_P0_binary_1"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "03_P0_a_1"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "03_P0_scan_1"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "03_P1_scan_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "03_P1_a_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "03_P1_d_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "03_P1_c_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "03_P1_b_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "03_P1_binary_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "03_P1_multi_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "03_P2_a_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "03_P2_d_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "03_P2_c_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "03_P2_b_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "03_P2_binary_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "03_P2_multi_0"
+    },
+    {
+     "farm": 3,
+     "stratum": 0,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "03_P2_scan_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 4,
+    "stratum": 1,
+    "rep": 0,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 280536899824277,
+     "archive": 143594488069493,
+     "retention": 243395072664360,
+     "service": 118389029029706,
+     "fees": 123809207075400,
+     "blocks": 142689710012107,
+     "bands": 239518596158895,
+     "order": 162081659676576,
+     "outcomes": 78633154769461
+    }
+   },
+   "runs": [
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "04_P0_d_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "04_P0_c_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "04_P0_b_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "04_P0_binary_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "04_P0_multi_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "04_P0_scan_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "04_P0_a_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "04_P0_a_1"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "04_P0_scan_1"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "04_P0_binary_1"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "04_P1_c_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "04_P1_b_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "04_P1_binary_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "04_P1_multi_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "04_P1_scan_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "04_P1_a_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "04_P1_d_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "04_P2_b_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "04_P2_binary_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "04_P2_multi_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "04_P2_scan_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "04_P2_a_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "04_P2_d_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "04_P2_c_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "04_A_binary_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "04_A_multi_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "04_A_scan_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "04_A_a_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "04_A_d_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "04_A_c_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "04_A_b_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "04_B_multi_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "04_B_scan_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "04_B_a_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "04_B_d_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "04_B_c_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "04_B_b_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "04_B_binary_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "04_C_scan_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "04_C_a_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "04_C_d_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "04_C_c_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "04_C_b_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "04_C_binary_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "04_C_multi_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "04_D_a_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "04_D_d_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "04_D_c_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "04_D_b_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "04_D_binary_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "04_D_multi_0"
+    },
+    {
+     "farm": 4,
+     "stratum": 1,
+     "size": 64,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "04_D_scan_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 5,
+    "stratum": 1,
+    "rep": 1,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 124803585838149,
+     "archive": 206788752740475,
+     "retention": 120374660535355,
+     "service": 134343235076569,
+     "fees": 157661369545785,
+     "blocks": 254799801385363,
+     "bands": 150468422762863,
+     "order": 73062632877226,
+     "outcomes": 190359534825982
+    }
+   },
+   "runs": [
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "05_P0_d_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "05_P0_c_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "05_P0_b_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "05_P0_binary_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "05_P0_multi_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "05_P0_scan_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "05_P0_a_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "05_P0_a_1"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "05_P0_scan_1"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "05_P0_binary_1"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "05_P1_c_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "05_P1_b_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "05_P1_binary_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "05_P1_multi_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "05_P1_scan_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "05_P1_a_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "05_P1_d_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "05_P2_b_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "05_P2_binary_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "05_P2_multi_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "05_P2_scan_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "05_P2_a_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "05_P2_d_0"
+    },
+    {
+     "farm": 5,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "05_P2_c_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 6,
+    "stratum": 1,
+    "rep": 2,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 105899420069367,
+     "archive": 165523409042965,
+     "retention": 133656493816725,
+     "service": 51792781185947,
+     "fees": 228525803959104,
+     "blocks": 100843248062976,
+     "bands": 239198652573494,
+     "order": 173412894805077,
+     "outcomes": 75329380464895
+    }
+   },
+   "runs": [
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "06_P0_binary_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "06_P0_multi_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "06_P0_scan_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "06_P0_a_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "06_P0_d_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "06_P0_c_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "06_P0_b_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "06_P0_a_1"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "06_P0_scan_1"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "06_P0_binary_1"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "06_P1_multi_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "06_P1_scan_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "06_P1_a_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "06_P1_d_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "06_P1_c_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "06_P1_b_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "06_P1_binary_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "06_P2_scan_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "06_P2_a_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "06_P2_d_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "06_P2_c_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "06_P2_b_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "06_P2_binary_0"
+    },
+    {
+     "farm": 6,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "06_P2_multi_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 7,
+    "stratum": 1,
+    "rep": 3,
+    "size": 64,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 261746498435212,
+     "archive": 83428892804641,
+     "retention": 73314962315429,
+     "service": 263993845366841,
+     "fees": 170931990930439,
+     "blocks": 195824105176118,
+     "bands": 233402484121238,
+     "order": 74165333181820,
+     "outcomes": 199504994748671
+    }
+   },
+   "runs": [
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "07_P0_a_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "07_P0_d_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "07_P0_c_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "07_P0_b_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "07_P0_binary_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "07_P0_multi_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "07_P0_scan_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 7,
+     "uid": "07_P0_scan_1"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 8,
+     "uid": "07_P0_binary_1"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 9,
+     "uid": "07_P0_a_1"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "07_P1_d_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "07_P1_c_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "07_P1_b_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "07_P1_binary_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "07_P1_multi_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "07_P1_scan_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "07_P1_a_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "07_P2_c_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "07_P2_b_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "07_P2_binary_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "07_P2_multi_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "07_P2_scan_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "07_P2_a_0"
+    },
+    {
+     "farm": 7,
+     "stratum": 1,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "07_P2_d_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 8,
+    "stratum": 2,
+    "rep": 0,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 153820828473614,
+     "archive": 221349011933095,
+     "retention": 203335281183143,
+     "service": 3466746334795,
+     "fees": 214845720221718,
+     "blocks": 45330545243330,
+     "bands": 279438398008728,
+     "order": 196553654412888,
+     "outcomes": 83650120811907
+    }
+   },
+   "runs": [
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "08_P0_b_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "08_P0_binary_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "08_P0_multi_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "08_P0_scan_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "08_P0_a_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "08_P0_d_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "08_P0_c_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "08_P0_a_1"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "08_P0_scan_1"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "08_P0_binary_1"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "08_P1_binary_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "08_P1_multi_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "08_P1_scan_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "08_P1_a_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "08_P1_d_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "08_P1_c_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "08_P1_b_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "08_P2_multi_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "08_P2_scan_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "08_P2_a_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "08_P2_d_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "08_P2_c_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "08_P2_b_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "08_P2_binary_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "08_A_scan_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "08_A_a_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "08_A_d_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "08_A_c_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "08_A_b_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "08_A_binary_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "08_A_multi_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "08_B_a_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "08_B_d_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "08_B_c_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "08_B_b_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "08_B_binary_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "08_B_multi_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "08_B_scan_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "08_C_d_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "08_C_c_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "08_C_b_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "08_C_binary_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "08_C_multi_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "08_C_scan_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "08_C_a_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "08_D_c_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "08_D_b_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "08_D_binary_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "08_D_multi_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "08_D_scan_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "08_D_a_0"
+    },
+    {
+     "farm": 8,
+     "stratum": 2,
+     "size": 64,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "08_D_d_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 9,
+    "stratum": 2,
+    "rep": 1,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 67378632155051,
+     "archive": 171745337656775,
+     "retention": 75712625203557,
+     "service": 156282815680156,
+     "fees": 153281146852349,
+     "blocks": 5988292355739,
+     "bands": 192448549808522,
+     "order": 187725487298658,
+     "outcomes": 5432080098373
+    }
+   },
+   "runs": [
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "09_P0_b_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "09_P0_binary_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "09_P0_multi_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "09_P0_scan_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "09_P0_a_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "09_P0_d_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "09_P0_c_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "09_P0_a_1"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "09_P0_scan_1"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "09_P0_binary_1"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "09_P1_binary_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "09_P1_multi_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "09_P1_scan_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "09_P1_a_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "09_P1_d_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "09_P1_c_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "09_P1_b_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "09_P2_multi_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "09_P2_scan_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "09_P2_a_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "09_P2_d_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "09_P2_c_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "09_P2_b_0"
+    },
+    {
+     "farm": 9,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "09_P2_binary_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 10,
+    "stratum": 2,
+    "rep": 2,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 125019595874694,
+     "archive": 160347082123491,
+     "retention": 109105472949774,
+     "service": 23562131949251,
+     "fees": 162210063332903,
+     "blocks": 147645173852697,
+     "bands": 52178783298271,
+     "order": 25308044881526,
+     "outcomes": 213371708518283
+    }
+   },
+   "runs": [
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "10_P0_scan_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "10_P0_a_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "10_P0_d_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "10_P0_c_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "10_P0_b_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "10_P0_binary_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "10_P0_multi_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "10_P0_binary_1"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "10_P0_a_1"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "10_P0_scan_1"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "10_P1_a_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "10_P1_d_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "10_P1_c_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "10_P1_b_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "10_P1_binary_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "10_P1_multi_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "10_P1_scan_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "10_P2_d_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "10_P2_c_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "10_P2_b_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "10_P2_binary_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "10_P2_multi_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "10_P2_scan_0"
+    },
+    {
+     "farm": 10,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "10_P2_a_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 11,
+    "stratum": 2,
+    "rep": 3,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 113884939196053,
+     "archive": 38918468341812,
+     "retention": 234403338946088,
+     "service": 59649246655968,
+     "fees": 47613757038992,
+     "blocks": 247811649738940,
+     "bands": 1426678416304,
+     "order": 35497218638050,
+     "outcomes": 114402125993635
+    }
+   },
+   "runs": [
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "11_P0_c_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "11_P0_b_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "11_P0_binary_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "11_P0_multi_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "11_P0_scan_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "11_P0_a_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "11_P0_d_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "11_P0_a_1"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "11_P0_scan_1"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "11_P0_binary_1"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "11_P1_b_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "11_P1_binary_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "11_P1_multi_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "11_P1_scan_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "11_P1_a_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "11_P1_d_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "11_P1_c_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "11_P2_binary_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "11_P2_multi_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "11_P2_scan_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "11_P2_a_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "11_P2_d_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "11_P2_c_0"
+    },
+    {
+     "farm": 11,
+     "stratum": 2,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "11_P2_b_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 12,
+    "stratum": 3,
+    "rep": 0,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 86127166607147,
+     "archive": 24352792714042,
+     "retention": 87028991183127,
+     "service": 43349903102145,
+     "fees": 278548733339459,
+     "blocks": 227976781374503,
+     "bands": 147680810253188,
+     "order": 277482624038686,
+     "outcomes": 89307629706950
+    }
+   },
+   "runs": [
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "12_P0_multi_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "12_P0_scan_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "12_P0_a_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "12_P0_d_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "12_P0_c_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "12_P0_b_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "12_P0_binary_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "12_P0_binary_1"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "12_P0_a_1"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "12_P0_scan_1"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "12_P1_scan_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "12_P1_a_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "12_P1_d_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "12_P1_c_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "12_P1_b_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "12_P1_binary_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "12_P1_multi_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "12_P2_a_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "12_P2_d_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "12_P2_c_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "12_P2_b_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "12_P2_binary_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "12_P2_multi_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "12_P2_scan_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "12_A_d_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "12_A_c_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "12_A_b_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "12_A_binary_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "12_A_multi_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "12_A_scan_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "12_A_a_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "12_B_c_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "12_B_b_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "12_B_binary_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "12_B_multi_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "12_B_scan_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "12_B_a_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "12_B_d_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "12_C_b_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "12_C_binary_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "12_C_multi_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "12_C_scan_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "12_C_a_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "12_C_d_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "12_C_c_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "12_D_binary_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "12_D_multi_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "12_D_scan_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "12_D_a_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "12_D_d_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "12_D_c_0"
+    },
+    {
+     "farm": 12,
+     "stratum": 3,
+     "size": 64,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "12_D_b_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 13,
+    "stratum": 3,
+    "rep": 1,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 185165867552938,
+     "archive": 23952832957059,
+     "retention": 213761077736567,
+     "service": 189794024302649,
+     "fees": 162185118380032,
+     "blocks": 53888226423263,
+     "bands": 210235119903374,
+     "order": 131345185928778,
+     "outcomes": 144415910240595
+    }
+   },
+   "runs": [
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "13_P0_multi_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "13_P0_scan_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "13_P0_a_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "13_P0_d_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "13_P0_c_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "13_P0_b_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "13_P0_binary_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "13_P0_binary_1"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "13_P0_a_1"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "13_P0_scan_1"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "13_P1_scan_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "13_P1_a_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "13_P1_d_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "13_P1_c_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "13_P1_b_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "13_P1_binary_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "13_P1_multi_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "13_P2_a_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "13_P2_d_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "13_P2_c_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "13_P2_b_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "13_P2_binary_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "13_P2_multi_0"
+    },
+    {
+     "farm": 13,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "13_P2_scan_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 14,
+    "stratum": 3,
+    "rep": 2,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 10864155811209,
+     "archive": 112306925638673,
+     "retention": 160082109389543,
+     "service": 10956564889627,
+     "fees": 14943167329244,
+     "blocks": 182136307901134,
+     "bands": 245646886155540,
+     "order": 125575728947907,
+     "outcomes": 37957563350052
+    }
+   },
+   "runs": [
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "14_P0_d_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "14_P0_c_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "14_P0_b_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "14_P0_binary_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "14_P0_multi_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "14_P0_scan_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "14_P0_a_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "14_P0_a_1"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "14_P0_scan_1"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "14_P0_binary_1"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "14_P1_c_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "14_P1_b_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "14_P1_binary_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "14_P1_multi_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "14_P1_scan_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "14_P1_a_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "14_P1_d_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "14_P2_b_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "14_P2_binary_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "14_P2_multi_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "14_P2_scan_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "14_P2_a_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "14_P2_d_0"
+    },
+    {
+     "farm": 14,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "14_P2_c_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 15,
+    "stratum": 3,
+    "rep": 3,
+    "size": 64,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 148259141362396,
+     "archive": 9770203786165,
+     "retention": 250251347147463,
+     "service": 274541081898016,
+     "fees": 277180561586638,
+     "blocks": 157936191760135,
+     "bands": 173021251152272,
+     "order": 276581567130828,
+     "outcomes": 173461654435981
+    }
+   },
+   "runs": [
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "15_P0_binary_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "15_P0_multi_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "15_P0_scan_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "15_P0_a_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "15_P0_d_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "15_P0_c_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "15_P0_b_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "15_P0_a_1"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "15_P0_scan_1"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "15_P0_binary_1"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "15_P1_multi_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "15_P1_scan_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "15_P1_a_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "15_P1_d_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "15_P1_c_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "15_P1_b_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "15_P1_binary_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "15_P2_scan_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "15_P2_a_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "15_P2_d_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "15_P2_c_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "15_P2_b_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "15_P2_binary_0"
+    },
+    {
+     "farm": 15,
+     "stratum": 3,
+     "size": 64,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "15_P2_multi_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 16,
+    "stratum": 4,
+    "rep": 0,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 63272895646413,
+     "archive": 224867548463772,
+     "retention": 218357468507234,
+     "service": 92082221455093,
+     "fees": 111505325461391,
+     "blocks": 60734154501367,
+     "bands": 143040706853953,
+     "order": 21445802296214,
+     "outcomes": 58492757288076
+    }
+   },
+   "runs": [
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "16_P0_a_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "16_P0_d_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "16_P0_c_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "16_P0_b_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "16_P0_binary_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "16_P0_multi_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "16_P0_scan_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 7,
+     "uid": "16_P0_scan_1"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 8,
+     "uid": "16_P0_binary_1"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 9,
+     "uid": "16_P0_a_1"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "16_P1_d_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "16_P1_c_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "16_P1_b_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "16_P1_binary_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "16_P1_multi_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "16_P1_scan_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "16_P1_a_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "16_P2_c_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "16_P2_b_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "16_P2_binary_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "16_P2_multi_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "16_P2_scan_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "16_P2_a_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "16_P2_d_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "16_A_b_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "16_A_binary_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "16_A_multi_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "16_A_scan_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "16_A_a_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "16_A_d_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "16_A_c_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "16_B_binary_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "16_B_multi_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "16_B_scan_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "16_B_a_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "16_B_d_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "16_B_c_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "16_B_b_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "16_C_multi_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "16_C_scan_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "16_C_a_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "16_C_d_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "16_C_c_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "16_C_b_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "16_C_binary_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "16_D_scan_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "16_D_a_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "16_D_d_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "16_D_c_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "16_D_b_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "16_D_binary_0"
+    },
+    {
+     "farm": 16,
+     "stratum": 4,
+     "size": 128,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "16_D_multi_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 17,
+    "stratum": 4,
+    "rep": 1,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 176351082027474,
+     "archive": 172004639810975,
+     "retention": 230501744021998,
+     "service": 93144766715288,
+     "fees": 273803250708299,
+     "blocks": 207269951121381,
+     "bands": 136649762313849,
+     "order": 97647995865729,
+     "outcomes": 99024163702260
+    }
+   },
+   "runs": [
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "17_P0_a_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "17_P0_d_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "17_P0_c_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "17_P0_b_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "17_P0_binary_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "17_P0_multi_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "17_P0_scan_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 7,
+     "uid": "17_P0_scan_1"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 8,
+     "uid": "17_P0_binary_1"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 9,
+     "uid": "17_P0_a_1"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "17_P1_d_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "17_P1_c_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "17_P1_b_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "17_P1_binary_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "17_P1_multi_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "17_P1_scan_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "17_P1_a_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "17_P2_c_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "17_P2_b_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "17_P2_binary_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "17_P2_multi_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "17_P2_scan_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "17_P2_a_0"
+    },
+    {
+     "farm": 17,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "17_P2_d_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 18,
+    "stratum": 4,
+    "rep": 2,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 214618025882130,
+     "archive": 188563929487941,
+     "retention": 203881743943627,
+     "service": 200022252421081,
+     "fees": 276057207463180,
+     "blocks": 166725046730371,
+     "bands": 47734689764792,
+     "order": 186702085393348,
+     "outcomes": 21112146774030
+    }
+   },
+   "runs": [
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "18_P0_b_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "18_P0_binary_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "18_P0_multi_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "18_P0_scan_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "18_P0_a_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "18_P0_d_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "18_P0_c_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "18_P0_a_1"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "18_P0_scan_1"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "18_P0_binary_1"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "18_P1_binary_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "18_P1_multi_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "18_P1_scan_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "18_P1_a_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "18_P1_d_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "18_P1_c_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "18_P1_b_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "18_P2_multi_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "18_P2_scan_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "18_P2_a_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "18_P2_d_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "18_P2_c_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "18_P2_b_0"
+    },
+    {
+     "farm": 18,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "18_P2_binary_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 19,
+    "stratum": 4,
+    "rep": 3,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 268046645569633,
+     "archive": 235198701666253,
+     "retention": 161177015027800,
+     "service": 238072633363107,
+     "fees": 105194679729070,
+     "blocks": 38930036251332,
+     "bands": 271389912300209,
+     "order": 1099932187474,
+     "outcomes": 2476940119324
+    }
+   },
+   "runs": [
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "19_P0_scan_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "19_P0_a_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "19_P0_d_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "19_P0_c_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "19_P0_b_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "19_P0_binary_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "19_P0_multi_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "19_P0_binary_1"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "19_P0_a_1"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "19_P0_scan_1"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "19_P1_a_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "19_P1_d_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "19_P1_c_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "19_P1_b_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "19_P1_binary_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "19_P1_multi_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "19_P1_scan_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "19_P2_d_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "19_P2_c_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "19_P2_b_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "19_P2_binary_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "19_P2_multi_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "19_P2_scan_0"
+    },
+    {
+     "farm": 19,
+     "stratum": 4,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "19_P2_a_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 20,
+    "stratum": 5,
+    "rep": 0,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 129270002651149,
+     "archive": 194695344531824,
+     "retention": 141646293768807,
+     "service": 73425563082905,
+     "fees": 109869569376928,
+     "blocks": 135967765464496,
+     "bands": 63583277107860,
+     "order": 163415719015273,
+     "outcomes": 17280436262179
+    }
+   },
+   "runs": [
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "20_P0_c_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "20_P0_b_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "20_P0_binary_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "20_P0_multi_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "20_P0_scan_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "20_P0_a_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "20_P0_d_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "20_P0_a_1"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "20_P0_scan_1"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "20_P0_binary_1"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "20_P1_b_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "20_P1_binary_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "20_P1_multi_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "20_P1_scan_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "20_P1_a_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "20_P1_d_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "20_P1_c_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "20_P2_binary_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "20_P2_multi_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "20_P2_scan_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "20_P2_a_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "20_P2_d_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "20_P2_c_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "20_P2_b_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "20_A_multi_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "20_A_scan_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "20_A_a_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "20_A_d_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "20_A_c_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "20_A_b_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "20_A_binary_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "20_B_scan_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "20_B_a_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "20_B_d_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "20_B_c_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "20_B_b_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "20_B_binary_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "20_B_multi_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "20_C_a_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "20_C_d_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "20_C_c_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "20_C_b_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "20_C_binary_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "20_C_multi_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "20_C_scan_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "20_D_d_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "20_D_c_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "20_D_b_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "20_D_binary_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "20_D_multi_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "20_D_scan_0"
+    },
+    {
+     "farm": 20,
+     "stratum": 5,
+     "size": 128,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "20_D_a_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 21,
+    "stratum": 5,
+    "rep": 1,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 49218056020288,
+     "archive": 233875370429141,
+     "retention": 251741110963705,
+     "service": 126963210146450,
+     "fees": 238566614720395,
+     "blocks": 103874167889865,
+     "bands": 114566821822598,
+     "order": 61237791091538,
+     "outcomes": 243322241750890
+    }
+   },
+   "runs": [
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "21_P0_c_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "21_P0_b_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "21_P0_binary_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "21_P0_multi_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "21_P0_scan_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "21_P0_a_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "21_P0_d_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "21_P0_a_1"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "21_P0_scan_1"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "21_P0_binary_1"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "21_P1_b_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "21_P1_binary_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "21_P1_multi_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "21_P1_scan_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "21_P1_a_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "21_P1_d_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "21_P1_c_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "21_P2_binary_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "21_P2_multi_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "21_P2_scan_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "21_P2_a_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "21_P2_d_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "21_P2_c_0"
+    },
+    {
+     "farm": 21,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "21_P2_b_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 22,
+    "stratum": 5,
+    "rep": 2,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 20903415573045,
+     "archive": 107692059517317,
+     "retention": 271212037655377,
+     "service": 24133670561284,
+     "fees": 120301025676679,
+     "blocks": 219083231486521,
+     "bands": 55851717785574,
+     "order": 241387800371326,
+     "outcomes": 274724258252541
+    }
+   },
+   "runs": [
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "22_P0_multi_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "22_P0_scan_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "22_P0_a_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "22_P0_d_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "22_P0_c_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "22_P0_b_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "22_P0_binary_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "22_P0_binary_1"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "22_P0_a_1"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "22_P0_scan_1"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "22_P1_scan_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "22_P1_a_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "22_P1_d_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "22_P1_c_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "22_P1_b_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "22_P1_binary_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "22_P1_multi_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "22_P2_a_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "22_P2_d_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "22_P2_c_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "22_P2_b_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "22_P2_binary_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "22_P2_multi_0"
+    },
+    {
+     "farm": 22,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "22_P2_scan_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 23,
+    "stratum": 5,
+    "rep": 3,
+    "size": 128,
+    "retention": 0.25,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 52796270050465,
+     "archive": 200121862953552,
+     "retention": 145241320044052,
+     "service": 196974188927500,
+     "fees": 249217655772167,
+     "blocks": 101725001924847,
+     "bands": 1465348828327,
+     "order": 184720311065862,
+     "outcomes": 135676512164431
+    }
+   },
+   "runs": [
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "23_P0_d_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "23_P0_c_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "23_P0_b_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "23_P0_binary_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "23_P0_multi_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "23_P0_scan_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "23_P0_a_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "23_P0_a_1"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "23_P0_scan_1"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "23_P0_binary_1"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "23_P1_c_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "23_P1_b_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "23_P1_binary_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "23_P1_multi_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "23_P1_scan_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "23_P1_a_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "23_P1_d_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "23_P2_b_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "23_P2_binary_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "23_P2_multi_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "23_P2_scan_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "23_P2_a_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "23_P2_d_0"
+    },
+    {
+     "farm": 23,
+     "stratum": 5,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "23_P2_c_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 24,
+    "stratum": 6,
+    "rep": 0,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 156953564051159,
+     "archive": 251030906309962,
+     "retention": 205535021120875,
+     "service": 122332902208134,
+     "fees": 110600786053958,
+     "blocks": 220659482551746,
+     "bands": 108557194989281,
+     "order": 158775158110850,
+     "outcomes": 220543548250961
+    }
+   },
+   "runs": [
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "24_P0_binary_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "24_P0_multi_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "24_P0_scan_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "24_P0_a_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "24_P0_d_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "24_P0_c_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "24_P0_b_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "24_P0_a_1"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "24_P0_scan_1"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "24_P0_binary_1"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "24_P1_multi_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "24_P1_scan_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "24_P1_a_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "24_P1_d_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "24_P1_c_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "24_P1_b_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "24_P1_binary_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "24_P2_scan_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "24_P2_a_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "24_P2_d_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "24_P2_c_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "24_P2_b_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "24_P2_binary_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "24_P2_multi_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "24_A_a_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "24_A_d_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "24_A_c_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "24_A_b_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "24_A_binary_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "24_A_multi_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "24_A_scan_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "24_B_d_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "24_B_c_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "24_B_b_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "24_B_binary_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "24_B_multi_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "24_B_scan_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "24_B_a_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "24_C_c_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "24_C_b_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "24_C_binary_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "24_C_multi_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "24_C_scan_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "24_C_a_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "24_C_d_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "24_D_b_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "24_D_binary_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "24_D_multi_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "24_D_scan_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "24_D_a_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "24_D_d_0"
+    },
+    {
+     "farm": 24,
+     "stratum": 6,
+     "size": 128,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "24_D_c_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 25,
+    "stratum": 6,
+    "rep": 1,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 163653999848292,
+     "archive": 150949999298187,
+     "retention": 80635206056358,
+     "service": 239648705722998,
+     "fees": 116425239587048,
+     "blocks": 179928623178931,
+     "bands": 210590996573921,
+     "order": 30956668380757,
+     "outcomes": 185326732933180
+    }
+   },
+   "runs": [
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "25_P0_binary_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "25_P0_multi_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "25_P0_scan_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "25_P0_a_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "25_P0_d_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "25_P0_c_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "25_P0_b_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "25_P0_a_1"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "25_P0_scan_1"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "25_P0_binary_1"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "25_P1_multi_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "25_P1_scan_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "25_P1_a_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "25_P1_d_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "25_P1_c_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "25_P1_b_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "25_P1_binary_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "25_P2_scan_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "25_P2_a_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "25_P2_d_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "25_P2_c_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "25_P2_b_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "25_P2_binary_0"
+    },
+    {
+     "farm": 25,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "25_P2_multi_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 26,
+    "stratum": 6,
+    "rep": 2,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 234545163985465,
+     "archive": 236246408881291,
+     "retention": 41374611314791,
+     "service": 161243367150060,
+     "fees": 266316257723138,
+     "blocks": 40931358925830,
+     "bands": 260497049641280,
+     "order": 30369784836551,
+     "outcomes": 29291651413975
+    }
+   },
+   "runs": [
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "26_P0_a_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "26_P0_d_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "26_P0_c_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "26_P0_b_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "26_P0_binary_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "26_P0_multi_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "26_P0_scan_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 7,
+     "uid": "26_P0_scan_1"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 8,
+     "uid": "26_P0_binary_1"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 9,
+     "uid": "26_P0_a_1"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "26_P1_d_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "26_P1_c_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "26_P1_b_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "26_P1_binary_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "26_P1_multi_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "26_P1_scan_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "26_P1_a_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "26_P2_c_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "26_P2_b_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "26_P2_binary_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "26_P2_multi_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "26_P2_scan_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "26_P2_a_0"
+    },
+    {
+     "farm": 26,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "26_P2_d_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 27,
+    "stratum": 6,
+    "rep": 3,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "balanced",
+    "seeds": {
+     "geometry": 10559643610742,
+     "archive": 239576051495519,
+     "retention": 164322077661611,
+     "service": 13842746366170,
+     "fees": 172433583206542,
+     "blocks": 252306795747134,
+     "bands": 208910591921838,
+     "order": 123865600453527,
+     "outcomes": 34393949286831
+    }
+   },
+   "runs": [
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "27_P0_b_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "27_P0_binary_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "27_P0_multi_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "27_P0_scan_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "27_P0_a_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "27_P0_d_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "27_P0_c_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "27_P0_a_1"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "27_P0_scan_1"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "27_P0_binary_1"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "27_P1_binary_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "27_P1_multi_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "27_P1_scan_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "27_P1_a_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "27_P1_d_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "27_P1_c_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "27_P1_b_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "27_P2_multi_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "27_P2_scan_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "27_P2_a_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "27_P2_d_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "27_P2_c_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "27_P2_b_0"
+    },
+    {
+     "farm": 27,
+     "stratum": 6,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "27_P2_binary_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 28,
+    "stratum": 7,
+    "rep": 0,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 177622644810707,
+     "archive": 49811175300287,
+     "retention": 65281148439427,
+     "service": 172811366643155,
+     "fees": 18364572613819,
+     "blocks": 94570711102540,
+     "bands": 92581834678837,
+     "order": 58053381323071,
+     "outcomes": 193759339845882
+    }
+   },
+   "runs": [
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "28_P0_scan_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "28_P0_a_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "28_P0_d_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "28_P0_c_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "28_P0_b_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "28_P0_binary_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "28_P0_multi_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "28_P0_binary_1"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "28_P0_a_1"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "28_P0_scan_1"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "28_P1_a_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "28_P1_d_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "28_P1_c_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "28_P1_b_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "28_P1_binary_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "28_P1_multi_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "28_P1_scan_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "28_P2_d_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "28_P2_c_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "28_P2_b_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "28_P2_binary_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "28_P2_multi_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "28_P2_scan_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "28_P2_a_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "A",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "28_A_c_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "A",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "28_A_b_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "A",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "28_A_binary_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "A",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "28_A_multi_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "A",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "28_A_scan_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "A",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "28_A_a_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "A",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "28_A_d_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "B",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "28_B_b_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "B",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "28_B_binary_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "B",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "28_B_multi_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "B",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "28_B_scan_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "B",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "28_B_a_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "B",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "28_B_d_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "B",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "28_B_c_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "C",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "28_C_binary_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "C",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "28_C_multi_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "C",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "28_C_scan_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "C",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "28_C_a_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "C",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "28_C_d_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "C",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "28_C_c_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "C",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "28_C_b_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "D",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "28_D_multi_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "D",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "28_D_scan_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "D",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "28_D_a_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "D",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "28_D_d_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "D",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "28_D_c_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "D",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "28_D_b_0"
+    },
+    {
+     "farm": 28,
+     "stratum": 7,
+     "size": 128,
+     "source": "D",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "28_D_binary_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 29,
+    "stratum": 7,
+    "rep": 1,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 87576904909869,
+     "archive": 3650802176335,
+     "retention": 47915724764521,
+     "service": 263767189567625,
+     "fees": 55983847521381,
+     "blocks": 146059228964117,
+     "bands": 69823325109758,
+     "order": 22149522545200,
+     "outcomes": 144716507780411
+    }
+   },
+   "runs": [
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "29_P0_scan_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "29_P0_a_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "29_P0_d_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "29_P0_c_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "29_P0_b_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "29_P0_binary_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "29_P0_multi_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "29_P0_binary_1"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "29_P0_a_1"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "29_P0_scan_1"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "29_P1_a_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "29_P1_d_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "29_P1_c_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "29_P1_b_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "29_P1_binary_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "29_P1_multi_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "29_P1_scan_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 0,
+     "uid": "29_P2_d_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 1,
+     "uid": "29_P2_c_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 2,
+     "uid": "29_P2_b_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 3,
+     "uid": "29_P2_binary_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 4,
+     "uid": "29_P2_multi_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 5,
+     "uid": "29_P2_scan_0"
+    },
+    {
+     "farm": 29,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 6,
+     "uid": "29_P2_a_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 30,
+    "stratum": 7,
+    "rep": 2,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 136365047245479,
+     "archive": 184979183223626,
+     "retention": 216063920897307,
+     "service": 217064338237582,
+     "fees": 138592872463036,
+     "blocks": 52733715263514,
+     "bands": 8715933191602,
+     "order": 31679920906313,
+     "outcomes": 8264134537511
+    }
+   },
+   "runs": [
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 0,
+     "uid": "30_P0_c_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 1,
+     "uid": "30_P0_b_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 2,
+     "uid": "30_P0_binary_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 3,
+     "uid": "30_P0_multi_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 4,
+     "uid": "30_P0_scan_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 5,
+     "uid": "30_P0_a_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 6,
+     "uid": "30_P0_d_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 7,
+     "uid": "30_P0_a_1"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 8,
+     "uid": "30_P0_scan_1"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 9,
+     "uid": "30_P0_binary_1"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 0,
+     "uid": "30_P1_b_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 1,
+     "uid": "30_P1_binary_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 2,
+     "uid": "30_P1_multi_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 3,
+     "uid": "30_P1_scan_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 4,
+     "uid": "30_P1_a_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 5,
+     "uid": "30_P1_d_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 6,
+     "uid": "30_P1_c_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 0,
+     "uid": "30_P2_binary_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 1,
+     "uid": "30_P2_multi_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 2,
+     "uid": "30_P2_scan_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 3,
+     "uid": "30_P2_a_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 4,
+     "uid": "30_P2_d_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 5,
+     "uid": "30_P2_c_0"
+    },
+    {
+     "farm": 30,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 6,
+     "uid": "30_P2_b_0"
+    }
+   ]
+  },
+  {
+   "spec": {
+    "farm": 31,
+    "stratum": 7,
+    "rep": 3,
+    "size": 128,
+    "retention": 0.75,
+    "assignment": "concentrated",
+    "seeds": {
+     "geometry": 14595025397224,
+     "archive": 246822199707565,
+     "retention": 40742508108445,
+     "service": 230377698640186,
+     "fees": 219711754822910,
+     "blocks": 114513272683547,
+     "bands": 255425781209479,
+     "order": 19363844059453,
+     "outcomes": 149364239234700
+    }
+   },
+   "runs": [
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "multi",
+     "repeat": 0,
+     "position": 0,
+     "uid": "31_P0_multi_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 0,
+     "position": 1,
+     "uid": "31_P0_scan_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 0,
+     "position": 2,
+     "uid": "31_P0_a_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "d",
+     "repeat": 0,
+     "position": 3,
+     "uid": "31_P0_d_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "c",
+     "repeat": 0,
+     "position": 4,
+     "uid": "31_P0_c_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "b",
+     "repeat": 0,
+     "position": 5,
+     "uid": "31_P0_b_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 0,
+     "position": 6,
+     "uid": "31_P0_binary_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "binary",
+     "repeat": 1,
+     "position": 7,
+     "uid": "31_P0_binary_1"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "a",
+     "repeat": 1,
+     "position": 8,
+     "uid": "31_P0_a_1"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P0",
+     "method": "scan",
+     "repeat": 1,
+     "position": 9,
+     "uid": "31_P0_scan_1"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "scan",
+     "repeat": 0,
+     "position": 0,
+     "uid": "31_P1_scan_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "a",
+     "repeat": 0,
+     "position": 1,
+     "uid": "31_P1_a_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "d",
+     "repeat": 0,
+     "position": 2,
+     "uid": "31_P1_d_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "c",
+     "repeat": 0,
+     "position": 3,
+     "uid": "31_P1_c_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "b",
+     "repeat": 0,
+     "position": 4,
+     "uid": "31_P1_b_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "binary",
+     "repeat": 0,
+     "position": 5,
+     "uid": "31_P1_binary_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P1",
+     "method": "multi",
+     "repeat": 0,
+     "position": 6,
+     "uid": "31_P1_multi_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "a",
+     "repeat": 0,
+     "position": 0,
+     "uid": "31_P2_a_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "d",
+     "repeat": 0,
+     "position": 1,
+     "uid": "31_P2_d_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "c",
+     "repeat": 0,
+     "position": 2,
+     "uid": "31_P2_c_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "b",
+     "repeat": 0,
+     "position": 3,
+     "uid": "31_P2_b_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "binary",
+     "repeat": 0,
+     "position": 4,
+     "uid": "31_P2_binary_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "multi",
+     "repeat": 0,
+     "position": 5,
+     "uid": "31_P2_multi_0"
+    },
+    {
+     "farm": 31,
+     "stratum": 7,
+     "size": 128,
+     "source": "P2",
+     "method": "scan",
+     "repeat": 0,
+     "position": 6,
+     "uid": "31_P2_scan_0"
+    }
+   ]
+  }
+ ]
+}

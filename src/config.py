@@ -130,3 +130,25 @@ variation_N100_concentrated_R25_m1,100,concentrated,0.25,221761544493816,75783,7
 variation_N100_concentrated_R75_m0,100,concentrated,0.75,97445092311392,126234,76156,90887,14
 variation_N100_concentrated_R75_m1,100,concentrated,0.75,137307784719808,113842,80539,95168,16
 '''
+
+# Notebook 03. Timing only. Do not change the v2 geometry or seed constants.
+P3_METHODS = ("a", "b", "c", "d", "multi", "binary", "scan")
+P3_REPEATS = ("a", "binary", "scan")
+P3_LAYOUTS = {64:(4,16), 128:(8,16)}
+P3_PER = 4
+P3_FIRST = 3
+P3_DEADLINES = (2,5,10,20,30)
+P3_LIMIT = max(P3_DEADLINES)
+P3_RATES = (.95,.90)
+P3_TARGETS = dict(flights=.10,cost=5.,completion=.05,greedy=.05)
+P3_DRAWS, P3_SEED, P3_MIN, P3_UNDEFINED = 10000,72931,144,.01
+P3_TOL = 1e-6
+P3_STREAMS = ("geometry","archive","retention","service","fees","blocks","bands","order","outcomes")
+P3_THREADS = ("OMP_NUM_THREADS","MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","NUMEXPR_NUM_THREADS","BLIS_NUM_THREADS","VECLIB_MAXIMUM_THREADS")
+P3_DATA = DATA / "03_timing"
+P3_REPORTS = REPORTS / "03_timing"
+P3_DECISIONS = DOCS / "03_timing"
+P3_TEST = "test_timing.py"
+P3_ENGINE = SRC / "pilot_engine.py"
+P3_MODULES = CORE + ("baselines","pilot_scene","pilot_methods","pilot_engine")
+P3_WARM = "refly3-fixture"
