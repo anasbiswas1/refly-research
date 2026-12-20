@@ -110,3 +110,9 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- manuscript-evidence-6cbc33e51f2856143086997a8860c584c5089f86 -->
 
 [Tables, figures and claims](manuscript_evidence.md) use the existing study releases. Keep the 151 paired savings cases separate from the 200 additional plans. Compare search quality against greedy with the same replay rights. Report the change under an unlimited budget and the higher execution charges alongside the completion gains. No new study cases were added.
+
+## Scale study
+
+<!-- scale-2297cd1089444e680f7a6c5551ff1db74061e4428ee55d72f6829c5514a38592 -->
+
+[Scale results](../reports/11_scale/summary.md) use 60 new farms of 128 to 2048 panels in the `refly3-scale` namespace, three service withdrawals each and 30 seconds per call. At 2048 panels the two-flight limit refused 34 of 36 started withdrawals because more flights were needed. Without the limit REFLY proved 36 flight minima (mean 27.1 flights) and 27 prices and saved 1818 flights against reassign-and-refly on 34 shared withdrawals. The MILP without a limit proved 5.
