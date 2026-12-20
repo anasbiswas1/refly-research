@@ -1,0 +1,130 @@
+{
+ "farm4": {
+  "new_processed": 3,
+  "new_unused": 8,
+  "mission": 2,
+  "historic": 2
+ },
+ "pairs_cases": 432,
+ "budget_net": 1089,
+ "flight_test": {
+  "14": [
+   13,
+   14,
+   15,
+   37,
+   38,
+   39,
+   41,
+   42,
+   43
+  ],
+  "15": [
+   13,
+   15,
+   37,
+   38,
+   39,
+   41,
+   43
+  ],
+  "46": [
+   28,
+   29,
+   30,
+   31,
+   36,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54
+  ],
+  "47": [
+   12,
+   28,
+   29,
+   30,
+   31,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54
+  ],
+  "52": [
+   16,
+   17,
+   18,
+   20,
+   21,
+   22,
+   44,
+   45,
+   46,
+   52,
+   53,
+   54
+  ],
+  "53": [
+   16,
+   17,
+   18,
+   20,
+   21,
+   22,
+   44,
+   45,
+   46,
+   52,
+   53,
+   54
+  ],
+  "54": [
+   20,
+   21,
+   22,
+   24,
+   25,
+   26,
+   44,
+   45,
+   46,
+   48,
+   49,
+   50,
+   52,
+   53,
+   54
+  ],
+  "63": [
+   28,
+   29,
+   30,
+   48,
+   49,
+   50,
+   52,
+   53,
+   54
+  ]
+ },
+ "two_flight_routes": 21,
+ "plan_cost100": 11254,
+ "files": {
+  "figures/12_paper/framework.png": "76e9fd5ee7a3ec1ebfe8a770ebce584805e68e29b1e134c5f9817ffeddf8ebac",
+  "figures/12_paper/framework.pdf": "8c9fcf890417606914fb37877b18e1eb3de93257c51011f175122d27e8cca427",
+  "figures/12_paper/flight_test.png": "830e3e1c858178318777cc3c90588b33f8be19d8df9b983dcb5fa92685576ddb",
+  "figures/12_paper/flight_test.pdf": "cc508f5486f60feb8b202f8064aa2d14dea8dcb29a65f00d3ed5439f2375c6bc",
+  "figures/12_paper/farm4.png": "47b07a3393732d7f0d2cef7cfd0e34a2ad840b0ee22abcec72e71b1ad747a29c",
+  "figures/12_paper/farm4.pdf": "d2a77ad097074ff6433e87145da438b583b80bcd0dc0dff000d40ad14147fb75",
+  "figures/12_paper/pairs.png": "4284c952c7152e0952c25eabf262668458bd9f23048ea80a39df6d58df18415c",
+  "figures/12_paper/pairs.pdf": "f8e1a6902b693a591fd967ba0769b1b4f461400d4729867735719bd6cdbe4e6e",
+  "figures/12_paper/budget.png": "8fa8de886d618399e3a334a7e64417ca9de430d46c48c2b474ab8f8128f3d63b",
+  "figures/12_paper/budget.pdf": "d9bf6a2d43ceb0b9708fbc924302040cbbb8246cd355b457843780b8051a51da"
+ }
+}
