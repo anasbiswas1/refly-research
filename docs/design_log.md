@@ -146,3 +146,9 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- real-plant-16b -->
 
 [Check](../reports/16b_real_plant_check/summary.md): the one PV Hawk test that failed in notebook 16 compares JPEG files byte for byte. With the rule written before this check (same frames, other outputs equal, every image at least 40 dB from the authors' copy), the amended decision is no-go (19 of 19 images are below 40 dB).
+
+## Real plant, cause of the failing PV Hawk test
+
+<!-- real-plant-16c -->
+
+[Finding](../reports/16c_real_plant_cause/summary.md): with undistort=True, the setting before PV Hawk commit a92923e (26 January 2022), the images are the same as the authors' reference images of 20 January 2022. The no-go records of notebooks 16 and 16b are unchanged.

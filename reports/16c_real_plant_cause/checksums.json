@@ -1,0 +1,8 @@
+{
+ "files": {
+  "finding.json": "9f5aac93871263ce16b07f5cdc054241774cf357392443f0f174489bdc9bc2ce",
+  "images.csv": "1a9fc54e923f56c12f1a2974faa0a144faccd7698f57dd5165f5e0567ad85f1f",
+  "summary.md": "32eea1622dd3f2e6d78eef9433427ed7b64bf537f22d1497d3bde63b3fc8f333"
+ },
+ "stage": "16c_real_plant_cause"
+}

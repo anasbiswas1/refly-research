@@ -1,0 +1,38 @@
+{
+ "explained": true,
+ "files": [
+  {
+   "differences": 0,
+   "equal": true,
+   "file": "exif_overrides.json",
+   "first": "{}"
+  },
+  {
+   "differences": 0,
+   "equal": true,
+   "file": "camera_models_overrides.json",
+   "first": "{}"
+  },
+  {
+   "differences": 0,
+   "equal": true,
+   "file": "config.yaml",
+   "first": "{}"
+  },
+  {
+   "differences": 0,
+   "equal": true,
+   "file": "selected_images.avi",
+   "first": ""
+  }
+ ],
+ "names": {
+  "mine": 19,
+  "only_mine": [],
+  "only_theirs": [],
+  "same_names": true,
+  "theirs": 19
+ },
+ "protocol_sha256": "f7212d96e76350160001ae4ad0009d0445483a4ac511390bbcf34e2f04a57008",
+ "psnr_min": 40.0
+}

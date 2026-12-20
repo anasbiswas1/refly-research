@@ -42,6 +42,36 @@ class Check(unittest.TestCase):
             slow = dict(D16, reasons=D16["reasons"] + ["the projected detector time is 9.0 h, above 8 h"])
             self.assertFalse(K.decide(names, rows, FILES_OK, slow)["go"])
 
+    def test_explained_and_runner(self):
+        names = dict(same_names=True)
+        ok = [dict(shape_ok=True, same_bytes=True, psnr=math.inf), dict(shape_ok=True, same_bytes=False, psnr=45.0)]
+        self.assertTrue(K.explained(names, ok))
+        self.assertFalse(K.explained(names, ok + [dict(shape_ok=True, same_bytes=False, psnr=30.0)]))
+        self.assertFalse(K.explained(dict(same_names=False), ok))
+        self.assertFalse(K.explained(names, []))
+        self.assertIn("bound.arguments[\"undistort\"] = True", K.OLD_SETTING)
+        # The patch must work for calls that pass undistort by position or by name, or leave it out.
+        calls = []
+
+        class Capture:
+            def get_frame(self, index, preprocess=True, undistort=False, equalize_hist=True):
+                calls.append(undistort)
+
+            def get_next_frame(self, preprocess=True, undistort=False, equalize_hist=True):
+                return self.get_frame(0, preprocess, undistort, equalize_hist)
+
+        import types
+        fake = types.ModuleType("extractor.common")
+        fake.Capture = Capture
+        code = K.OLD_SETTING.replace("import extractor.common as _common", "_common = fake")
+        exec(code, {"fake": fake})
+        c = Capture()
+        c.get_next_frame(True, False, True)
+        c.get_frame(3, preprocess=True, undistort=False, equalize_hist=True)
+        c.get_frame(3)
+        self.assertEqual(calls, [True, True, True])
+        self.assertLess(K.RUNNER.index("import os, sys"), K.RUNNER.index("from extractor.mapping import prepare_opensfm"))
+
     def test_psnr(self):
         a = np.zeros((4, 4), np.uint8)
         b = a.copy()

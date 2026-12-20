@@ -49,11 +49,29 @@ print("RUNNER DONE")
 '''
 
 
-def run_prepare():
-    base = E.LOCAL / "check16b"
+# Before commit a92923e (26 January 2022) the images for OpenSfM were written undistorted.
+OLD_SETTING = """
+import inspect
+import extractor.common as _common
+_get_frame = _common.Capture.get_frame
+_signature = inspect.signature(_get_frame)
+def _undistorted(self, *args, **kwargs):
+    # get_next_frame passes undistort by position, so the call is bound before the flag is set.
+    bound = _signature.bind(self, *args, **kwargs)
+    bound.arguments["undistort"] = True
+    return _get_frame(*bound.args, **bound.kwargs)
+_common.Capture.get_frame = _undistorted
+"""
+
+
+def run_prepare(undistort=False):
+    base = E.LOCAL / ("check16c" if undistort else "check16b")
     shutil.rmtree(base, ignore_errors=True)
     base.mkdir(parents=True)
-    (base / "runner.py").write_text(RUNNER)
+    runner = RUNNER.replace("from extractor.mapping import prepare_opensfm",
+                            OLD_SETTING + "from extractor.mapping import prepare_opensfm") if undistort else RUNNER
+    assert (OLD_SETTING in runner) == undistort
+    (base / "runner.py").write_text(runner)
     code, out = E.run_inside("python /check/runner.py /check/out 2>&1", env={"CUDA_VISIBLE_DEVICES": "-1"},
                              binds=[(str(base), "/check")], timeout=3600)
     assert code == 0 and "RUNNER DONE" in out, out[-3000:]
@@ -163,3 +181,50 @@ def log_decision(decision):
                 f"from the authors' copy), the amended decision is {verdict}.\n")
         C.DESIGN_LOG.write_text(old.rstrip() + "\n\n" + note)
     assert C.DESIGN_LOG.read_text().count(marker) == 1
+
+
+# ----------------------------------------------------------------------------- notebook 16c
+CAUSE = C.REPORTS / "16c_real_plant_cause"
+CAUSE_PROTOCOL = C.DOCS / "real_plant_16c.md"
+
+
+def explained(names, images):
+    return bool(images) and names["same_names"] and all(
+        r["shape_ok"] and (r["same_bytes"] or r["psnr"] >= PSNR_MIN) for r in images)
+
+
+def publish_cause(names, images, files):
+    CAUSE.mkdir(parents=True, exist_ok=True)
+    finding = explained(names, images)
+    with open(CAUSE / "images.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(images[0]))
+        w.writeheader()
+        w.writerows(images)
+    E.write_json(CAUSE / "finding.json", dict(explained=finding, names=names, files=files, psnr_min=PSNR_MIN,
+                                               protocol_sha256=E.sha(CAUSE_PROTOCOL)))
+    finite = [r["psnr"] for r in images if r["psnr"] not in (None, math.inf)]
+    lines = ["# Real plant, the cause of the failing PV Hawk test (notebook 16c)", "",
+             f"Finding: the failing test is **{'explained' if finding else 'not explained'}** by reference images "
+             "made before commit a92923e.", "",
+             f"With undistort=True: {len(images)} images, {sum(r['same_bytes'] for r in images)} identical byte for "
+             f"byte, largest pixel difference {max((r['max_diff'] or 0) for r in images)} grey levels, lowest PSNR "
+             f"{min(finite) if finite else 'all identical'}.", "",
+             "The no-go decisions of notebooks 16 and 16b stay as they are."]
+    (CAUSE / "summary.md").write_text("\n".join(lines) + "\n")
+    index = {n: E.sha(CAUSE / n) for n in ("finding.json", "images.csv", "summary.md")}
+    E.write_json(CAUSE / "checksums.json", dict(stage="16c_real_plant_cause", files=index))
+    marker = "<!-- real-plant-16c -->"
+    old = C.DESIGN_LOG.read_text()
+    if marker not in old:
+        note = (f"## Real plant, cause of the failing PV Hawk test\n\n{marker}\n\n[Finding](../reports/16c_real_plant_cause/summary.md): "
+                f"with undistort=True, the setting before PV Hawk commit a92923e (26 January 2022), the images are "
+                f"{'the same as' if finding else 'still different from'} the authors' reference images of 20 January 2022. "
+                f"The no-go records of notebooks 16 and 16b are unchanged.\n")
+        C.DESIGN_LOG.write_text(old.rstrip() + "\n\n" + note)
+    assert C.DESIGN_LOG.read_text().count(marker) == 1
+    return finding, index
+
+
+def verify_cause():
+    idx = json.loads((CAUSE / "checksums.json").read_text())
+    return {n: E.sha(CAUSE / n) for n in idx["files"]} == idx["files"]
