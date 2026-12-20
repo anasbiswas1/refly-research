@@ -1,0 +1,22 @@
+{
+ "best_hours": 1.09,
+ "carried_from_16": [],
+ "go": false,
+ "image_versions": {
+  "python": "3.6.9",
+  "tensorflow": "1.15.2"
+ },
+ "limit_hours": 8.0,
+ "names": {
+  "mine": 19,
+  "only_mine": [],
+  "only_theirs": [],
+  "same_names": true,
+  "theirs": 19
+ },
+ "protocol_sha256": "f05daeec874b3965aac7e571f1966d22742655c71c2f4486e488074fc4a593bc",
+ "psnr_min": 40.0,
+ "reasons": [
+  "19 of 19 images are below 40 dB"
+ ]
+}

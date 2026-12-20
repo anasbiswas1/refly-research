@@ -140,3 +140,9 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- real-plant-16 -->
 
 [Decision](../reports/16_real_plant/summary.md): no-go (PV Hawk's own tests did not all pass in the container). Two public thermal scans of the same twelve rows of a real solar plant (PV Hawk release v1.0.0) and PV Hawk's own image, run through udocker; projected detector time for both scans 1.1 h, limit 8 h.
+
+## Real plant, the failing PV Hawk test
+
+<!-- real-plant-16b -->
+
+[Check](../reports/16b_real_plant_check/summary.md): the one PV Hawk test that failed in notebook 16 compares JPEG files byte for byte. With the rule written before this check (same frames, other outputs equal, every image at least 40 dB from the authors' copy), the amended decision is no-go (19 of 19 images are below 40 dB).

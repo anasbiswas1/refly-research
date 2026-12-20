@@ -1,0 +1,9 @@
+{
+ "files": {
+  "decision.json": "87d699d34a86d59702e02c4f492da4ac3fa7eddbd5717751e39d99519069160a",
+  "files.csv": "10cd80a8ceb03bc755a9a8814c3c7e87af9f4743218c32364d335c3c0ff1979d",
+  "images.csv": "9ebe881d57467355621837ebfdbb5d03cef4a45493369eebcf0f835e62a47828",
+  "summary.md": "b909c96893f37c6d5f181b3cf14e84e4957ac3d3d0192ef853e74df6a469a95f"
+ },
+ "stage": "16b_real_plant_check"
+}

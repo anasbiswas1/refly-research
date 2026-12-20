@@ -248,7 +248,9 @@ def prepare_container():
             udocker("setup", "--execmode=P1", CONTAINER, timeout=1800)
     code, out = run_inside("python -c \"import sys, tensorflow as tf; print(sys.version.split()[0], tf.__version__)\"",
                            env={"CUDA_VISIBLE_DEVICES": "-1", "TF_CPP_MIN_LOG_LEVEL": "3"}, timeout=1800)
-    versions = out.strip().splitlines()[-1].split() if code == 0 else ["?", "?"]
+    # udocker adds its own banner lines to the output, so the version line is found by its shape.
+    found = re.findall(r"^(\d+\.\d+\.\d+) (\d+\.\d+\.\d+)\s*$", out, re.M) if code == 0 else []
+    versions = list(found[-1]) if found else ["?", "?"]
     return dict(udocker=version[:2], image=IMAGE, hub_digest=IMAGE_DIGEST, stored_manifest=manifest_digest(),
                 source_commit=SOURCE_COMMIT, opensfm_built=built, host_gpu=host_gpu, exec_mode=mode,
                 gpu_in_container=gpu_ok, python_in_image=versions[0],
