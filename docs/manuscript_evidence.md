@@ -41,3 +41,24 @@ The six main tables and five supplementary tables are editable. Include the book
 Start with the paired flight and cost results. Use the equal-permission greedy comparison to discuss the search algorithm. Report the uncapped analysis alongside the two-flight result. Use the separate execution sample to discuss what happens when actions fail.
 
 Rebuild with notebook 10 after restoring releases 04 through 09. The portable package includes the source tables. Full traces, receipt logs, code and tests are available at the source revision.
+
+## Later studies and the current manuscript figures
+
+<!-- figures-14 -->
+
+The list above follows the notebook 10 numbering. Notebooks 11 to 14 added these releases:
+
+- [Scale study (notebook 11)](../reports/11_scale/summary.md): 60 farms of 128 to 2,048 panels, timed REFLY, row scan and MILP calls.
+- [Paper figures (notebook 12)](../reports/12_paper/): first versions of the manuscript figures.
+- [Refusal groups (notebook 13)](../reports/13_refusal_groups/summary.md): a checkable reason for each refusal and the re-timed two-flight calls.
+- [Figures in the house style (notebook 14)](../reports/14_house/figures.json): the figures below.
+
+The current manuscript uses these files:
+
+- **Figure 1.** The REFLY procedure. [PDF](../figures/14_house/framework.pdf) · [PNG](../figures/14_house/framework.png)
+- **Figure 2.** The flight test on farm 4. [PDF](../figures/14_house/flight_test.pdf) · [PNG](../figures/14_house/flight_test.png)
+- **Figure 3.** Farm 4 plan view. [PDF](../figures/14_house/farm4.pdf) · [PNG](../figures/14_house/farm4.png)
+- **Figure 4.** New flights for the same withdrawal. [PDF](../figures/14_house/pairs.pdf) · [PNG](../figures/14_house/pairs.png)
+- **Figure 5.** The flight budget. [PDF](../figures/14_house/budget.pdf) · [PNG](../figures/14_house/budget.png)
+- **Figure 6.** Larger farms. [PDF](../figures/14_house/scale.pdf) · [PNG](../figures/14_house/scale.png)
+- **Figure 7.** A refusal group. [PDF](../figures/14_house/groups.pdf) · [PNG](../figures/14_house/groups.png)

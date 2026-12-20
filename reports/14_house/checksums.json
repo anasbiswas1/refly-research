@@ -1,0 +1,25 @@
+{
+  "code": {
+    "house_figures.py": "c6722b3fd9857bb7925f33350fd21435154d4fcae3c878e96b8b6ca9e0656ad3",
+    "paper_figures.py": "da9ce6eca0f21bd87899bf3bec44deb07e6be66d41971f01cd9217f162475ff1",
+    "refusal_report.py": "2691f404f9f8a1f74262b77cf3ce98c121cadf673663855cf0285043bc56908d"
+  },
+  "files": {
+    "figures/14_house/framework.png": "7b933d6e363f4c25317625605a40ff277c94f91756c25337eacd53aeac63aee9",
+    "figures/14_house/framework.pdf": "93b8239f284ff22ffd544ebe3035a00d3ef47810979fac0506f23ce5ab58ad0a",
+    "figures/14_house/flight_test.png": "41729197b25aad859236b89a101137aa6a872e3412370c494eb8a972adb439c8",
+    "figures/14_house/flight_test.pdf": "c5b47b65c1739f8711c0d930afd0b7c869430df255d0241d4d7c6222aded4fdb",
+    "figures/14_house/farm4.png": "0e97aec0d811062c1a8c17886edb04313491ef5a45646f7b45e747325e5978b0",
+    "figures/14_house/farm4.pdf": "695beae103b2d94ab6174e0863d876bec85505b4d4c6d6e4323b0697a983fcf5",
+    "figures/14_house/pairs.png": "92b169a383dca0becbdb7e89014f94313d4a7bfe813dfa73d0ef267e4ab99ced",
+    "figures/14_house/pairs.pdf": "2859ad28a1c4c851e09b4281379e22d73698f69d0a0020ba791db04ae440ddff",
+    "figures/14_house/budget.png": "420303ca64ee6b8e90a7f38b0519ad9bfecc402e484ce1340838296d114fd16c",
+    "figures/14_house/budget.pdf": "b686baae0a400b9bc23ec61836b6745545f93b81e4339cb26b1f816d2734f442",
+    "figures/14_house/scale.png": "4022245bc234a03ade48b538780d2c74c1e19aea3cbe4fb91221b3f7591afbb6",
+    "figures/14_house/scale.pdf": "66de992de16c1a1d5a0d8fe125e98af09710050681fda5dcef4a90a5f6a54a31",
+    "figures/14_house/groups.png": "d3c557ff0161b51f2a1c588c324fc2efdf752a3557b4453ec860da3b04a52e03",
+    "figures/14_house/groups.pdf": "dd4de12c57c29321e65ce2a52b3cea47112b7139dfdccfad17179955d39b7f39",
+    "reports/14_house/figures.json": "f4a9b03bf4f77779f6c854344e5cc44c73851eed2acde4e9276a714fa7b026e9"
+  },
+  "id": "ac45dde72b4219c132d74465bcbd1fb154e3c746202e4393ebc452a6121d8eb3"
+}

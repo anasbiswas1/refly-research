@@ -122,3 +122,9 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- groups-9be3161a0657a154db7428762cb39763c0b492a1da9bf4dbce106f609c640e3a -->
 
 [Refusal-group results](../reports/13_refusal_groups/summary.md): a group of panels whose trip supports share no trip proves that at least that many new flights are needed, and its check rebuilds only those panels' pairs from raw frames. A confirmed group of three or more was found for 122 of 123 scale refusals and 334 of 416 planning refusals; the rest use the full check. Under the two-flight limit at 2048 panels, REFLY answered 12 withdrawals within two seconds (1 with the full check), median 3.05 s.
+
+## Manuscript figures in the house style
+
+<!-- figures-14 -->
+
+[Figure record](../reports/14_house/figures.json): the seven manuscript figures were redrawn from the committed releases (05, 06, 09, 11 and 13) with numbered colour panels, simple icons, one colour per method and Arial lettering of 8 pt or more at 6.48 in. No number changed; each figure re-derives its numbers from the reports, and the drawing fails if two labels overlap.
