@@ -1,0 +1,8 @@
+study,withdrawals,cases,"refusals, more than two flights",with a confirmed group of three or more,full check needed,"refusals, no legal pair",missing pair confirmed,median group on refusals,group equals the proved count,refusals with a proved count,group flights / proved flights,median ms to find and check,max ms to find and check
+planning,service,432,81,56,25,0,0,3,27,81,0.767741935484,2.719232,32.2381020001
+planning,camera,576,335,278,57,2,2,3,,0,,2.72020600005,9.36387899992
+scale,128 panels,36,11,11,0,0,0,3,6,11,0.853658536585,3.89953549984,27.452862
+scale,256 panels,33,18,18,0,0,0,4,6,18,0.790476190476,7.17035399998,62.7991459999
+scale,512 panels,36,26,25,1,0,0,6.5,14,26,0.85520361991,21.8503885001,109.995206
+scale,1024 panels,36,34,34,0,0,0,9.5,10,34,0.812260536398,64.4078615001,395.575377
+scale,2048 panels,36,34,34,0,0,0,20,5,34,0.826310380267,158.114102,857.426437

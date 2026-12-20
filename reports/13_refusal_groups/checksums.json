@@ -1,0 +1,25 @@
+{
+  "key": "9be3161a0657a154db7428762cb39763c0b492a1da9bf4dbce106f609c640e3a",
+  "analysis": {
+    "src/refusal_report.py": "2691f404f9f8a1f74262b77cf3ce98c121cadf673663855cf0285043bc56908d",
+    "tests/test_refusal_groups.py": "26ef98ea9185181200b022f0ec8afdee5bfa9ab98920cadb42b55ff3efc6ca5e",
+    "docs/refusal_groups_13.md": "b8ad90550173dd5e1d78e8fd7c35a009ade8f2954950d7acb9b1a7cd992c6190"
+  },
+  "files": {
+    "reports/13_refusal_groups/census.csv": "d86b054613139ce766f6cbd0584da1e6027a365c74b99b08f36e24d5d69f3bcd",
+    "reports/13_refusal_groups/census_table.csv": "d4fdff7f008f3e8a5d52e5dea3c8484ac1d413090303929c6a169598c44aa0c8",
+    "reports/13_refusal_groups/figures.json": "2c499e7cef5fb32c382a48576201dfe76f5c99ec63a7129c5e798bb77d8c607f",
+    "reports/13_refusal_groups/issues.csv": "748f946d8719e5260aaed620b1d52ca62c3901d359d0572720874d0bb7cd9f51",
+    "reports/13_refusal_groups/manifest.json": "7846f9c6ab89d539827439fc143ec402a8f27d3671be87985a3d7d4e04d7e193",
+    "reports/13_refusal_groups/summary.md": "05325f89278711d9b28999a8ea8b65afc4bf2a0eda6fc900487d8213c147bbf1",
+    "reports/13_refusal_groups/timed.csv": "e48797181ae23916d55ca00c4b19674dfa900f212dc9f1912af8bbea5d0f2330",
+    "reports/13_refusal_groups/timing.csv": "2b859710815247e7eb494cb344628177ebb137d8010bed694bfb103c9e24db03",
+    "figures/13_refusal_groups/framework.pdf": "2bb040de9a042829badc6ea035657d5938807412265fd82291f354eb4243c6b0",
+    "figures/13_refusal_groups/framework.png": "150fd7344a49f41ce16950379fa942cb4416bd038a77f9ed6ef1663ef988653b",
+    "figures/13_refusal_groups/groups.pdf": "232a671c1ec5b5c8fdba41927693f918b9648cc3bb51ec41bde9f3d187376877",
+    "figures/13_refusal_groups/groups.png": "16f839b0dafa7b6b03c001f3ca769eed70f76ec167ad86614d331bc6852e2b2e",
+    "figures/13_refusal_groups/scale.pdf": "5c7e0fc49c0b4518d8b0d9a0ba0c455c2bb4cc4f533c4cf0be64da8f1b9a3d69",
+    "figures/13_refusal_groups/scale.png": "81aa5d886950ed8fa22fc2a24c89b99c49fcb705112f64f9e61358622fd6fe23"
+  },
+  "id": "638268c70e8ff15f003258d27883014556472b1f285bb0e56f97a019d413c4af"
+}

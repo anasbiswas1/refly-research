@@ -1,0 +1,6 @@
+panels,withdrawals,REFLY answered in 2 s,REFLY answered in 2 s before,REFLY answered in 30 s,REFLY answered in 30 s before,REFLY median s,REFLY median s before,REFLY max s,REFLY max s before,REFLY refusals checked by a group,REFLY refusals with the full check,REFLY refusals with a missing pair,Row scan answered in 2 s,Row scan answered in 2 s before,Row scan answered in 30 s,Row scan answered in 30 s before,Row scan median s,Row scan median s before,Row scan max s,Row scan max s before,Row scan refusals checked by a group,Row scan refusals with the full check,Row scan refusals with a missing pair
+128,36,36,36,36,36,0.138012658,0.1348486815,0.34303341,0.404417236,11,0,0,36,36,36,36,0.1461136625,0.15024394,0.34345403,0.411967645,11,0,0
+256,33,33,33,33,33,0.258847121,0.371010308,0.897989307,1.086571528,18,0,0,33,33,33,33,0.28043181,0.404292728,0.98332689,0.8716937,18,0,0
+512,36,33,31,36,36,0.549213636,0.939201724,4.799679805,4.149587691,25,1,0,33,30,36,36,0.7246481465,1.1465969905,4.404239438,6.726998696,25,1,0
+1024,36,26,1,36,36,1.3656790885,3.1087788625,3.086305196,5.005684856,34,0,0,22,1,36,36,1.839689803,3.366899753,3.81731827,6.575285848,34,0,0
+2048,36,12,1,35,35,3.053477571,12.2208897875,30,30,34,0,0,0,0,35,35,5.8305861105,15.132168805,30,30,34,0,0

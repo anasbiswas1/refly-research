@@ -1,0 +1,355 @@
+farm,size,source,method,uid,elapsed_s,timeout,error,answer,certificate,group,status_2s,flights_2s,cost100_2s,minimum_2s,answer_s_2s,plan_s_2s,minimum_s_2s,status_30s,flights_30s,cost100_30s,minimum_30s,answer_s_30s,plan_s_30s,minimum_s_30s,old_status_2s,old_answer_s_2s,old_status_30s,old_answer_s_30s
+0,128,P0,a,000_P0_a,0.153187677,False,False,"(2, 9940)",,,optimal,2,9940,2,0.15280708,0.136175138,0.12261907,optimal,2,9940,2,0.15280708,0.136175138,0.12261907,optimal,0.092591505,optimal,0.092591505
+0,128,P0,scan,000_P0_scan,0.156300077,False,False,"(2, 9940)",,,optimal,2,9940,2,0.155891903,0.139129257,0.125821265,optimal,2,9940,2,0.155891903,0.139129257,0.125821265,optimal,0.104065781,optimal,0.104065781
+0,128,P1,scan,000_P1_scan,0.223840031,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.222954181,,,refused,,,,0.222954181,,,refused,0.368548552,refused,0.368548552
+0,128,P1,a,000_P1_a,0.23175249,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.2306887,,,refused,,,,0.2306887,,,refused,0.400227876,refused,0.400227876
+0,128,P2,a,000_P2_a,0.158476557,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.157927919,,,refused,,,,0.157927919,,,refused,0.233795339,refused,0.233795339
+0,128,P2,scan,000_P2_scan,0.161754092,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.161159625,,,refused,,,,0.161159625,,,refused,0.235386376,refused,0.235386376
+1,128,P0,scan,001_P0_scan,0.150120711,False,False,"(2, 12280)",,,optimal,2,12280,2,0.149738013,0.141308794,0.127306623,optimal,2,12280,2,0.149738013,0.141308794,0.127306623,optimal,0.081303727,optimal,0.081303727
+1,128,P0,a,001_P0_a,0.145608767,False,False,"(2, 12280)",,,optimal,2,12280,2,0.145228313,0.136732411,0.122674813,optimal,2,12280,2,0.145228313,0.136732411,0.122674813,optimal,0.0875808840001,optimal,0.0875808840001
+1,128,P1,a,001_P1_a,0.166287236,False,False,"(1, 5199)",,,optimal,1,5199,1,0.165766979,0.163022707,0.148856701,optimal,1,5199,1,0.165766979,0.163022707,0.148856701,optimal,0.0883713339999,optimal,0.0883713339999
+1,128,P1,scan,001_P1_scan,0.184295927,False,False,"(1, 5199)",,,optimal,1,5199,1,0.183606069,0.178340067,0.159790958,optimal,1,5199,1,0.183606069,0.178340067,0.159790958,optimal,0.223211108,optimal,0.223211108
+1,128,P2,scan,001_P2_scan,0.344946606,False,False,"(2, 14393)",,,optimal,2,14393,2,0.34345403,0.215988779,0.197992168,optimal,2,14393,2,0.34345403,0.215988779,0.197992168,optimal,0.349894936,optimal,0.349894936
+1,128,P2,a,001_P2_a,0.344189881,False,False,"(2, 14393)",,,optimal,2,14393,2,0.34303341,0.214368717,0.198061187,optimal,2,14393,2,0.34303341,0.214368717,0.198061187,optimal,0.386241288,optimal,0.386241288
+2,128,P0,a,002_P0_a,0.0786621040002,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.078340736,,,refused,,,,0.078340736,,,refused,0.155660527,refused,0.155660527
+2,128,P0,scan,002_P0_scan,0.088626062,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.088308049,,,refused,,,,0.088308049,,,refused,0.165534832,refused,0.165534832
+2,128,P1,scan,002_P1_scan,0.162552426,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.161423196,,,refused,,,,0.161423196,,,refused,0.411967645,refused,0.411967645
+2,128,P1,a,002_P1_a,0.147223874,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.146233366,,,refused,,,,0.146233366,,,refused,0.375726092,refused,0.375726092
+2,128,P2,a,002_P2_a,0.101967646,False,False,"(2, 12888)",,,optimal,2,12888,2,0.101581183,0.0935245390001,0.082869348,optimal,2,12888,2,0.101581183,0.0935245390001,0.082869348,optimal,0.089836095,optimal,0.089836095
+2,128,P2,scan,002_P2_scan,0.0977442420001,False,False,"(2, 12888)",,,optimal,2,12888,2,0.097374472,0.0894505220001,0.0801752469999,optimal,2,12888,2,0.097374472,0.0894505220001,0.0801752469999,optimal,0.102444748,optimal,0.102444748
+3,128,P0,scan,003_P0_scan,0.134090955,False,False,"(1, 8820)",,,optimal,1,8820,1,0.133565157,0.11684089,0.105694339,optimal,1,8820,1,0.133565157,0.11684089,0.105694339,optimal,0.136191035,optimal,0.136191035
+3,128,P0,a,003_P0_a,0.123036358,False,False,"(1, 8820)",,,optimal,1,8820,1,0.122456082,0.107124256,0.0967783580002,optimal,1,8820,1,0.122456082,0.107124256,0.0967783580002,optimal,0.184282189,optimal,0.184282189
+3,128,P1,a,003_P1_a,0.082583527,False,False,"(2, 12956)",,,optimal,2,12956,2,0.0823624090001,0.078646915,0.070097925,optimal,2,12956,2,0.0823624090001,0.078646915,0.070097925,optimal,0.16000901,optimal,0.16000901
+3,128,P1,scan,003_P1_scan,0.0914627530001,False,False,"(2, 12956)",,,optimal,2,12956,2,0.091226023,0.087280882,0.0763666150001,optimal,2,12956,2,0.091226023,0.087280882,0.0763666150001,optimal,0.136482942,optimal,0.136482942
+3,128,P2,scan,003_P2_scan,0.117338188,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.116677132,,,refused,,,,0.116677132,,,refused,0.195826683,refused,0.195826683
+3,128,P2,a,003_P2_a,0.117164344,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.116551422,,,refused,,,,0.116551422,,,refused,0.194581332,refused,0.194581332
+4,128,P0,a,004_P0_a,0.315568668,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.310793871,,,refused,,,,0.310793871,,,refused,0.392455582,refused,0.392455582
+4,128,P0,scan,004_P0_scan,0.289149508,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.285599745,,,refused,,,,0.285599745,,,refused,0.405381747,refused,0.405381747
+4,128,P1,scan,004_P1_scan,0.0798578220001,False,False,"(2, 11050)",,,optimal,2,11050,2,0.0796803970002,0.0784765630001,0.0698934230002,optimal,2,11050,2,0.0796803970002,0.0784765630001,0.0698934230002,optimal,0.0792310019999,optimal,0.0792310019999
+4,128,P1,a,004_P1_a,0.086871581,False,False,"(2, 11050)",,,optimal,2,11050,2,0.0866492799998,0.0854556499999,0.076491216,optimal,2,11050,2,0.0866492799998,0.0854556499999,0.076491216,optimal,0.0860669449999,optimal,0.0860669449999
+4,128,P2,a,004_P2_a,0.0707074070001,False,False,"(1, 4119)",,,optimal,1,4119,1,0.070568048,0.0701201040001,0.061976638,optimal,1,4119,1,0.070568048,0.0701201040001,0.061976638,optimal,0.0663811479999,optimal,0.0663811479999
+4,128,P2,scan,004_P2_scan,0.0973039819999,False,False,"(1, 4119)",,,optimal,1,4119,1,0.097046137,0.0962375199999,0.0815596959999,optimal,1,4119,1,0.097046137,0.0962375199999,0.0815596959999,optimal,0.0913235420001,optimal,0.0913235420001
+5,128,P0,scan,005_P0_scan,0.0750001650001,False,False,"(1, 3498)",,,optimal,1,3498,1,0.0748083779999,0.074273383,0.0662416810001,optimal,1,3498,1,0.0748083779999,0.074273383,0.0662416810001,optimal,0.0736268190001,optimal,0.0736268190001
+5,128,P0,a,005_P0_a,0.09333784,False,False,"(1, 3498)",,,optimal,1,3498,1,0.093176375,0.092653012,0.0825244549999,optimal,1,3498,1,0.093176375,0.092653012,0.0825244549999,optimal,0.0787303330001,optimal,0.0787303330001
+5,128,P1,a,005_P1_a,0.258053801,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.254876279,,,refused,,,,0.254876279,,,refused,0.294668971,refused,0.294668971
+5,128,P1,scan,005_P1_scan,0.252358961,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.24943047,,,refused,,,,0.24943047,,,refused,0.306380031,refused,0.306380031
+5,128,P2,scan,005_P2_scan,0.079929425,False,False,"(0, 100)",,,optimal,0,100,0,0.0796892820001,0.0795183580001,0.0709831450001,optimal,0,100,0,0.0796892820001,0.0795183580001,0.0709831450001,optimal,0.109776735,optimal,0.109776735
+5,128,P2,a,005_P2_a,0.070520518,False,False,"(0, 100)",,,optimal,0,100,0,0.0704307589999,0.0702446620001,0.0607988500001,optimal,0,100,0,0.0704307589999,0.0702446620001,0.0607988500001,optimal,0.102310636,optimal,0.102310636
+6,128,P0,a,006_P0_a,0.107902111,False,False,"(1, 6443)",,,optimal,1,6443,1,0.107480115,0.105406776,0.096677083,optimal,1,6443,1,0.107480115,0.105406776,0.096677083,optimal,0.108591331,optimal,0.108591331
+6,128,P0,scan,006_P0_scan,0.104272578,False,False,"(1, 6443)",,,optimal,1,6443,1,0.103870883,0.101777859,0.09306937,optimal,1,6443,1,0.103870883,0.101777859,0.09306937,optimal,0.106391865,optimal,0.106391865
+6,128,P1,scan,006_P1_scan,0.160869333,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.158944677,,,refused,,,,0.158944677,,,refused,0.284158496,refused,0.284158496
+6,128,P1,a,006_P1_a,0.159386504,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.158127001,,,refused,,,,0.158127001,,,refused,0.260362905,refused,0.260362905
+6,128,P2,a,006_P2_a,0.071727386,False,False,"(1, 5840)",,,optimal,1,5840,1,0.071600279,0.0706270769999,0.0624276909998,optimal,1,5840,1,0.071600279,0.0706270769999,0.0624276909998,optimal,0.0795824100001,optimal,0.0795824100001
+6,128,P2,scan,006_P2_scan,0.076880546,False,False,"(1, 5840)",,,optimal,1,5840,1,0.076696032,0.075646908,0.0667884710001,optimal,1,5840,1,0.076696032,0.075646908,0.0667884710001,optimal,0.0674268099999,optimal,0.0674268099999
+7,128,P0,scan,007_P0_scan,0.174791369,False,False,"(1, 11989)",,,optimal,1,11989,1,0.172956621,0.168821409,0.156101889,optimal,1,11989,1,0.172956621,0.168821409,0.156101889,optimal,0.194593797,optimal,0.194593797
+7,128,P0,a,007_P0_a,0.163956935,False,False,"(1, 11989)",,,optimal,1,11989,1,0.16280151,0.159798983,0.149302322,optimal,1,11989,1,0.16280151,0.159798983,0.149302322,optimal,0.15440023,optimal,0.15440023
+7,128,P1,a,007_P1_a,0.119566341,False,False,"(0, 600)",,,optimal,0,600,0,0.118637066,0.118101763,0.100282564,optimal,0,600,0,0.118637066,0.118101763,0.100282564,optimal,0.0879304160001,optimal,0.0879304160001
+7,128,P1,scan,007_P1_scan,0.18085723,False,False,"(0, 600)",,,optimal,0,600,0,0.18004482,0.179727237,0.165412385,optimal,0,600,0,0.18004482,0.179727237,0.165412385,optimal,0.0877086100002,optimal,0.0877086100002
+7,128,P2,scan,007_P2_scan,0.159708761,False,False,"(0, 900)",,,optimal,0,900,0,0.15880298,0.158476129,0.143047621,optimal,0,900,0,0.15880298,0.158476129,0.143047621,optimal,0.115691465,optimal,0.115691465
+7,128,P2,a,007_P2_a,0.153315599,False,False,"(0, 900)",,,optimal,0,900,0,0.152682727,0.152378898,0.138477055,optimal,0,900,0,0.152682727,0.152378898,0.138477055,optimal,0.0798634939999,optimal,0.0798634939999
+8,128,P0,a,008_P0_a,0.269130671,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.26714504,,,refused,,,,0.26714504,,,refused,0.404417236,refused,0.404417236
+8,128,P0,scan,008_P0_scan,0.259068391,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.257171826,,,refused,,,,0.257171826,,,refused,0.385415215,refused,0.385415215
+8,128,P1,scan,008_P1_scan,0.14007955,False,False,"(0, 500)",,,optimal,0,500,0,0.1395748,0.139245078,0.125806749,optimal,0,500,0,0.1395748,0.139245078,0.125806749,optimal,0.0811745269998,optimal,0.0811745269998
+8,128,P1,a,008_P1_a,0.131124171,False,False,"(0, 500)",,,optimal,0,500,0,0.130797003,0.130445427,0.117667559,optimal,0,500,0,0.130797003,0.130445427,0.117667559,optimal,0.074704462,optimal,0.074704462
+8,128,P2,a,008_P2_a,0.145657181,False,False,"(1, 7271)",,,optimal,1,7271,1,0.145353453,0.14418318,0.131473696,optimal,1,7271,1,0.145353453,0.14418318,0.131473696,optimal,0.132117508,optimal,0.132117508
+8,128,P2,scan,008_P2_scan,0.14288722,False,False,"(1, 7271)",,,optimal,1,7271,1,0.142489312,0.140885996,0.127008857,optimal,1,7271,1,0.142489312,0.140885996,0.127008857,optimal,0.164004938,optimal,0.164004938
+9,128,P0,scan,009_P0_scan,0.134553647,False,False,"(0, 300)",,,optimal,0,300,0,0.134065567,0.133659963,0.119901981,optimal,0,300,0,0.134065567,0.133659963,0.119901981,optimal,0.130589774,optimal,0.130589774
+9,128,P0,a,009_P0_a,0.108119549,False,False,"(0, 300)",,,optimal,0,300,0,0.107916994,0.107757235,0.100207158,optimal,0,300,0,0.107916994,0.107757235,0.100207158,optimal,0.122669794,optimal,0.122669794
+9,128,P1,a,009_P1_a,0.126594924,False,False,"(0, 2400)",,,optimal,0,2400,0,0.125798573,0.125439436,0.110095988,optimal,0,2400,0,0.125798573,0.125439436,0.110095988,optimal,0.137579855,optimal,0.137579855
+9,128,P1,scan,009_P1_scan,0.118335082,False,False,"(0, 2400)",,,optimal,0,2400,0,0.117560425,0.117411005,0.10797949,optimal,0,2400,0,0.117560425,0.117411005,0.10797949,optimal,0.198127775,optimal,0.198127775
+9,128,P2,scan,009_P2_scan,0.224628744,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.222137189,,,refused,,,,0.222137189,,,refused,0.270729605,refused,0.270729605
+9,128,P2,a,009_P2_a,0.222835079,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.220459955,,,refused,,,,0.220459955,,,refused,0.290735478,refused,0.290735478
+10,128,P0,a,010_P0_a,0.0819023280001,False,False,"(0, 100)",,,optimal,0,100,0,0.081822568,0.0816256380001,0.0714056659999,optimal,0,100,0,0.081822568,0.0816256380001,0.0714056659999,optimal,0.0596615259999,optimal,0.0596615259999
+10,128,P0,scan,010_P0_scan,0.0914124579999,False,False,"(0, 100)",,,optimal,0,100,0,0.0912204599999,0.091056131,0.081947163,optimal,0,100,0,0.0912204599999,0.091056131,0.081947163,optimal,0.0654342559999,optimal,0.0654342559999
+10,128,P1,scan,010_P1_scan,0.159802424,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.15841228,,,refused,,,,0.15841228,,,refused,0.33007319,refused,0.33007319
+10,128,P1,a,010_P1_a,0.160490274,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.15917605,,,refused,,,,0.15917605,,,refused,0.364639786,refused,0.364639786
+10,128,P2,a,010_P2_a,0.15995533,False,False,"(0, 3400)",,,optimal,0,3400,0,0.15896169,0.158789576,0.148056717,optimal,0,3400,0,0.15896169,0.158789576,0.148056717,optimal,0.158414111,optimal,0.158414111
+10,128,P2,scan,010_P2_scan,0.169923277,False,False,"(0, 3400)",,,optimal,0,3400,0,0.168787054,0.168623582,0.156806334,optimal,0,3400,0,0.168787054,0.168623582,0.156806334,optimal,0.221094034,optimal,0.221094034
+11,128,P0,scan,011_P0_scan,0.160953638,False,False,"(1, 10111)",,,optimal,1,10111,1,0.159708964,0.155716578,0.146261996,optimal,1,10111,1,0.159708964,0.155716578,0.146261996,optimal,0.184473848,optimal,0.184473848
+11,128,P0,a,011_P0_a,0.160037294,False,False,"(1, 10111)",,,optimal,1,10111,1,0.158639184,0.152914079,0.14033961,optimal,1,10111,1,0.158639184,0.152914079,0.14033961,optimal,0.165446128,optimal,0.165446128
+11,128,P1,a,011_P1_a,0.0933528120001,False,False,"(0, 100)",,,optimal,0,100,0,0.093244552,0.0930831430001,0.0843266090001,optimal,0,100,0,0.093244552,0.0930831430001,0.0843266090001,optimal,0.0712977859998,optimal,0.0712977859998
+11,128,P1,scan,011_P1_scan,0.0765309000001,False,False,"(0, 100)",,,optimal,0,100,0,0.0762778820001,0.0761076589999,0.06702197,optimal,0,100,0,0.0762778820001,0.0761076589999,0.06702197,optimal,0.113627861,optimal,0.113627861
+11,128,P2,scan,011_P2_scan,0.112871513,False,False,"(0, 3800)",,,optimal,0,3800,0,0.112055958,0.111895391,0.10081303,optimal,0,3800,0,0.112055958,0.111895391,0.10081303,optimal,0.114932559,optimal,0.114932559
+11,128,P2,a,011_P2_a,0.106145231,False,False,"(0, 3800)",,,optimal,0,3800,0,0.105529226,0.105340295,0.0957019099999,optimal,0,3800,0,0.105529226,0.105340295,0.0957019099999,optimal,0.098231227,optimal,0.098231227
+12,256,P0,a,012_P0_a,0.145962299,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.145522302,,,refused,,,,0.145522302,,,refused,0.57273074,refused,0.57273074
+12,256,P0,scan,012_P0_scan,0.16457651,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.164149271,,,refused,,,,0.164149271,,,refused,0.58650849,refused,0.58650849
+12,256,P1,scan,012_P1_scan,0.354668025,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.351397874,,,refused,,,,0.351397874,,,refused,0.494336433,refused,0.494336433
+12,256,P1,a,012_P1_a,0.314452375,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.311315146,,,refused,,,,0.311315146,,,refused,0.48576779,refused,0.48576779
+12,256,P2,a,012_P2_a,0.188150769,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.18729679,,,refused,,,,0.18729679,,,refused,0.704654352,refused,0.704654352
+12,256,P2,scan,012_P2_scan,0.189364225,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.188638816,,,refused,,,,0.188638816,,,refused,0.705981264,refused,0.705981264
+13,256,P0,scan,013_P0_scan,0.282020222,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.281508246,,,refused,,,,0.281508246,,,refused,0.331185427,refused,0.331185427
+13,256,P0,a,013_P0_a,0.235312624,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.234800039,,,refused,,,,0.234800039,,,refused,0.308469515,refused,0.308469515
+13,256,P1,a,013_P1_a,0.549545902,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.54476808,,,refused,,,,0.54476808,,,refused,0.818047215,refused,0.818047215
+13,256,P1,scan,013_P1_scan,0.605942277,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.600710655,,,refused,,,,0.600710655,,,refused,0.8716937,refused,0.8716937
+13,256,P2,scan,013_P2_scan,0.3116157,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.310712253,,,refused,,,,0.310712253,,,refused,0.352354345,refused,0.352354345
+13,256,P2,a,013_P2_a,0.302329677,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.301446085,,,refused,,,,0.301446085,,,refused,0.360416892,refused,0.360416892
+14,256,P0,a,014_P0_a,0.340458554,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.337174688,,,refused,,,,0.337174688,,,refused,0.549244948,refused,0.549244948
+14,256,P0,scan,014_P0_scan,0.330037987,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.326916293,,,refused,,,,0.326916293,,,refused,0.530445496,refused,0.530445496
+14,256,P1,scan,014_P1_scan,0.184922724,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.184119526,,,refused,,,,0.184119526,,,refused,0.611737249,refused,0.611737249
+14,256,P1,a,014_P1_a,0.173287411,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.172517836,,,refused,,,,0.172517836,,,refused,0.569849858,refused,0.569849858
+14,256,P2,a,014_P2_a,0.220446907,False,False,"('refused', 'two flights insufficient')",group,5,refused,,,,0.219572665,,,refused,,,,0.219572665,,,refused,0.371010308,refused,0.371010308
+14,256,P2,scan,014_P2_scan,0.204716199,False,False,"('refused', 'two flights insufficient')",group,5,refused,,,,0.203824484,,,refused,,,,0.203824484,,,refused,0.386730375,refused,0.386730375
+15,256,P0,scan,015_P0_scan,0.22241102,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.221118104,,,refused,,,,0.221118104,,,refused,0.408253625,refused,0.408253625
+15,256,P0,a,015_P0_a,0.207875214,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.206626969,,,refused,,,,0.206626969,,,refused,0.365778936,refused,0.365778936
+15,256,P1,a,015_P1_a,0.128019365,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.127776598,,,refused,,,,0.127776598,,,refused,0.310052045,refused,0.310052045
+15,256,P1,scan,015_P1_scan,0.141115834,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.140840584,,,refused,,,,0.140840584,,,refused,0.323826058,refused,0.323826058
+15,256,P2,scan,015_P2_scan,0.437674029,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.432878335,,,refused,,,,0.432878335,,,refused,0.7445747,refused,0.7445747
+15,256,P2,a,015_P2_a,0.406546263,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.401908791,,,refused,,,,0.401908791,,,refused,0.668820927,refused,0.668820927
+16,256,P0,a,016_P0_a,0.257536239,False,False,"(0, 6800)",,,optimal,0,6800,0,0.256125483,0.255937756,0.234328964,optimal,0,6800,0,0.256125483,0.255937756,0.234328964,optimal,0.459839141,optimal,0.459839141
+16,256,P0,scan,016_P0_scan,0.282322876,False,False,"(0, 6800)",,,optimal,0,6800,0,0.28043181,0.280260493,0.25827478,optimal,0,6800,0,0.28043181,0.280260493,0.25827478,optimal,0.504330311,optimal,0.504330311
+16,256,P1,scan,016_P1_scan,0.152040413,False,False,"(1, 9363)",,,optimal,1,9363,1,0.151816117,0.15114138,0.134118767,optimal,1,9363,1,0.151816117,0.15114138,0.134118767,optimal,0.162666011,optimal,0.162666011
+16,256,P1,a,016_P1_a,0.142451263,False,False,"(1, 9363)",,,optimal,1,9363,1,0.142268113,0.141585975,0.121117684,optimal,1,9363,1,0.142268113,0.141585975,0.121117684,optimal,0.240850743,optimal,0.240850743
+16,256,P2,a,016_P2_a,0.408291394,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.405423552,,,refused,,,,0.405423552,,,refused,0.714638835,refused,0.714638835
+16,256,P2,scan,016_P2_scan,0.395365669,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.392353762,,,refused,,,,0.392353762,,,refused,0.534710501,refused,0.534710501
+17,256,P0,scan,017_P0_scan,0.262449531,False,False,"(0, 300)",,,optimal,0,300,0,0.261557679,0.261207828,0.232776802,optimal,0,300,0,0.261557679,0.261207828,0.232776802,optimal,0.147386343,optimal,0.147386343
+17,256,P0,a,017_P0_a,0.237888364,False,False,"(0, 300)",,,optimal,0,300,0,0.237650057,0.237300507,0.211706426,optimal,0,300,0,0.237650057,0.237300507,0.211706426,optimal,0.14906931,optimal,0.14906931
+17,256,P1,a,017_P1_a,0.907725245,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.897989307,,,refused,,,,0.897989307,,,refused,1.086571528,refused,1.086571528
+17,256,P1,scan,017_P1_scan,0.994481331,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.98332689,,,refused,,,,0.98332689,,,refused,0.69159534,refused,0.69159534
+17,256,P2,scan,017_P2_scan,0.259859492,False,False,"(1, 10478)",,,optimal,1,10478,1,0.259525377,0.258635193,0.229150582,optimal,1,10478,1,0.259525377,0.258635193,0.229150582,optimal,0.146034501,optimal,0.146034501
+17,256,P2,a,017_P2_a,0.270929519,False,False,"(1, 10478)",,,optimal,1,10478,1,0.270640485,0.268258883,0.232070198,optimal,1,10478,1,0.270640485,0.268258883,0.232070198,optimal,0.13968687,optimal,0.13968687
+18,256,P0,a,018_P0_a,0.259705341,False,False,"(2, 14972)",,,optimal,2,14972,2,0.258847121,0.223270256,0.196434233,optimal,2,14972,2,0.258847121,0.223270256,0.196434233,optimal,0.234347616,optimal,0.234347616
+18,256,P0,scan,018_P0_scan,0.258208288,False,False,"(2, 14972)",,,optimal,2,14972,2,0.25733307,0.221466615,0.199621176,optimal,2,14972,2,0.25733307,0.221466615,0.199621176,optimal,0.272903153,optimal,0.272903153
+18,256,P1,scan,018_P1_scan,0.195185435,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.194210595,,,refused,,,,0.194210595,,,refused,0.372429125,refused,0.372429125
+18,256,P1,a,018_P1_a,0.189706274,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.188744473,,,refused,,,,0.188744473,,,refused,0.387255479,refused,0.387255479
+18,256,P2,a,018_P2_a,0.367192494,False,False,"(1, 19116)",,,optimal,1,19116,1,0.365324747,0.297538454,0.276230335,optimal,1,19116,1,0.365324747,0.297538454,0.276230335,optimal,0.557822766,optimal,0.557822766
+18,256,P2,scan,018_P2_scan,0.379526679,False,False,"(1, 19116)",,,optimal,1,19116,1,0.376908632,0.297457367,0.274159054,optimal,1,19116,1,0.376908632,0.297457367,0.274159054,optimal,0.610586924,optimal,0.610586924
+19,256,P0,scan,019_P0_scan,0.199481665,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.198881299,,,refused,,,,0.198881299,,,refused,0.613938169,refused,0.613938169
+19,256,P0,a,019_P0_a,0.167679248,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.16706524,,,refused,,,,0.16706524,,,refused,0.610194416,refused,0.610194416
+19,256,P1,a,019_P1_a,0.17977124,False,False,"(1, 6790)",,,optimal,1,6790,1,0.17920804,0.174745451,0.157431211,optimal,1,6790,1,0.17920804,0.174745451,0.157431211,optimal,0.178624548,optimal,0.178624548
+19,256,P1,scan,019_P1_scan,0.19831217,False,False,"(1, 6790)",,,optimal,1,6790,1,0.197676245,0.192992945,0.175144288,optimal,1,6790,1,0.197676245,0.192992945,0.175144288,optimal,0.197282097,optimal,0.197282097
+19,256,P2,scan,019_P2_scan,0.399137878,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.395460151,,,refused,,,,0.395460151,,,refused,0.565076068,refused,0.565076068
+19,256,P2,a,019_P2_a,0.373387247,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.369716702,,,refused,,,,0.369716702,,,refused,0.543197328,refused,0.543197328
+20,256,P0,a,020_P0_a,0.621558133,False,False,"(1, 16666)",,,optimal,1,16666,1,0.617644042,0.558971484,0.518924137,optimal,1,16666,1,0.617644042,0.558971484,0.518924137,optimal,0.363780825,optimal,0.363780825
+20,256,P0,scan,020_P0_scan,0.687637342,False,False,"(1, 16666)",,,optimal,1,16666,1,0.683070917,0.619056549,0.577096881,optimal,1,16666,1,0.683070917,0.619056549,0.577096881,optimal,0.410839693,optimal,0.410839693
+20,256,P1,scan,020_P1_scan,0.362113782,False,False,"(2, 17914)",,,optimal,2,17914,2,0.361351383,0.323450223,0.29514994,optimal,2,17914,2,0.361351383,0.323450223,0.29514994,optimal,0.365487903,optimal,0.365487903
+20,256,P1,a,020_P1_a,0.342385564,False,False,"(2, 17914)",,,optimal,2,17914,2,0.341597713,0.304695464,0.277391986,optimal,2,17914,2,0.341597713,0.304695464,0.277391986,optimal,0.345792745,optimal,0.345792745
+20,256,P2,a,020_P2_a,0.313857431,False,False,"(2, 13233)",,,optimal,2,13233,2,0.313161306,0.28232216,0.254161534,optimal,2,13233,2,0.313161306,0.28232216,0.254161534,optimal,0.183774753,optimal,0.183774753
+20,256,P2,scan,020_P2_scan,0.325718745,False,False,"(2, 13233)",,,optimal,2,13233,2,0.325068,0.293819706,0.266268563,optimal,2,13233,2,0.325068,0.293819706,0.266268563,optimal,0.19035284,optimal,0.19035284
+22,256,P0,a,022_P0_a,0.29092483,False,False,"(0, 7200)",,,optimal,0,7200,0,0.289133868,0.288969966,0.268181001,optimal,0,7200,0,0.289133868,0.288969966,0.268181001,optimal,0.291642113,optimal,0.291642113
+22,256,P0,scan,022_P0_scan,0.335950179,False,False,"(0, 7200)",,,optimal,0,7200,0,0.333535098,0.333369142,0.310338754,optimal,0,7200,0,0.333535098,0.333369142,0.310338754,optimal,0.325009279,optimal,0.325009279
+22,256,P1,scan,022_P1_scan,0.409275188,False,False,"(1, 8750)",,,optimal,1,8750,1,0.405640813,0.389987605,0.366025459,optimal,1,8750,1,0.405640813,0.389987605,0.366025459,optimal,0.404292728,optimal,0.404292728
+22,256,P1,a,022_P1_a,0.384842993,False,False,"(1, 8750)",,,optimal,1,8750,1,0.382144508,0.368672004,0.345793519,optimal,1,8750,1,0.382144508,0.368672004,0.345793519,optimal,0.607870514,optimal,0.607870514
+22,256,P2,a,022_P2_a,0.169659056,False,False,"(2, 14551)",,,optimal,2,14551,2,0.169133752,0.164730052,0.146447444,optimal,2,14551,2,0.169133752,0.164730052,0.146447444,optimal,0.161879497,optimal,0.161879497
+22,256,P2,scan,022_P2_scan,0.179128497,False,False,"(2, 14551)",,,optimal,2,14551,2,0.178619177,0.174226639,0.155735837,optimal,2,14551,2,0.178619177,0.174226639,0.155735837,optimal,0.188393436,optimal,0.188393436
+23,256,P0,scan,023_P0_scan,0.156806048,False,False,"(1, 6942)",,,optimal,1,6942,1,0.156588202,0.155797521,0.138962958,optimal,1,6942,1,0.156588202,0.155797521,0.138962958,optimal,0.153194069,optimal,0.153194069
+23,256,P0,a,023_P0_a,0.179200302,False,False,"(1, 6942)",,,optimal,1,6942,1,0.178996962,0.178179523,0.161623459,optimal,1,6942,1,0.178996962,0.178179523,0.161623459,optimal,0.138894845,optimal,0.138894845
+23,256,P1,a,023_P1_a,0.149458185,False,False,"(0, 200)",,,optimal,0,200,0,0.14917359,0.148995168,0.132968636,optimal,0,200,0,0.14917359,0.148995168,0.132968636,optimal,0.148975257,optimal,0.148975257
+23,256,P1,scan,023_P1_scan,0.165843779,False,False,"(0, 200)",,,optimal,0,200,0,0.165086126,0.164906053,0.146677316,optimal,0,200,0,0.165086126,0.164906053,0.146677316,optimal,0.188300289,optimal,0.188300289
+23,256,P2,scan,023_P2_scan,0.681416594,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.671233812,,,refused,,,,0.671233812,,,refused,0.800488196,refused,0.800488196
+23,256,P2,a,023_P2_a,0.661013141,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.649582414,,,refused,,,,0.649582414,,,refused,0.793175627,refused,0.793175627
+24,512,P0,a,024_P0_a,0.703881506,False,False,"('refused', 'two flights insufficient')",group,10,refused,,,,0.700709587,,,refused,,,,0.700709587,,,refused,0.90434776,refused,0.90434776
+24,512,P0,scan,024_P0_scan,0.837787744,False,False,"('refused', 'two flights insufficient')",group,10,refused,,,,0.834483275,,,refused,,,,0.834483275,,,refused,0.955059148,refused,0.955059148
+24,512,P1,scan,024_P1_scan,0.560252461,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.558883034,,,refused,,,,0.558883034,,,refused,1.126747499,refused,1.126747499
+24,512,P1,a,024_P1_a,0.361883729,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.360442604,,,refused,,,,0.360442604,,,refused,0.853004991,refused,0.853004991
+24,512,P2,a,024_P2_a,0.757137796,False,False,"('refused', 'two flights insufficient')",group,13,refused,,,,0.748584153,,,refused,,,,0.748584153,,,refused,1.15408711,refused,1.15408711
+24,512,P2,scan,024_P2_scan,0.832493829,False,False,"('refused', 'two flights insufficient')",group,13,refused,,,,0.824742014,,,refused,,,,0.824742014,,,refused,1.233360975,refused,1.233360975
+25,512,P0,scan,025_P0_scan,0.48872198,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,0.485772279,,,refused,,,,0.485772279,,,refused,1.014858245,refused,1.014858245
+25,512,P0,a,025_P0_a,0.39572037,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,0.393011464,,,refused,,,,0.393011464,,,refused,0.877579829,refused,0.877579829
+25,512,P1,a,025_P1_a,0.370409708,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.368974703,,,refused,,,,0.368974703,,,refused,0.823144544,refused,0.823144544
+25,512,P1,scan,025_P1_scan,0.39873078,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.397356924,,,refused,,,,0.397356924,,,refused,0.89618328,refused,0.89618328
+25,512,P2,scan,025_P2_scan,1.121999656,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,1.103647324,,,refused,,,,1.103647324,,,open,,refused,2.168548429
+25,512,P2,a,025_P2_a,1.439156197,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,1.420646611,,,refused,,,,1.420646611,,,open,,refused,2.281037083
+26,512,P0,a,026_P0_a,0.325315884,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.324351078,,,refused,,,,0.324351078,,,refused,0.803617808,refused,0.803617808
+26,512,P0,scan,026_P0_scan,0.369832782,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.368872625,,,refused,,,,0.368872625,,,refused,0.850998193,refused,0.850998193
+26,512,P1,scan,026_P1_scan,0.885012698,False,False,"('refused', 'two flights insufficient')",group,10,refused,,,,0.874849807,,,refused,,,,0.874849807,,,open,,refused,2.067089272
+26,512,P1,a,026_P1_a,0.799355442,False,False,"('refused', 'two flights insufficient')",group,10,refused,,,,0.788770601,,,refused,,,,0.788770601,,,open,,refused,2.076293513
+26,512,P2,a,026_P2_a,0.351257992,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,0.349644729,,,refused,,,,0.349644729,,,refused,0.992164808,refused,0.992164808
+26,512,P2,scan,026_P2_scan,0.440117151,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,0.438450339,,,refused,,,,0.438450339,,,refused,1.538655664,refused,1.538655664
+27,512,P0,scan,027_P0_scan,2.421093643,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,2.381862543,,,open,,refused,2.417258489
+27,512,P0,a,027_P0_a,2.307095582,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,2.266136277,,,refused,1.727453508,refused,1.727453508
+27,512,P1,a,027_P1_a,0.269572315,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.26926921,,,refused,,,,0.26926921,,,refused,0.802215376,refused,0.802215376
+27,512,P1,scan,027_P1_scan,0.321832789,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.321488412,,,refused,,,,0.321488412,,,refused,0.847089464,refused,0.847089464
+27,512,P2,scan,027_P2_scan,0.424919851,False,False,"(1, 8407)",,,optimal,1,8407,1,0.424542548,0.424374645,0.388042679,optimal,1,8407,1,0.424542548,0.424374645,0.388042679,optimal,0.358076743,optimal,0.358076743
+27,512,P2,a,027_P2_a,0.296756231,False,False,"(1, 8407)",,,optimal,1,8407,1,0.296386943,0.296198145,0.253734242,optimal,1,8407,1,0.296386943,0.296198145,0.253734242,optimal,0.288493667,optimal,0.288493667
+28,512,P0,a,028_P0_a,1.278552398,False,False,"('refused', 'two flights insufficient')",group,14,refused,,,,1.255769752,,,refused,,,,1.255769752,,,open,,refused,2.81364113
+28,512,P0,scan,028_P0_scan,1.343142067,False,False,"('refused', 'two flights insufficient')",group,14,refused,,,,1.319377147,,,refused,,,,1.319377147,,,refused,1.761672234,refused,1.761672234
+28,512,P1,scan,028_P1_scan,0.848956267,False,False,"('refused', 'two flights insufficient')",full check,,refused,,,,0.848217558,,,refused,,,,0.848217558,,,refused,0.845649311,refused,0.845649311
+28,512,P1,a,028_P1_a,1.120802278,False,False,"('refused', 'two flights insufficient')",full check,,refused,,,,1.11986656,,,refused,,,,1.11986656,,,refused,0.838765566,refused,0.838765566
+28,512,P2,a,028_P2_a,0.449629796,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.448855403,,,refused,,,,0.448855403,,,refused,1.310993075,refused,1.310993075
+28,512,P2,scan,028_P2_scan,0.593838636,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.593059078,,,refused,,,,0.593059078,,,refused,1.389099652,refused,1.389099652
+29,512,P0,scan,029_P0_scan,0.324908761,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.324410447,,,refused,,,,0.324410447,,,refused,1.049448254,refused,1.049448254
+29,512,P0,a,029_P0_a,0.287686518,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.287190278,,,refused,,,,0.287190278,,,refused,0.787879232,refused,0.787879232
+29,512,P1,a,029_P1_a,0.263705519,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.263400246,,,refused,,,,0.263400246,,,refused,0.783147405,refused,0.783147405
+29,512,P1,scan,029_P1_scan,0.306999036,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.306656176,,,refused,,,,0.306656176,,,refused,1.349002196,refused,1.349002196
+29,512,P2,scan,029_P2_scan,1.602875355,False,False,"('refused', 'two flights insufficient')",group,16,refused,,,,1.572183274,,,refused,,,,1.572183274,,,refused,1.953181944,refused,1.953181944
+29,512,P2,a,029_P2_a,1.515466879,False,False,"('refused', 'two flights insufficient')",group,16,refused,,,,1.485418779,,,refused,,,,1.485418779,,,open,,refused,2.115721992
+30,512,P0,a,030_P0_a,0.614510272,False,False,"('refused', 'two flights insufficient')",group,5,refused,,,,0.61242216,,,refused,,,,0.61242216,,,refused,0.887705749,refused,0.887705749
+30,512,P0,scan,030_P0_scan,0.787060603,False,False,"('refused', 'two flights insufficient')",group,5,refused,,,,0.781482499,,,refused,,,,0.781482499,,,refused,0.963273754,refused,0.963273754
+30,512,P1,scan,030_P1_scan,1.507188776,False,False,"(2, 33100)",,,optimal,2,33100,2,1.493969793,1.239237469,1.178917122,optimal,2,33100,2,1.493969793,1.239237469,1.178917122,optimal,1.330387089,optimal,1.330387089
+30,512,P1,a,030_P1_a,1.20888491,False,False,"(2, 33100)",,,optimal,2,33100,2,1.195494103,0.946207658,0.885161446,optimal,2,33100,2,1.195494103,0.946207658,0.885161446,optimal,1.221178996,optimal,1.221178996
+30,512,P2,a,030_P2_a,0.402389964,False,False,"(1, 6787)",,,optimal,1,6787,1,0.40126328,0.384730287,0.347872768,optimal,1,6787,1,0.40126328,0.384730287,0.347872768,optimal,0.634389551,optimal,0.634389551
+30,512,P2,scan,030_P2_scan,0.478786874,False,False,"(1, 6787)",,,optimal,1,6787,1,0.477193315,0.460732472,0.419686036,optimal,1,6787,1,0.477193315,0.460732472,0.419686036,optimal,0.810538666,optimal,0.810538666
+31,512,P0,scan,031_P0_scan,0.784408641,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.776681501,,,refused,,,,0.776681501,,,refused,1.206852723,refused,1.206852723
+31,512,P0,a,031_P0_a,0.711351693,False,False,"('refused', 'two flights insufficient')",group,3,refused,,,,0.703584756,,,refused,,,,0.703584756,,,refused,1.121525775,refused,1.121525775
+31,512,P1,a,031_P1_a,0.483563564,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.480757447,,,refused,,,,0.480757447,,,refused,1.51337568,refused,1.51337568
+31,512,P1,scan,031_P1_scan,0.795498711,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.791856162,,,refused,,,,0.791856162,,,refused,1.166446482,refused,1.166446482
+31,512,P2,scan,031_P2_scan,0.935609009,False,False,"(1, 10169)",,,optimal,1,10169,1,0.93326249,0.867764866,0.809614013,optimal,1,10169,1,0.93326249,0.867764866,0.809614013,optimal,0.510778415,optimal,0.510778415
+31,512,P2,a,031_P2_a,0.816391687,False,False,"(1, 10169)",,,optimal,1,10169,1,0.814208279,0.662779036,0.603055556,optimal,1,10169,1,0.814208279,0.662779036,0.603055556,optimal,0.422981173,optimal,0.422981173
+32,512,P0,a,032_P0_a,0.383543922,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.38144233,,,refused,,,,0.38144233,,,refused,1.439576857,refused,1.439576857
+32,512,P0,scan,032_P0_scan,0.443869297,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.441731629,,,refused,,,,0.441731629,,,refused,1.568467581,refused,1.568467581
+32,512,P1,scan,032_P1_scan,0.557574676,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.553932703,,,refused,,,,0.553932703,,,refused,1.035419607,refused,1.035419607
+32,512,P1,a,032_P1_a,0.483332331,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.479651703,,,refused,,,,0.479651703,,,refused,0.974055688,refused,0.974055688
+32,512,P2,a,032_P2_a,0.769231003,False,False,"('refused', 'two flights insufficient')",group,5,refused,,,,0.758261811,,,refused,,,,0.758261811,,,refused,1.251352804,refused,1.251352804
+32,512,P2,scan,032_P2_scan,0.870758313,False,False,"('refused', 'two flights insufficient')",group,5,refused,,,,0.859828817,,,refused,,,,0.859828817,,,refused,1.32121442,refused,1.32121442
+33,512,P0,scan,033_P0_scan,0.659912943,False,False,"(0, 700)",,,optimal,0,700,0,0.656848348,0.656471704,0.588327063,optimal,0,700,0,0.656848348,0.656471704,0.588327063,optimal,0.380417145,optimal,0.380417145
+33,512,P0,a,033_P0_a,0.51620144,False,False,"(0, 700)",,,optimal,0,700,0,0.515635258,0.515287346,0.457183785,optimal,0,700,0,0.515635258,0.515287346,0.457183785,optimal,0.287705288,optimal,0.287705288
+33,512,P1,a,033_P1_a,4.805568286,False,False,"(1, 24785)",,,verified,1,24785,1,,1.015069758,0.909330103,optimal,1,24785,1,4.799679805,1.015069758,0.909330103,verified,,optimal,4.149587691
+33,512,P1,scan,033_P1_scan,4.412524365,False,False,"(1, 24785)",,,verified,1,24785,1,,0.739355471,0.670390363,optimal,1,24785,1,4.404239438,0.739355471,0.670390363,verified,,optimal,6.726998696
+33,512,P2,scan,033_P2_scan,1.07165915,False,False,"('refused', 'two flights insufficient')",group,7,refused,,,,1.05899987,,,refused,,,,1.05899987,,,refused,1.384795647,refused,1.384795647
+33,512,P2,a,033_P2_a,1.012435445,False,False,"('refused', 'two flights insufficient')",group,7,refused,,,,0.999538757,,,refused,,,,0.999538757,,,refused,1.347756921,refused,1.347756921
+34,512,P0,a,034_P0_a,0.848667554,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.839037354,,,refused,,,,0.839037354,,,refused,1.311405822,refused,1.311405822
+34,512,P0,scan,034_P0_scan,0.928967777,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.920255378,,,refused,,,,0.920255378,,,open,,refused,2.193389421
+34,512,P1,scan,034_P1_scan,0.399028562,False,False,"(1, 14477)",,,optimal,1,14477,1,0.397917434,0.392604148,0.346611977,optimal,1,14477,1,0.397917434,0.392604148,0.346611977,optimal,0.381645077,optimal,0.381645077
+34,512,P1,a,034_P1_a,0.313015279,False,False,"(1, 14477)",,,optimal,1,14477,1,0.31226498,0.308478433,0.269676363,optimal,1,14477,1,0.31226498,0.308478433,0.269676363,optimal,0.345523863,optimal,0.345523863
+34,512,P2,a,034_P2_a,0.588653688,False,False,"(1, 21985)",,,optimal,1,21985,1,0.582792014,0.513891301,0.466486415,optimal,1,21985,1,0.582792014,0.513891301,0.466486415,optimal,0.569342403,optimal,0.569342403
+34,512,P2,scan,034_P2_scan,0.677169648,False,False,"(1, 21985)",,,optimal,1,21985,1,0.672614792,0.612426041,0.562703784,optimal,1,21985,1,0.672614792,0.612426041,0.562703784,optimal,0.70988776,optimal,0.70988776
+35,512,P0,scan,035_P0_scan,2.676763882,False,False,"('refused', 'two flights insufficient')",group,9,open,,,,,,,refused,,,,2.635220547,,,open,,refused,2.255858012
+35,512,P0,a,035_P0_a,2.383895723,False,False,"('refused', 'two flights insufficient')",group,9,open,,,,,,,refused,,,,2.353086239,,,refused,1.873818164,refused,1.873818164
+35,512,P1,a,035_P1_a,0.33424058,False,False,"(2, 16247)",,,optimal,2,16247,2,0.33373302,0.329792954,0.293639102,optimal,2,16247,2,0.33373302,0.329792954,0.293639102,optimal,0.305227562,optimal,0.305227562
+35,512,P1,scan,035_P1_scan,0.362700552,False,False,"(2, 16247)",,,optimal,2,16247,2,0.362211488,0.357869778,0.321895009,optimal,2,16247,2,0.362211488,0.357869778,0.321895009,optimal,0.353247612,optimal,0.353247612
+35,512,P2,scan,035_P2_scan,0.366232574,False,False,"(1, 7289)",,,optimal,1,7289,1,0.365740165,0.36447841,0.328228952,optimal,1,7289,1,0.365740165,0.36447841,0.328228952,optimal,0.347321231,optimal,0.347321231
+35,512,P2,a,035_P2_a,0.283859321,False,False,"(1, 7289)",,,optimal,1,7289,1,0.283546788,0.282384924,0.247162034,optimal,1,7289,1,0.283546788,0.282384924,0.247162034,optimal,0.302851972,optimal,0.302851972
+36,1024,P0,a,036_P0_a,1.382181899,False,False,"('refused', 'two flights insufficient')",group,20,refused,,,,1.376589838,,,refused,,,,1.376589838,,,open,,refused,2.415684457
+36,1024,P0,scan,036_P0_scan,1.296380178,False,False,"('refused', 'two flights insufficient')",group,20,refused,,,,1.291050548,,,refused,,,,1.291050548,,,open,,refused,2.826357808
+36,1024,P1,scan,036_P1_scan,1.224623068,False,False,"('refused', 'two flights insufficient')",group,17,refused,,,,1.220300522,,,refused,,,,1.220300522,,,open,,refused,2.733425002
+36,1024,P1,a,036_P1_a,0.799365291,False,False,"('refused', 'two flights insufficient')",group,17,refused,,,,0.794882414,,,refused,,,,0.794882414,,,open,,refused,3.903580727
+36,1024,P2,a,036_P2_a,1.653565618,False,False,"('refused', 'two flights insufficient')",group,18,refused,,,,1.629707663,,,refused,,,,1.629707663,,,open,,refused,3.236236949
+36,1024,P2,scan,036_P2_scan,2.126248391,False,False,"('refused', 'two flights insufficient')",group,18,open,,,,,,,refused,,,,2.101163078,,,open,,refused,3.512821133
+37,1024,P0,scan,037_P0_scan,1.200879025,False,False,"('refused', 'two flights insufficient')",group,22,refused,,,,1.194909177,,,refused,,,,1.194909177,,,open,,refused,2.732905087
+37,1024,P0,a,037_P0_a,0.776354573,False,False,"('refused', 'two flights insufficient')",group,22,refused,,,,0.772425794,,,refused,,,,0.772425794,,,open,,refused,2.358893123
+37,1024,P1,a,037_P1_a,1.430278188,False,False,"('refused', 'two flights insufficient')",group,23,refused,,,,1.411433436,,,refused,,,,1.411433436,,,open,,refused,3.049388763
+37,1024,P1,scan,037_P1_scan,1.900652198,False,False,"('refused', 'two flights insufficient')",group,23,refused,,,,1.881627918,,,refused,,,,1.881627918,,,open,,refused,5.407059033
+37,1024,P2,scan,037_P2_scan,1.838358952,False,False,"('refused', 'two flights insufficient')",group,18,refused,,,,1.831911884,,,refused,,,,1.831911884,,,open,,refused,2.865212998
+37,1024,P2,a,037_P2_a,1.468449966,False,False,"('refused', 'two flights insufficient')",group,18,refused,,,,1.462073932,,,refused,,,,1.462073932,,,open,,refused,3.990376829
+38,1024,P0,a,038_P0_a,2.706336648,False,False,"('refused', 'two flights insufficient')",group,19,open,,,,,,,refused,,,,2.667064672,,,open,,refused,3.088383507
+38,1024,P0,scan,038_P0_scan,3.100964035,False,False,"('refused', 'two flights insufficient')",group,19,open,,,,,,,refused,,,,3.072728285,,,open,,refused,4.413336072
+38,1024,P1,scan,038_P1_scan,1.14182398,False,False,"('refused', 'two flights insufficient')",group,15,refused,,,,1.138060817,,,refused,,,,1.138060817,,,open,,refused,2.771744531
+38,1024,P1,a,038_P1_a,0.781882772,False,False,"('refused', 'two flights insufficient')",group,15,refused,,,,0.77790823,,,refused,,,,0.77790823,,,open,,refused,2.393252851
+38,1024,P2,a,038_P2_a,0.891268395,False,False,"('refused', 'two flights insufficient')",group,18,refused,,,,0.885432271,,,refused,,,,0.885432271,,,open,,refused,2.388643362
+38,1024,P2,scan,038_P2_scan,1.290252208,False,False,"('refused', 'two flights insufficient')",group,18,refused,,,,1.28428353,,,refused,,,,1.28428353,,,open,,refused,2.878930715
+39,1024,P0,scan,039_P0_scan,0.866594112,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.865794931,,,refused,,,,0.865794931,,,open,,refused,4.09077167
+39,1024,P0,a,039_P0_a,0.566841012,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.566023242,,,refused,,,,0.566023242,,,open,,refused,2.45387711
+39,1024,P1,a,039_P1_a,2.145133379,False,False,"('refused', 'two flights insufficient')",group,25,open,,,,,,,refused,,,,2.116789629,,,open,,refused,3.699515065
+39,1024,P1,scan,039_P1_scan,2.512886157,False,False,"('refused', 'two flights insufficient')",group,25,open,,,,,,,refused,,,,2.485426647,,,open,,refused,5.839442023
+39,1024,P2,scan,039_P2_scan,2.83766189,False,False,"('refused', 'two flights insufficient')",group,8,open,,,,,,,refused,,,,2.812504471,,,open,,refused,3.289132047
+39,1024,P2,a,039_P2_a,2.272633949,False,False,"('refused', 'two flights insufficient')",group,8,open,,,,,,,refused,,,,2.250180268,,,open,,refused,3.970388449
+40,1024,P0,a,040_P0_a,0.962552947,False,False,"('refused', 'two flights insufficient')",group,7,refused,,,,0.961233153,,,refused,,,,0.961233153,,,open,,refused,3.564986144
+40,1024,P0,scan,040_P0_scan,1.567637954,False,False,"('refused', 'two flights insufficient')",group,7,refused,,,,1.566550143,,,refused,,,,1.566550143,,,open,,refused,2.523003678
+40,1024,P1,scan,040_P1_scan,1.214836501,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,1.213492538,,,refused,,,,1.213492538,,,open,,refused,2.85422918
+40,1024,P1,a,040_P1_a,0.599755219,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,0.598386499,,,refused,,,,0.598386499,,,open,,refused,2.221056353
+40,1024,P2,a,040_P2_a,3.160919714,False,False,"('refused', 'two flights insufficient')",group,25,open,,,,,,,refused,,,,3.086305196,,,open,,refused,5.005684856
+40,1024,P2,scan,040_P2_scan,3.806962844,False,False,"('refused', 'two flights insufficient')",group,25,open,,,,,,,refused,,,,3.736821998,,,open,,refused,6.575285848
+41,1024,P0,scan,041_P0_scan,0.940138688,False,False,"(1, 16830)",,,optimal,1,16830,1,0.939333442,0.936617873,0.849537566,optimal,1,16830,1,0.939333442,0.936617873,0.849537566,optimal,0.937945835,optimal,0.937945835
+41,1024,P0,a,041_P0_a,0.638539889,False,False,"(1, 16830)",,,optimal,1,16830,1,0.637876961,0.635113523,0.549952365,optimal,1,16830,1,0.637876961,0.635113523,0.549952365,optimal,0.726210143,optimal,0.726210143
+41,1024,P1,a,041_P1_a,2.66357924,False,False,"('refused', 'two flights insufficient')",group,27,open,,,,,,,refused,,,,2.628896507,,,open,,refused,4.007711922
+41,1024,P1,scan,041_P1_scan,3.842687481,False,False,"('refused', 'two flights insufficient')",group,27,open,,,,,,,refused,,,,3.81731827,,,open,,refused,5.352811227
+41,1024,P2,scan,041_P2_scan,1.868189053,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,1.847467722,,,refused,,,,1.847467722,,,open,,refused,3.37169089
+41,1024,P2,a,041_P2_a,1.403099425,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,1.381420262,,,refused,,,,1.381420262,,,open,,refused,3.797889398
+42,1024,P0,a,042_P0_a,0.906771932,False,False,"('refused', 'two flights insufficient')",group,11,refused,,,,0.901857384,,,refused,,,,0.901857384,,,open,,refused,3.970980804
+42,1024,P0,scan,042_P0_scan,1.279193038,False,False,"('refused', 'two flights insufficient')",group,11,refused,,,,1.274323696,,,refused,,,,1.274323696,,,open,,refused,2.846182779
+42,1024,P1,scan,042_P1_scan,2.050089749,False,False,"('refused', 'two flights insufficient')",group,8,open,,,,,,,refused,,,,2.027718949,,,open,,refused,3.539312908
+42,1024,P1,a,042_P1_a,1.612739441,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,1.591588426,,,refused,,,,1.591588426,,,open,,refused,3.056371481
+42,1024,P2,a,042_P2_a,0.908434493,False,False,"('refused', 'two flights insufficient')",group,7,refused,,,,0.903234042,,,refused,,,,0.903234042,,,open,,refused,2.458687438
+42,1024,P2,scan,042_P2_scan,1.29336259,False,False,"('refused', 'two flights insufficient')",group,7,refused,,,,1.28824685,,,refused,,,,1.28824685,,,open,,refused,2.805292426
+43,1024,P0,scan,043_P0_scan,1.93781173,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,1.917164246,,,refused,,,,1.917164246,,,open,,refused,3.724144629
+43,1024,P0,a,043_P0_a,1.581493683,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,1.554645808,,,refused,,,,1.554645808,,,open,,refused,3.129174218
+43,1024,P1,a,043_P1_a,1.467850533,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,1.460874053,,,refused,,,,1.460874053,,,open,,refused,2.448727024
+43,1024,P1,scan,043_P1_scan,2.248102613,False,False,"('refused', 'two flights insufficient')",group,9,open,,,,,,,refused,,,,2.240991813,,,open,,refused,3.993018488
+43,1024,P2,scan,043_P2_scan,1.978352204,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,1.972399022,,,refused,,,,1.972399022,,,open,,refused,2.937744666
+43,1024,P2,a,043_P2_a,0.945041151,False,False,"('refused', 'two flights insufficient')",group,8,refused,,,,0.938112405,,,refused,,,,0.938112405,,,open,,refused,2.553544621
+44,1024,P0,a,044_P0_a,2.055514706,False,False,"('refused', 'two flights insufficient')",group,7,open,,,,,,,refused,,,,2.030883216,,,open,,refused,3.137500169
+44,1024,P0,scan,044_P0_scan,2.18952498,False,False,"('refused', 'two flights insufficient')",group,7,open,,,,,,,refused,,,,2.164926521,,,open,,refused,3.631052772
+44,1024,P1,scan,044_P1_scan,1.181455597,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,1.177479719,,,refused,,,,1.177479719,,,open,,refused,2.718074687
+44,1024,P1,a,044_P1_a,0.786393874,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,0.782333418,,,refused,,,,0.782333418,,,open,,refused,2.349818633
+44,1024,P2,a,044_P2_a,1.004759413,False,False,"('refused', 'two flights insufficient')",group,10,refused,,,,0.995926691,,,refused,,,,0.995926691,,,open,,refused,3.863211522
+44,1024,P2,scan,044_P2_scan,1.382465321,False,False,"('refused', 'two flights insufficient')",group,10,refused,,,,1.376196012,,,refused,,,,1.376196012,,,open,,refused,3.832321304
+45,1024,P0,scan,045_P0_scan,2.404455159,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,2.380806877,,,open,,refused,4.311989033
+45,1024,P0,a,045_P0_a,2.737803878,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,2.706434678,,,open,,refused,3.434329616
+45,1024,P1,a,045_P1_a,0.973362261,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.971985972,,,refused,,,,0.971985972,,,open,,refused,2.147360642
+45,1024,P1,scan,045_P1_scan,1.599021587,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,1.597725013,,,refused,,,,1.597725013,,,open,,refused,2.472099094
+45,1024,P2,scan,045_P2_scan,2.229306023,False,False,"('refused', 'two flights insufficient')",group,4,open,,,,,,,refused,,,,2.21212284,,,open,,refused,4.952904559
+45,1024,P2,a,045_P2_a,1.371142225,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,1.354768339,,,refused,,,,1.354768339,,,open,,refused,4.416565368
+46,1024,P0,a,046_P0_a,0.604549193,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.603389442,,,refused,,,,0.603389442,,,open,,refused,2.17133133
+46,1024,P0,scan,046_P0_scan,0.926528463,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.924944858,,,refused,,,,0.924944858,,,open,,refused,2.531176402
+46,1024,P1,scan,046_P1_scan,2.549198934,False,False,"('refused', 'two flights insufficient')",group,19,open,,,,,,,refused,,,,2.521200867,,,open,,refused,6.286010682
+46,1024,P1,a,046_P1_a,2.157885758,False,False,"('refused', 'two flights insufficient')",group,19,open,,,,,,,refused,,,,2.129806341,,,open,,refused,3.605579048
+46,1024,P2,a,046_P2_a,1.213603422,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,1.198876498,,,refused,,,,1.198876498,,,open,,refused,2.912176649
+46,1024,P2,scan,046_P2_scan,1.651058529,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,1.636903122,,,refused,,,,1.636903122,,,open,,refused,3.362108616
+47,1024,P0,scan,047_P0_scan,3.646426065,False,False,"(1, 41347)",,,open,,,,,,,optimal,1,41347,1,3.612529766,2.846688583,2.610658716,verified,,optimal,2.426870497
+47,1024,P0,a,047_P0_a,2.939340879,False,False,"(1, 41347)",,,open,,,,,,,optimal,1,41347,1,2.91930689,2.367185275,2.136468498,open,,optimal,2.764420955
+47,1024,P1,a,047_P1_a,0.579468339,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.578240766,,,refused,,,,0.578240766,,,open,,refused,3.411919677
+47,1024,P1,scan,047_P1_scan,0.952754161,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,0.951421247,,,refused,,,,0.951421247,,,open,,refused,3.459862554
+47,1024,P2,scan,047_P2_scan,2.522172691,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,2.494063668,,,open,,refused,5.695782026
+47,1024,P2,a,047_P2_a,2.110235743,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,2.082589228,,,open,,refused,3.431765901
+48,2048,P0,a,048_P0_a,3.098952307,False,False,"('refused', 'two flights insufficient')",group,36,open,,,,,,,refused,,,,3.088045579,,,open,,refused,11.601238299
+48,2048,P0,scan,048_P0_scan,4.712836793,False,False,"('refused', 'two flights insufficient')",group,36,open,,,,,,,refused,,,,4.702363077,,,open,,refused,15.107972251
+48,2048,P1,scan,048_P1_scan,8.974122491,False,False,"('refused', 'two flights insufficient')",group,35,open,,,,,,,refused,,,,8.880649938,,,open,,refused,17.551895773
+48,2048,P1,a,048_P1_a,4.486071909,False,False,"('refused', 'two flights insufficient')",group,35,open,,,,,,,refused,,,,4.423740644,,,open,,refused,14.283219691
+48,2048,P2,a,048_P2_a,1.793422098,False,False,"('refused', 'two flights insufficient')",group,34,refused,,,,1.784819052,,,refused,,,,1.784819052,,,open,,refused,12.377803219
+48,2048,P2,scan,048_P2_scan,4.57967415,False,False,"('refused', 'two flights insufficient')",group,34,open,,,,,,,refused,,,,4.568742448,,,open,,refused,14.863630535
+49,2048,P0,scan,049_P0_scan,4.34673233,False,False,"('refused', 'two flights insufficient')",group,34,open,,,,,,,refused,,,,4.337224209,,,open,,refused,14.163792565
+49,2048,P0,a,049_P0_a,1.894598517,False,False,"('refused', 'two flights insufficient')",group,34,refused,,,,1.883704573,,,refused,,,,1.883704573,,,open,,refused,11.508907909
+49,2048,P1,a,049_P1_a,5.551888021,False,False,"('refused', 'two flights insufficient')",group,38,open,,,,,,,refused,,,,5.459971433,,,open,,refused,13.463752196
+49,2048,P1,scan,049_P1_scan,8.055660882,False,False,"('refused', 'two flights insufficient')",group,38,open,,,,,,,refused,,,,7.986730124,,,open,,refused,16.316945327
+49,2048,P2,scan,049_P2_scan,4.994618137,False,False,"('refused', 'two flights insufficient')",group,34,open,,,,,,,refused,,,,4.97662701,,,open,,refused,13.886578359
+49,2048,P2,a,049_P2_a,3.045982199,False,False,"('refused', 'two flights insufficient')",group,34,open,,,,,,,refused,,,,3.033704777,,,open,,refused,11.337421491
+50,2048,P0,a,050_P0_a,4.257235938,False,False,"('refused', 'two flights insufficient')",group,41,open,,,,,,,refused,,,,4.186962912,,,open,,refused,13.272103469
+50,2048,P0,scan,050_P0_scan,9.824255684,False,False,"('refused', 'two flights insufficient')",group,41,open,,,,,,,refused,,,,9.753849003,,,open,,refused,16.903432414
+50,2048,P1,scan,050_P1_scan,4.428556284,False,False,"('refused', 'two flights insufficient')",group,33,open,,,,,,,refused,,,,4.419094427,,,open,,refused,13.956346454
+50,2048,P1,a,050_P1_a,1.841402372,False,False,"('refused', 'two flights insufficient')",group,33,refused,,,,1.832419469,,,refused,,,,1.832419469,,,open,,refused,11.556527626
+50,2048,P2,a,050_P2_a,2.845910461,False,False,"('refused', 'two flights insufficient')",group,28,open,,,,,,,refused,,,,2.833235823,,,open,,refused,11.711066096
+50,2048,P2,scan,050_P2_scan,5.679542954,False,False,"('refused', 'two flights insufficient')",group,28,open,,,,,,,refused,,,,5.669971656,,,open,,refused,14.325538884
+51,2048,P0,scan,051_P0_scan,9.720238716,False,False,"('refused', 'two flights insufficient')",group,55,open,,,,,,,refused,,,,9.630635094,,,open,,refused,17.714905059
+51,2048,P0,a,051_P0_a,6.474182217,False,False,"('refused', 'two flights insufficient')",group,55,open,,,,,,,refused,,,,6.410077119,,,open,,refused,14.505169772
+51,2048,P1,a,051_P1_a,2.351101375,False,False,"('refused', 'two flights insufficient')",group,14,open,,,,,,,refused,,,,2.327476599,,,open,,refused,10.640678547
+51,2048,P1,scan,051_P1_scan,6.022463364,False,False,"('refused', 'two flights insufficient')",group,14,open,,,,,,,refused,,,,5.991200565,,,open,,refused,14.586421899
+51,2048,P2,scan,051_P2_scan,5.052126762,False,False,"('refused', 'two flights insufficient')",group,21,open,,,,,,,refused,,,,5.049264954,,,open,,refused,12.829742195
+51,2048,P2,a,051_P2_a,1.378425647,False,False,"('refused', 'two flights insufficient')",group,21,refused,,,,1.375641558,,,refused,,,,1.375641558,,,open,,refused,10.428788594
+52,2048,P0,a,052_P0_a,6.696149214,False,False,"('refused', 'two flights insufficient')",group,53,open,,,,,,,refused,,,,6.642718963,,,open,,refused,13.753758576
+52,2048,P0,scan,052_P0_scan,7.366598926,False,False,"('refused', 'two flights insufficient')",group,53,open,,,,,,,refused,,,,7.317286312,,,open,,refused,16.67556334
+52,2048,P1,scan,052_P1_scan,8.64581559,False,False,"('refused', 'two flights insufficient')",group,15,open,,,,,,,refused,,,,8.599806472,,,open,,refused,15.781542735
+52,2048,P1,a,052_P1_a,3.415136139,False,False,"('refused', 'two flights insufficient')",group,15,open,,,,,,,refused,,,,3.369574828,,,open,,refused,11.281521325
+52,2048,P2,a,052_P2_a,1.265983789,False,False,"('refused', 'two flights insufficient')",group,11,refused,,,,1.264225183,,,refused,,,,1.264225183,,,open,,refused,9.912858033
+52,2048,P2,scan,052_P2_scan,3.583920467,False,False,"('refused', 'two flights insufficient')",group,11,open,,,,,,,refused,,,,3.581508062,,,open,,refused,13.037859617
+53,2048,P0,scan,053_P0_scan,3.488380009,False,False,"('refused', 'two flights insufficient')",group,14,open,,,,,,,refused,,,,3.486016706,,,open,,refused,12.965815984
+53,2048,P0,a,053_P0_a,1.356454227,False,False,"('refused', 'two flights insufficient')",group,14,refused,,,,1.352962608,,,refused,,,,1.352962608,,,open,,refused,10.567697889
+53,2048,P1,a,053_P1_a,6.754872738,False,False,"('refused', 'two flights insufficient')",group,51,open,,,,,,,refused,,,,6.702952836,,,open,,refused,14.27979563
+53,2048,P1,scan,053_P1_scan,7.533451973,False,False,"('refused', 'two flights insufficient')",group,51,open,,,,,,,refused,,,,7.482104571,,,open,,refused,17.26089281
+53,2048,P2,scan,053_P2_scan,8.839666764,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,8.791446125,,,open,,refused,16.127721451
+53,2048,P2,a,053_P2_a,3.625950088,False,False,"('refused', 'two flights insufficient')",group,13,open,,,,,,,refused,,,,3.577458373,,,open,,refused,13.625043588
+54,2048,P0,a,054_P0_a,2.021302837,False,False,"('refused', 'two flights insufficient')",group,18,open,,,,,,,refused,,,,2.009508802,,,open,,refused,12.27174032
+54,2048,P0,scan,054_P0_scan,7.149644456,False,False,"('refused', 'two flights insufficient')",group,18,open,,,,,,,refused,,,,7.13902576,,,open,,refused,15.156365359
+54,2048,P1,scan,054_P1_scan,6.818436783,False,False,"('refused', 'two flights insufficient')",group,19,open,,,,,,,refused,,,,6.76304792,,,open,,refused,17.910134134
+54,2048,P1,a,054_P1_a,5.039346679,False,False,"('refused', 'two flights insufficient')",group,19,open,,,,,,,refused,,,,4.963039495,,,open,,refused,12.496875292
+54,2048,P2,a,054_P2_a,3.089221074,False,False,"('refused', 'two flights insufficient')",group,15,open,,,,,,,refused,,,,3.073250365,,,open,,refused,12.373272752
+54,2048,P2,scan,054_P2_scan,4.835532159,False,False,"('refused', 'two flights insufficient')",group,15,open,,,,,,,refused,,,,4.820173562,,,open,,refused,14.755243127
+55,2048,P0,scan,055_P0_scan,5.151794391,False,False,"('refused', 'two flights insufficient')",group,9,open,,,,,,,refused,,,,5.144369895,,,open,,refused,13.226325192
+55,2048,P0,a,055_P0_a,1.786521123,False,False,"('refused', 'two flights insufficient')",group,9,refused,,,,1.779324277,,,refused,,,,1.779324277,,,open,,refused,11.526698675
+55,2048,P1,a,055_P1_a,1.850881722,False,False,"('refused', 'two flights insufficient')",group,16,refused,,,,1.842256546,,,refused,,,,1.842256546,,,open,,refused,11.674237855
+55,2048,P1,scan,055_P1_scan,4.822080853,False,False,"('refused', 'two flights insufficient')",group,16,open,,,,,,,refused,,,,4.808544294,,,open,,refused,14.390651325
+55,2048,P2,scan,055_P2_scan,9.348298634,False,False,"('refused', 'two flights insufficient')",group,23,open,,,,,,,refused,,,,9.278545087,,,open,,refused,17.84136725
+55,2048,P2,a,055_P2_a,4.590339121,False,False,"('refused', 'two flights insufficient')",group,23,open,,,,,,,refused,,,,4.479311741,,,open,,refused,14.255074192
+56,2048,P0,a,056_P0_a,2.734652549,False,False,"('refused', 'two flights insufficient')",group,12,open,,,,,,,refused,,,,2.723645683,,,open,,refused,12.170039255
+56,2048,P0,scan,056_P0_scan,4.550753936,False,False,"('refused', 'two flights insufficient')",group,12,open,,,,,,,refused,,,,4.540369469,,,open,,refused,14.678466226
+56,2048,P1,scan,056_P1_scan,8.010987761,False,False,"('refused', 'two flights insufficient')",group,12,open,,,,,,,refused,,,,7.945603148,,,open,,refused,19.001930957
+56,2048,P1,a,056_P1_a,4.28364689,False,False,"('refused', 'two flights insufficient')",group,12,open,,,,,,,refused,,,,4.234578563,,,open,,refused,13.144986746
+56,2048,P2,a,056_P2_a,2.053055687,False,False,"('refused', 'two flights insufficient')",group,14,open,,,,,,,refused,,,,2.041705619,,,open,,refused,11.311511715
+56,2048,P2,scan,056_P2_scan,4.683496538,False,False,"('refused', 'two flights insufficient')",group,14,open,,,,,,,refused,,,,4.672175161,,,open,,refused,15.236431106
+57,2048,P0,scan,057_P0_scan,3.747490275,False,False,"(1, 13951)",,,open,,,,,,,optimal,1,13951,1,3.745004087,3.733478321,3.49157095,open,,optimal,5.57722271
+57,2048,P0,a,057_P0_a,1.496719338,False,False,"(1, 13951)",,,optimal,1,13951,1,1.494853566,1.484454598,1.24640685,optimal,1,13951,1,1.494853566,1.484454598,1.24640685,optimal,1.362765937,optimal,1.362765937
+57,2048,P1,a,057_P1_a,3.61740965,False,False,"('refused', 'two flights insufficient')",group,7,open,,,,,,,refused,,,,3.559283414,,,open,,refused,13.21474796
+57,2048,P1,scan,057_P1_scan,7.779263754,False,False,"('refused', 'two flights insufficient')",group,7,open,,,,,,,refused,,,,7.737558376,,,open,,refused,16.192434777
+57,2048,P2,scan,057_P2_scan,10.124022998,False,False,"('refused', 'two flights insufficient')",group,28,open,,,,,,,refused,,,,10.037996499,,,open,,refused,18.149374525
+57,2048,P2,a,057_P2_a,5.913111047,False,False,"('refused', 'two flights insufficient')",group,28,open,,,,,,,refused,,,,5.847401612,,,open,,refused,14.816631819
+58,2048,P0,a,058_P0_a,30,True,False,,,,open,,,,,,,verified,2,88589,2,,5.164086582,4.758496304,open,,verified,
+58,2048,P0,scan,058_P0_scan,30,True,False,,,,open,,,,,,,verified,2,88589,2,,7.995483734,7.602201529,open,,verified,
+58,2048,P1,scan,058_P1_scan,5.42590397,False,False,"('refused', 'two flights insufficient')",group,7,open,,,,,,,refused,,,,5.422563265,,,open,,refused,13.867137134
+58,2048,P1,a,058_P1_a,1.410894666,False,False,"('refused', 'two flights insufficient')",group,7,refused,,,,1.407401758,,,refused,,,,1.407401758,,,open,,refused,9.817140051
+58,2048,P2,a,058_P2_a,5.423722373,False,False,"('refused', 'two flights insufficient')",group,28,open,,,,,,,refused,,,,5.345490592,,,open,,refused,14.202397629
+58,2048,P2,scan,058_P2_scan,10.658932397,False,False,"('refused', 'two flights insufficient')",group,28,open,,,,,,,refused,,,,10.591655648,,,open,,refused,19.093435253
+59,2048,P0,scan,059_P0_scan,14.561236667,False,False,"('refused', 'two flights insufficient')",group,26,open,,,,,,,refused,,,,14.327776635,,,open,,refused,21.573435329
+59,2048,P0,a,059_P0_a,9.110710063,False,False,"('refused', 'two flights insufficient')",group,26,open,,,,,,,refused,,,,8.938787261,,,open,,refused,16.782998437
+59,2048,P1,a,059_P1_a,1.3116462,False,False,"('refused', 'two flights insufficient')",group,4,refused,,,,1.309163184,,,refused,,,,1.309163184,,,open,,refused,10.576545749
+59,2048,P1,scan,059_P1_scan,5.034206145,False,False,"('refused', 'two flights insufficient')",group,4,open,,,,,,,refused,,,,5.030646508,,,open,,refused,12.084881973
+59,2048,P2,scan,059_P2_scan,4.836501014,False,False,"('refused', 'two flights insufficient')",group,6,open,,,,,,,refused,,,,4.833176462,,,open,,refused,12.416108935
+59,2048,P2,a,059_P2_a,1.400579887,False,False,"('refused', 'two flights insufficient')",group,6,refused,,,,1.397451906,,,refused,,,,1.397451906,,,open,,refused,11.227899114

@@ -116,3 +116,9 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- scale-2297cd1089444e680f7a6c5551ff1db74061e4428ee55d72f6829c5514a38592 -->
 
 [Scale results](../reports/11_scale/summary.md) use 60 new farms of 128 to 2048 panels in the `refly3-scale` namespace, three service withdrawals each and 30 seconds per call. At 2048 panels the two-flight limit refused 34 of 36 started withdrawals because more flights were needed. Without the limit REFLY proved 36 flight minima (mean 27.1 flights) and 27 prices and saved 1818 flights against reassign-and-refly on 34 shared withdrawals. The MILP without a limit proved 5.
+
+## Refusal groups
+
+<!-- groups-9be3161a0657a154db7428762cb39763c0b492a1da9bf4dbce106f609c640e3a -->
+
+[Refusal-group results](../reports/13_refusal_groups/summary.md): a group of panels whose trip supports share no trip proves that at least that many new flights are needed, and its check rebuilds only those panels' pairs from raw frames. A confirmed group of three or more was found for 122 of 123 scale refusals and 334 of 416 planning refusals; the rest use the full check. Under the two-flight limit at 2048 panels, REFLY answered 12 withdrawals within two seconds (1 with the full check), median 3.05 s.
