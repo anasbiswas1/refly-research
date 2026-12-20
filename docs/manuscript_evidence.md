@@ -44,21 +44,22 @@ Rebuild with notebook 10 after restoring releases 04 through 09. The portable pa
 
 ## Later studies and the current manuscript figures
 
-<!-- figures-14 -->
+<!-- figures-15 -->
 
-The list above follows the notebook 10 numbering. Notebooks 11 to 14 added these releases:
+The list above follows the notebook 10 numbering. Notebooks 11 to 15 added these releases:
 
 - [Scale study (notebook 11)](../reports/11_scale/summary.md): 60 farms of 128 to 2,048 panels, timed REFLY, row scan and MILP calls.
-- [Paper figures (notebook 12)](../reports/12_paper/): first versions of the manuscript figures.
+- [Paper figures (notebook 12)](../figures/12_paper/figures.json): first versions of the manuscript figures.
 - [Refusal groups (notebook 13)](../reports/13_refusal_groups/summary.md): a checkable reason for each refusal and the re-timed two-flight calls.
-- [Figures in the house style (notebook 14)](../reports/14_house/figures.json): the figures below.
+- [Figures in the house style (notebook 14)](../reports/14_house/figures.json): first redraw.
+- [Figures, second pass (notebook 15)](../reports/15_house/figures.json): the figures below.
 
 The current manuscript uses these files:
 
-- **Figure 1.** The REFLY procedure. [PDF](../figures/14_house/framework.pdf) · [PNG](../figures/14_house/framework.png)
-- **Figure 2.** The flight test on farm 4. [PDF](../figures/14_house/flight_test.pdf) · [PNG](../figures/14_house/flight_test.png)
-- **Figure 3.** Farm 4 plan view. [PDF](../figures/14_house/farm4.pdf) · [PNG](../figures/14_house/farm4.png)
-- **Figure 4.** New flights for the same withdrawal. [PDF](../figures/14_house/pairs.pdf) · [PNG](../figures/14_house/pairs.png)
-- **Figure 5.** The flight budget. [PDF](../figures/14_house/budget.pdf) · [PNG](../figures/14_house/budget.png)
-- **Figure 6.** Larger farms. [PDF](../figures/14_house/scale.pdf) · [PNG](../figures/14_house/scale.png)
-- **Figure 7.** A refusal group. [PDF](../figures/14_house/groups.pdf) · [PNG](../figures/14_house/groups.png)
+- **Figure 1.** The REFLY procedure. [PDF](../figures/15_house/framework.pdf) · [PNG](../figures/15_house/framework.png)
+- **Figure 2.** The flight test on farm 4. [PDF](../figures/15_house/flight_test.pdf) · [PNG](../figures/15_house/flight_test.png)
+- **Figure 3.** Farm 4 plan view. [PDF](../figures/15_house/farm4.pdf) · [PNG](../figures/15_house/farm4.png)
+- **Figure 4.** New flights for the same withdrawal. [PDF](../figures/15_house/pairs.pdf) · [PNG](../figures/15_house/pairs.png)
+- **Figure 5.** The flight budget. [PDF](../figures/15_house/budget.pdf) · [PNG](../figures/15_house/budget.png)
+- **Figure 6.** Larger farms. [PDF](../figures/15_house/scale.pdf) · [PNG](../figures/15_house/scale.png)
+- **Figure 7.** A refusal group. [PDF](../figures/15_house/groups.pdf) · [PNG](../figures/15_house/groups.png)

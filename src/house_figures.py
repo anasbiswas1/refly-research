@@ -18,7 +18,7 @@ from matplotlib.lines import Line2D                                             
 
 import config as C
 
-STAGE = "14_house"
+STAGE = "15_house"
 OUT = C.FIGURES / STAGE
 WIDTH = 6.48                       # printed width in inches (the text width of the manuscript)
 DPI = 600
@@ -224,6 +224,11 @@ def loop(ax, x, y, w, h, color, z=4, lw=1.4):
 
 
 # ----------------------------------------------------------------------------- Fig. 1: the method
+# Algorithm numbers as in the manuscript: 1 option families, 2 flight test, 3 price search, 4 independent checks,
+# 5 exact count and price, 6 refusal group, 7 acting on a verified plan.
+ALG = dict(options=1, test=2, price=3, check=4, exact=5, group=6, act=7)
+
+
 def framework():
     H = 100
     fig, ax = canvas(H)
@@ -236,20 +241,23 @@ def framework():
     for cx in (9.5, 23.0):
         ax.plot([cx, 16.2], [89.4, 82.2], color=BLUE, lw=0.8, ls=(0, (2, 1.5)), zorder=3)
     txt(ax, 16.0, 75.3, "every panel needs views from two\ncameras, 20 to 75\u00b0 apart", fs=8, color=DBLUE)
-    stack(ax, 38.0, 90.0, n=3, ec=BLUE)
-    txt(ax, 40.0, 85.6, "stored raw frames", fs=8, color=DBLUE)
+    stack(ax, 33.6, 90.2, n=3, ec=BLUE)
+    for k in range(2):
+        page(ax, 42.6 + 1.0 * k, 90.6 + 0.6 * k, w=2.6, h=3.2, ec=BLUE, z=5 + 3 * k)
+    check(ax, 45.6, 89.0, s=0.9, lw=1.8, z=12)
+    txt(ax, 40.5, 85.3, "frames, poses and\npaid products", fs=8, color=DBLUE)
     for k, lab in enumerate(("P0", "P1", "P2")):
-        chip(ax, 35.2 + 5.4 * k, 79.8, s=3.0, color=DBLUE, label=lab, fs=8)
+        chip(ax, 35.2 + 5.4 * k, 79.6, s=3.0, color=DBLUE, label=lab, fs=8)
     txt(ax, 40.6, 74.6, "processing services", fs=8, color=DBLUE)
     arrow(ax, (49.3, 85), (50.8, 85), color=INK)
 
-    panel(ax, 51, 99, 71, 99, "2", "A service is withdrawn", LRED, RED)
+    panel(ax, 51, 99, 71, 99, "2", "A service or a camera is revoked", LRED, RED)
     shield(ax, 56.5, 88.2, s=1.15, color=SLATE)
     txt(ax, 56.5, 88.0, "!", fs=9, color=WHITE, weight="bold", z=9)
     chip(ax, 64.5, 88.2, s=3.6, color=DRED, label="P1", fs=8.5)
     ax.add_patch(Circle((67.0, 90.7), 1.25, fc=RED, ec=WHITE, lw=0.8, zorder=9))
     cross(ax, 67.0, 90.7, s=0.55, color=WHITE, lw=1.4, z=10)
-    txt(ax, 61.0, 82.9, "a registry update\nwithdraws P1", fs=8, color=DRED)
+    txt(ax, 61.0, 82.9, "the registry revokes\nP1 (or a camera)", fs=8, color=DRED)
     for k in range(3):
         page(ax, 80.5 + 3.4 * k, 89.0, w=2.6, h=3.2, ec=DRED, struck=True)
     txt(ax, 84.0, 82.9, "its products are discarded,\nnew calls are blocked", fs=8, color=DRED)
@@ -265,20 +273,22 @@ def framework():
 
     # row 2: REFLY
     panel(ax, 1, 33, 37.5, 66.5, "3", "Legal view pairs", LCYAN, CYAN)
-    solar(ax, 17, 47.0, w=5.0, h=2.6, color=DCYAN, fc=WHITE)
-    camera(ax, 6.5, 58.0, s=0.9, color=DCYAN)
-    drone(ax, 27.5, 58.0, s=0.75, color=CYAN)
-    ax.plot([7.3, 16.4], [56.8, 48.4], color=DCYAN, lw=1.0, zorder=3)
-    ax.plot([26.7, 17.8], [56.6, 48.4], color=CYAN, lw=1.0, zorder=3, ls=(0, (2.5, 1.5)))
-    ax.add_patch(Arc((17.1, 48.4), 7, 7, theta1=52, theta2=134, color=DCYAN, lw=0.8, zorder=3))
-    txt(ax, 6.5, 53.6, "stored\nframe", fs=8, color=DCYAN)
-    txt(ax, 27.5, 53.6, "new\ntrip", fs=8, color=CYAN)
-    txt(ax, 17, 40.8, "options for each panel: stored\nframes, new trips, processing jobs", fs=8, color=DCYAN)
+    solar(ax, 17, 49.4, w=5.0, h=2.6, color=DCYAN, fc=WHITE)
+    camera(ax, 6.5, 59.6, s=0.9, color=DCYAN)
+    drone(ax, 27.5, 59.6, s=0.75, color=CYAN)
+    ax.plot([7.3, 16.4], [58.4, 50.8], color=DCYAN, lw=1.0, zorder=3)
+    ax.plot([26.7, 17.8], [58.2, 50.8], color=CYAN, lw=1.0, zorder=3, ls=(0, (2.5, 1.5)))
+    ax.add_patch(Arc((17.1, 50.8), 7, 7, theta1=50, theta2=136, color=DCYAN, lw=0.8, zorder=3))
+    txt(ax, 6.5, 55.4, "stored\nframe", fs=8, color=DCYAN)
+    txt(ax, 27.5, 55.4, "new\ntrip", fs=8, color=CYAN)
+    txt(ax, 17, 42.0, f"options for each panel (Alg. {ALG['options']}):\nstored frames, new trips, jobs;\n"
+        "trusted paid work is kept", fs=8, color=DCYAN)
     arrow(ax, (33.3, 52), (34.8, 52), color=INK)
 
     panel(ax, 35, 66, 37.5, 66.5, "4", "Count flights first", LGREEN, GREEN)
     rows = [(59.0, "0", "stored images alone"), (52.8, "1", "one trip serves every\nremaining panel"),
-            (46.6, "2", "two trips (Alg. 1)"), (40.4, "k*", "any budget: exact\ninteger count (Alg. 3)")]
+            (46.6, "2", f"two trips (Alg. {ALG['test']})"),
+            (40.4, "k*", f"any budget: exact\ninteger count (Alg. {ALG['exact']})")]
     for yy, n, lab in rows:
         rbox(ax, (37, yy - 2.6), 27, 5.2, WHITE, r=0.9, z=2)
         badge(ax, 39.6, yy, n, DGREEN, r=1.75, fs=8.5 if n != "k*" else 8.0)
@@ -288,15 +298,17 @@ def framework():
 
     panel(ax, 68, 99, 37.5, 66.5, "5", "Price the jobs", LAMBER, AMBER)
     for k in range(3):
-        coin(ax, 73.2 + 2.0 * k, 57.0 + 0.9 * k, r=1.5)
-    txt(ax, 80.5, 58.0, "cheapest processing\nat that flight count", fs=8, color=DAMBER, ha="left")
-    chip(ax, 76.0, 51.6, s=2.6, color=DAMBER)
-    solar(ax, 72.0, 46.8, w=3.6, h=2.0, color=DAMBER, fc=WHITE)
-    solar(ax, 80.0, 46.8, w=3.6, h=2.0, color=DAMBER, fc=WHITE)
-    ax.plot([75.4, 72.6], [50.1, 48.0], color=DAMBER, lw=0.9, zorder=3)
-    ax.plot([76.6, 79.4], [50.1, 48.0], color=DAMBER, lw=0.9, zorder=3)
-    txt(ax, 85.0, 49.2, "a job shared\nby two panels\nis paid once", fs=8, color=DAMBER, ha="left")
-    txt(ax, 83.5, 40.8, "branch and bound proves\nthe lowest price (Alg. 2)", fs=8, color=DAMBER)
+        coin(ax, 72.6 + 1.7 * k, 59.0 + 0.7 * k, r=1.25)
+    txt(ax, 78.6, 59.6, "cheapest jobs at that\nflight count", fs=8, color=DAMBER, ha="left")
+    chip(ax, 75.6, 54.4, s=2.4, color=DAMBER)
+    solar(ax, 72.0, 50.2, w=3.4, h=1.8, color=DAMBER, fc=WHITE)
+    solar(ax, 79.4, 50.2, w=3.4, h=1.8, color=DAMBER, fc=WHITE)
+    ax.plot([75.0, 72.6], [53.1, 51.3], color=DAMBER, lw=0.9, zorder=3)
+    ax.plot([76.2, 78.8], [53.1, 51.3], color=DAMBER, lw=0.9, zorder=3)
+    txt(ax, 84.4, 52.3, "a shared job\nis paid once", fs=8, color=DAMBER, ha="left")
+    txt(ax, 83.5, 45.3, "forced jobs first; groups that\nshare no job are priced apart", fs=8, color=DAMBER)
+    txt(ax, 83.5, 40.4, f"lowest price proved by branch and\nbound (Alg. {ALG['price']}) or the program (Alg. {ALG['exact']})",
+        fs=8, color=DAMBER)
 
     # row 2 to the check
     arrow(ax, (50.5, 37.3), (50.5, 34.7), color=INK)
@@ -309,8 +321,9 @@ def framework():
     txt(ax, 6.4, 29.5, "Check before reporting", fs=9.5, weight="bold", ha="left")
     page(ax, 35.0, 29.5, w=3.4, h=4.4, ec=DPURPLE, lines=3)
     magnifier(ax, 37.0, 28.6, r=1.3, color=PURPLE)
-    txt(ax, 42.0, 29.5, "every pair is rebuilt from corner geometry, job prerequisites and the\n"
-        "registry version; a plan or a refusal is reported only if it holds", fs=8, color=DPURPLE, ha="left")
+    txt(ax, 42.0, 29.5, "every pair is rebuilt from corner geometry, job prerequisites and\n"
+        f"the registry version (Alg. {ALG['check']}); a plan or a refusal is reported\nonly if it holds",
+        fs=8, color=DPURPLE, ha="left")
     arrow(ax, (25, 24.3), (25, 22.2), color=INK)
     arrow(ax, (75, 24.3), (75, 22.2), color=INK)
 
@@ -327,11 +340,11 @@ def framework():
             if hit:
                 ax.add_patch(Circle((pxx, pyy), 1.45, fc="none", ec=DORANGE, lw=0.9, zorder=4))
     txt(ax, 21.5, 10.9, "a refusal group: no single\ntrip can help two of these\npanels, so at least 3 flights\n"
-        "are needed (Alg. 4)", fs=8, color=DORANGE, ha="left")
+        f"are needed (Alg. {ALG['group']})", fs=8, color=DORANGE, ha="left")
     txt(ax, 21.5, 3.6, "or: a panel has no legal pair", fs=8, color=DORANGE, ha="left")
 
     rbox(ax, (51, 1), 48, 21.0, LGREEN, r=1.4, z=0)
-    txt(ax, 75, 19.0, "Recovery plan", fs=9.5, weight="bold", color=DGREEN)
+    txt(ax, 75, 19.0, "Verified recovery plan", fs=9.5, weight="bold", color=DGREEN)
     check(ax, 57.0, 14.3, s=1.6, lw=2.8)
     txt(ax, 62.5, 14.3, "fewest new flights first,\nthen the lowest price", fs=8, color=DGREEN, ha="left")
     drone(ax, 56.0, 7.4, s=0.6, color=DGREEN)
@@ -436,8 +449,8 @@ def flight_test(case, example):
     assert all(second in need[r]["single"] for r in rows if first not in need[r]["single"])
     nr, nc = len(rows), len(cols)
     DONE = "#dcf1e6"
-    fig = plt.figure(figsize=(WIDTH, 4.9))
-    axes = [fig.add_axes([0.115, 0.606, 0.875, 0.31]), fig.add_axes([0.115, 0.16, 0.875, 0.31])]
+    fig = plt.figure(figsize=(WIDTH, 5.2))
+    axes = [fig.add_axes([0.115, 0.627, 0.875, 0.292]), fig.add_axes([0.115, 0.163, 0.875, 0.292])]
     for stage, ax in zip(("one", "two"), axes):
         ax.set_xlim(-0.3, nc + 0.1)
         ax.set_ylim(nr + 0.05, -0.35)
@@ -466,9 +479,8 @@ def flight_test(case, example):
             hit = stage == "two" and t in (first, second)
             ax.text(x + 0.47, nr + 0.05, str(t), ha="center", va="top", fontsize=8, rotation=90,
                     color=DBLUE if hit else MUTED, weight="bold" if hit else "normal")
+        ax.text(nc / 2, nr + 1.25, "new trip that could be flown", ha="center", va="top", fontsize=8.5, color=INK)
         if stage == "two":
-            ax.text(nc / 2, nr + 1.25, "new trip that could be flown", ha="center", va="top", fontsize=8.5,
-                    color=INK)
             for k, t in enumerate((first, second)):
                 x = cols.index(t)
                 tile(ax, x - 0.04, -0.12, 1.02, nr + 0.06, "none", ec=GREEN, lw=1.6, r=0.3, z=5)
@@ -553,7 +565,7 @@ def farm4(case, example):
     kx.set_xlim(0, 10)
     kx.set_ylim(0, 20)
     tile(kx, 0, 0, 10, 20, "#f7f8fa", ec=LGREY, lw=0.8, r=0.6, z=0)
-    kx.text(0.6, 19.0, "Plan for farm " + str(example["farm"]) + ", " + example["source"] + " withdrawn", fontsize=8.5,
+    kx.text(0.6, 19.0, "Plan for farm " + str(example["farm"]) + ", " + example["source"] + " revoked", fontsize=8.5,
             weight="bold", va="center")
     rows = []
     for t in flown:
@@ -660,7 +672,10 @@ def budget():
                 arrowprops=dict(arrowstyle="<|-|>", color=INK, lw=0.9, mutation_scale=7), zorder=5)
     note(a1, 2.6, 80, f"{int(at2['a'])} against {int(at2['other'])}:\n"
          f"{int(at2['a'] - at2['other'])} more plans", DBLUE, WHITE)
-    a1.text(top, b["a"].iloc[-1] + 14, "REFLY", ha="right", va="bottom", fontsize=8.5, color=DBLUE, weight="bold")
+    a1.text(top, b["a"].iloc[-1] + 14, f"REFLY, {int(b['a'].iloc[-1])}", ha="right", va="bottom", fontsize=8.5,
+            color=DBLUE, weight="bold")
+    a1.text(top + 0.3, b["other"].iloc[-1] - 14, str(int(b["other"].iloc[-1])), ha="right", va="top", fontsize=8.5,
+            color=DORANGE, weight="bold")
     a1.text(top, b.set_index("limit").loc[6, "other"] - 27, "reassign-and-refly", ha="right", va="top", fontsize=8.5,
             color=DORANGE, weight="bold")
     a1.set_xticks(range(top + 1))
@@ -680,7 +695,7 @@ def budget():
     a2.set_ylim(0, max(v) * 1.2)
     a2.set_xlim(-0.6, top + 0.6)
     a2.set_xlabel("most new flights allowed")
-    a2.set_ylabel(f"extra plans from REFLY\n(of {both} both can repair)")
+    a2.set_ylabel(f"extra plans from REFLY (of the\n{both} both repair without a cap)")
     title(a2, "B", "REFLY's extra plans", color=BLUE, x=-0.16, y=1.13)
     for a in (a1, a2):
         a.tick_params(axis="both", labelsize=8.5)
@@ -722,7 +737,7 @@ def scale():
         ax.plot(sizes, med[m], ls=ls, marker=mk, ms=4.6 if mk != "D" else 4.0, lw=lw, color=color, mec=WHITE,
                 mew=0.6, label=label, zorder=3)
     big = sizes[-1]
-    note(ax, big * 0.95, 0.06, f"{big:,} panels:\nREFLY {med['a'][-1]:.2f} s\nMILP {med['binary'][-1]:.1f} s",
+    note(ax, big * 0.95, 0.06, f"{big:,} panels, two-flight\nlimit: REFLY {med['a'][-1]:.2f} s,\nMILP {med['binary'][-1]:.1f} s",
          DBLUE, WHITE, ha="right", va="bottom")
     ax.set(xscale="log", yscale="log", xticks=sizes, xticklabels=[f"{n:,}" for n in sizes], ylim=(0.01, limit * 3.2),
            xlim=(sizes[0] * 0.8, sizes[-1] * 1.25))
@@ -734,8 +749,9 @@ def scale():
     shared = w[w.shared]
     mean = {col: [shared[shared["size"].eq(n)][col].mean() for n in sizes] for col in ("need", "refly_need")}
     bx.fill_between(sizes, mean["need"], mean["refly_need"], color=ORANGE, alpha=0.12, lw=0, zorder=1)
-    bx.plot(sizes, mean["refly_need"], marker="s", ms=4.4, lw=2.0, color=ORANGE, mec=WHITE, mew=0.6, zorder=3)
-    bx.plot(sizes, mean["need"], marker="o", ms=4.6, lw=2.4, color=BLUE, mec=WHITE, mew=0.6, zorder=3)
+    bx.plot(sizes, mean["refly_need"], marker="s", ms=4.4, lw=2.0, ls=(0, (4, 2)), color=ORANGE, mec=WHITE, mew=0.6,
+            zorder=3)
+    bx.plot(sizes, mean["need"], marker="o", ms=4.6, lw=2.2, ls=(0, (4, 2)), color=BLUE, mec=WHITE, mew=0.6, zorder=3)
     bx.axhline(C.MAX_NEW_FLIGHTS, color=MUTED, lw=0.8, ls=(0, (2, 2)), zorder=1)
     bx.text(sizes[-1] * 1.2, C.MAX_NEW_FLIGHTS + 1.5, "two-flight limit", ha="right", va="bottom", fontsize=8,
             color=MUTED)
@@ -756,7 +772,10 @@ def scale():
     for a in (ax, bx):
         a.tick_params(axis="both", labelsize=8.5)
     order = [4, 3, 2, 1, 0]
-    key(fig, [("line", series[k][2], series[k][1], series[k][3], series[k][4]) for k in order], y=0.0, ncol=3)
+    key(fig, [("line", series[k][2], series[k][1], series[k][3], series[k][4]) for k in order], y=0.0, ncol=2,
+        x=0.29)
+    key(fig, [("line", BLUE, "REFLY, no limit", (0, (4, 2)), "o"),
+              ("line", ORANGE, "reassign-and-refly, no limit", (0, (4, 2)), "s")], y=0.0, ncol=1, x=0.795)
     record = dict(sizes=sizes, medians={m: [round(float(v), 4) for v in med[m]] for m in med},
                   flights={c: [round(float(v), 3) for v in mean[c]] for c in mean})
     return finish(fig, "scale"), record
@@ -816,7 +835,7 @@ def groups():
     ax.text(sx + 10, sy + 0.9, "20 m", ha="center", va="bottom", fontsize=8, color=INK)
     ax.set_xlim(x0 - 1, x1 + 1)
     ax.set_ylim(y0 - 1, y1 + 1)
-    title(ax, "A", f"{int(x['size'])}-panel farm, {x.source} withdrawn", color=ORANGE, x=0.04, y=1.05)
+    title(ax, "A", f"{int(x['size'])}-panel farm, {x.source} revoked", color=ORANGE, x=0.04, y=1.05)
 
     n, m = len(group), len(cols)
     bx.set_xlim(-0.5, m + 0.5)
@@ -911,36 +930,50 @@ def verify():
     return body
 
 
-EVIDENCE_MARK = "<!-- figures-14 -->"
+EVIDENCE_MARK = "<!-- figures-15 -->"
+OLD_14 = ("the seven manuscript figures were redrawn from the committed releases (05, 06, 09, 11 and 13) with",
+          "the seven manuscript figures were redrawn from the frozen planning design (04) and the committed releases "
+          "(06, 09, 11 and 13) with")
+SECTION = "## Later studies and the current manuscript figures"
 
 
 def log_and_index(record):
-    """One design-log entry and a section of the evidence index that maps the manuscript figures to files."""
+    """Correct the notebook 14 design-log entry, add one for notebook 15, and rewrite the evidence-index section that
+    maps the manuscript figures to files."""
     from agent import save_text
     old = C.DESIGN_LOG.read_text()
-    if EVIDENCE_MARK not in old:
-        note = f"""## Manuscript figures in the house style
+    text = old.replace(*OLD_14)
+    if EVIDENCE_MARK not in text:
+        note = f"""## Manuscript figures, second pass
 
 {EVIDENCE_MARK}
 
-[Figure record](../reports/{STAGE}/figures.json): the seven manuscript figures were redrawn from the committed releases (05, 06, 09, 11 and 13) with numbered colour panels, simple icons, one colour per method and {record['lettering']['font']} lettering of 8 pt or more at {WIDTH} in. No number changed; each figure re-derives its numbers from the reports, and the drawing fails if two labels overlap."""
-        save_text(C.DESIGN_LOG, old.rstrip() + "\n\n" + note + "\n")
-    assert C.DESIGN_LOG.read_text().count(EVIDENCE_MARK) == 1
+[Figure record](../reports/{STAGE}/figures.json): after a review against the earlier figures, Figure 1 shows the paid products that are kept, the camera case and the algorithm numbers of the manuscript (1 option families, 2 flight test, 3 price search, 4 independent checks, 5 exact count and price, 6 refusal group, 7 acting on a plan); Figure 2A has its axis title again; Figure 5 shows the end values 432 and 431 and says that 431 is the count without a cap; Figure 6 has one key per panel and draws the counts without a limit as dashed lines; Figures 3 and 7 say "revoked" as the captions do. No number changed."""
+        text = text.rstrip() + "\n\n" + note + "\n"
+    if text != old:
+        save_text(C.DESIGN_LOG, text)
+    final = C.DESIGN_LOG.read_text()
+    assert final.count(EVIDENCE_MARK) == 1 and OLD_14[0] not in final
     path = C.REPO_DIR / "docs" / "manuscript_evidence.md"
-    text = path.read_text()
-    if EVIDENCE_MARK not in text:
-        lines = [f"## Later studies and the current manuscript figures", "", EVIDENCE_MARK, "",
-                 "The list above follows the notebook 10 numbering. Notebooks 11 to 14 added these releases:", "",
-                 "- [Scale study (notebook 11)](../reports/11_scale/summary.md): 60 farms of 128 to 2,048 panels, "
-                 "timed REFLY, row scan and MILP calls.",
-                 "- [Paper figures (notebook 12)](../reports/12_paper/): first versions of the manuscript figures.",
-                 "- [Refusal groups (notebook 13)](../reports/13_refusal_groups/summary.md): a checkable reason for each "
-                 "refusal and the re-timed two-flight calls.",
-                 f"- [Figures in the house style (notebook 14)](../reports/{STAGE}/figures.json): the figures below.", "",
-                 "The current manuscript uses these files:", ""]
-        for k, name in enumerate(ORDER, 1):
-            what = CAPTIONS[name].split(", ", 1)[1]
-            lines.append(f"- **Figure {k}.** {what[0].upper() + what[1:]}. "
-                         f"[PDF](../figures/{STAGE}/{name}.pdf) · [PNG](../figures/{STAGE}/{name}.png)")
-        save_text(path, text.rstrip() + "\n\n" + "\n".join(lines) + "\n")
-    assert path.read_text().count(EVIDENCE_MARK) == 1
+    doc = path.read_text()
+    head = doc.split(SECTION)[0].rstrip()
+    lines = [SECTION, "", EVIDENCE_MARK, "",
+             "The list above follows the notebook 10 numbering. Notebooks 11 to 15 added these releases:", "",
+             "- [Scale study (notebook 11)](../reports/11_scale/summary.md): 60 farms of 128 to 2,048 panels, "
+             "timed REFLY, row scan and MILP calls.",
+             "- [Paper figures (notebook 12)](../figures/12_paper/figures.json): first versions of the manuscript figures.",
+             "- [Refusal groups (notebook 13)](../reports/13_refusal_groups/summary.md): a checkable reason for each "
+             "refusal and the re-timed two-flight calls.",
+             "- [Figures in the house style (notebook 14)](../reports/14_house/figures.json): first redraw.",
+             f"- [Figures, second pass (notebook 15)](../reports/{STAGE}/figures.json): the figures below.", "",
+             "The current manuscript uses these files:", ""]
+    for k, name in enumerate(ORDER, 1):
+        what = CAPTIONS[name].split(", ", 1)[1]
+        lines.append(f"- **Figure {k}.** {what[0].upper() + what[1:]}. "
+                     f"[PDF](../figures/{STAGE}/{name}.pdf) · [PNG](../figures/{STAGE}/{name}.png)")
+    save_text(path, head + "\n\n" + "\n".join(lines) + "\n")
+    out = path.read_text()
+    assert out.count(EVIDENCE_MARK) == 1 and out.count(SECTION) == 1 and "reports/12_paper" not in out
+    import re, os
+    for target in re.findall(r"\]\((\.\./[^)]+)\)", out):
+        assert os.path.exists(os.path.normpath(path.parent / target)), target

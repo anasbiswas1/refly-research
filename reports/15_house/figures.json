@@ -1,0 +1,150 @@
+{
+ "farm4": {
+  "new_processed": 3,
+  "new_unused": 8,
+  "mission": 2,
+  "historic": 2
+ },
+ "pairs": {
+  "Reassign-and-refly": {
+   "better": 286,
+   "worse": 0,
+   "total": 432
+  },
+  "Trip-aware greedy": {
+   "better": 51,
+   "worse": 0,
+   "total": 432
+  }
+ },
+ "budget_net": 1089,
+ "scale": {
+  "sizes": [
+   128,
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "medians": {
+   "binary_free": [
+    2.1147,
+    8.6154,
+    27.7726,
+    30.0,
+    30.0
+   ],
+   "binary": [
+    1.2201,
+    3.1634,
+    7.204,
+    11.9642,
+    26.3693
+   ],
+   "scan": [
+    0.1461,
+    0.2804,
+    0.7246,
+    1.8397,
+    5.8306
+   ],
+   "a_free": [
+    0.1817,
+    0.3941,
+    0.6449,
+    2.4115,
+    6.7483
+   ],
+   "a": [
+    0.138,
+    0.2588,
+    0.5492,
+    1.3657,
+    3.0535
+   ]
+  },
+  "flights": {
+   "need": [
+    1.722,
+    3.636,
+    6.6,
+    14.371,
+    26.5
+   ],
+   "refly_need": [
+    5.639,
+    10.879,
+    19.943,
+    41.571,
+    79.971
+   ]
+  }
+ },
+ "groups": {
+  "farm": 24,
+  "size": 512,
+  "source": "P2",
+  "group": [
+   0,
+   87,
+   133,
+   185,
+   196,
+   249,
+   256,
+   287,
+   371,
+   395,
+   403,
+   460,
+   479
+  ],
+  "kstar": 13,
+  "needing": 52,
+  "trips": 151
+ },
+ "lettering": {
+  "font": "Arial",
+  "printed_width_in": 6.48,
+  "dpi": 600,
+  "sizes": {
+   "framework": {
+    "smallest_pt": 8.0,
+    "largest_pt": 9.5
+   },
+   "flight_test": {
+    "smallest_pt": 8.0,
+    "largest_pt": 9.5
+   },
+   "farm4": {
+    "smallest_pt": 8.0,
+    "largest_pt": 9.0
+   },
+   "pairs": {
+    "smallest_pt": 8.0,
+    "largest_pt": 9.5
+   },
+   "budget": {
+    "smallest_pt": 8.0,
+    "largest_pt": 9.5
+   },
+   "scale": {
+    "smallest_pt": 8.0,
+    "largest_pt": 9.5
+   },
+   "groups": {
+    "smallest_pt": 8.0,
+    "largest_pt": 9.5
+   }
+  }
+ },
+ "manuscript": {
+  "framework": "Figure 1, the REFLY procedure",
+  "flight_test": "Figure 2, the flight test on farm 4",
+  "farm4": "Figure 3, farm 4 plan view",
+  "pairs": "Figure 4, new flights for the same withdrawal",
+  "budget": "Figure 5, the flight budget",
+  "scale": "Figure 6, larger farms",
+  "groups": "Figure 7, a refusal group"
+ }
+}

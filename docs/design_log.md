@@ -127,4 +127,10 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 
 <!-- figures-14 -->
 
-[Figure record](../reports/14_house/figures.json): the seven manuscript figures were redrawn from the committed releases (05, 06, 09, 11 and 13) with numbered colour panels, simple icons, one colour per method and Arial lettering of 8 pt or more at 6.48 in. No number changed; each figure re-derives its numbers from the reports, and the drawing fails if two labels overlap.
+[Figure record](../reports/14_house/figures.json): the seven manuscript figures were redrawn from the frozen planning design (04) and the committed releases (06, 09, 11 and 13) with numbered colour panels, simple icons, one colour per method and Arial lettering of 8 pt or more at 6.48 in. No number changed; each figure re-derives its numbers from the reports, and the drawing fails if two labels overlap.
+
+## Manuscript figures, second pass
+
+<!-- figures-15 -->
+
+[Figure record](../reports/15_house/figures.json): after a review against the earlier figures, Figure 1 shows the paid products that are kept, the camera case and the algorithm numbers of the manuscript (1 option families, 2 flight test, 3 price search, 4 independent checks, 5 exact count and price, 6 refusal group, 7 acting on a plan); Figure 2A has its axis title again; Figure 5 shows the end values 432 and 431 and says that 431 is the count without a cap; Figure 6 has one key per panel and draws the counts without a limit as dashed lines; Figures 3 and 7 say "revoked" as the captions do. No number changed.
