@@ -1,0 +1,200 @@
+/pvextractor/extractor/mapping/refine_triangulation.py:86: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/pv-drone-inspect-test-6jxv3dnt/mapping/reference_lla.pkl'>
+  overall_origin = pickle.load(open(os.path.join(mapping_root, "reference_lla.pkl"), "rb"))
+/pvextractor/extractor/mapping/common.py:17: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/pv-drone-inspect-test-6jxv3dnt/mapping/cluster_000000/reconstruction.json' mode='r' encoding='UTF-8'>
+  reconstructions.extend(json.load(open(file, "r")))
+
+  0%|          | 0/19 [00:00<?, ?it/s]
+100%|██████████| 19/19 [00:00<00:00, 199.25it/s]
+
+  0%|          | 0/2427 [00:00<?, ?it/s]
+ 97%|█████████▋| 2365/2427 [00:00<00:00, 23641.96it/s]
+100%|██████████| 2427/2427 [00:00<00:00, 23521.42it/s]iteration= 0	 chi2= 138.029215	 time= 0.00457589	 cumTime= 0.00457589	 edges= 2427	 schur= 0	 lambda= 230.686720	 levenbergIter= 7
+iteration= 1	 chi2= 107.861948	 time= 0.00102729	 cumTime= 0.00560318	 edges= 2427	 schur= 0	 lambda= 80.922078	 levenbergIter= 1
+iteration= 2	 chi2= 52.642854	 time= 0.00105439	 cumTime= 0.00665757	 edges= 2427	 schur= 0	 lambda= 53.948052	 levenbergIter= 1
+iteration= 3	 chi2= 21.735306	 time= 0.0014186	 cumTime= 0.00807617	 edges= 2427	 schur= 0	 lambda= 35.965368	 levenbergIter= 1
+iteration= 4	 chi2= 8.076784	 time= 0.00135808	 cumTime= 0.00943425	 edges= 2427	 schur= 0	 lambda= 23.976912	 levenbergIter= 1
+iteration= 5	 chi2= 2.618586	 time= 0.00126269	 cumTime= 0.0106969	 edges= 2427	 schur= 0	 lambda= 15.984608	 levenbergIter= 1
+iteration= 6	 chi2= 1.453984	 time= 0.0014598	 cumTime= 0.0121567	 edges= 2427	 schur= 0	 lambda= 21.312811	 levenbergIter= 2
+iteration= 7	 chi2= 0.867009	 time= 0.00148823	 cumTime= 0.013645	 edges= 2427	 schur= 0	 lambda= 28.417081	 levenbergIter= 2
+iteration= 8	 chi2= 0.518436	 time= 0.00115401	 cumTime= 0.014799	 edges= 2427	 schur= 0	 lambda= 18.944721	 levenbergIter= 1
+iteration= 9	 chi2= 0.506030	 time= 0.00100827	 cumTime= 0.0158073	 edges= 2427	 schur= 0	 lambda= 12.629814	 levenbergIter= 1
+
+/pvextractor/extractor/mapping/refine_triangulation.py:160: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/pv-drone-inspect-test-6jxv3dnt/mapping/modules_refined.pkl'>
+  os.path.join(mapping_root, "modules_refined.pkl"), "wb"))
+/pvextractor/extractor/mapping/refine_triangulation.py:162: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/pv-drone-inspect-test-6jxv3dnt/mapping/module_geolocations_refined.geojson' mode='w' encoding='UTF-8'>
+  open(os.path.join(mapping_root, "module_geolocations_refined.geojson"), "w"))
+ok
+test_run (tests.integration.test_segmentation.TestSegmentation) ... WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:507: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:68: The name tf.get_default_graph is deprecated. Please use tf.compat.v1.get_default_graph instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:3831: The name tf.random_uniform is deprecated. Please use tf.random.uniform instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:3655: The name tf.nn.max_pool is deprecated. Please use tf.nn.max_pool2d instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:1940: The name tf.image.resize_nearest_neighbor is deprecated. Please use tf.compat.v1.image.resize_nearest_neighbor instead.
+
+WARNING:tensorflow:From /pvextractor/extractor/segmentation/Mask_RCNN/mrcnn/model.py:341: The name tf.log is deprecated. Please use tf.math.log instead.
+
+WARNING:tensorflow:From /pvextractor/extractor/segmentation/Mask_RCNN/mrcnn/model.py:399: where (from tensorflow.python.ops.array_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use tf.where in 2.0, which has the same broadcast rule as np.where
+WARNING:tensorflow:From /pvextractor/extractor/segmentation/Mask_RCNN/mrcnn/model.py:423: calling crop_and_resize_v1 (from tensorflow.python.ops.image_ops_impl) with box_ind is deprecated and will be removed in a future version.
+Instructions for updating:
+box_ind is deprecated, use box_indices instead
+WARNING:tensorflow:From /pvextractor/extractor/segmentation/Mask_RCNN/mrcnn/model.py:720: The name tf.sets.set_intersection is deprecated. Please use tf.sets.intersection instead.
+
+WARNING:tensorflow:From /pvextractor/extractor/segmentation/Mask_RCNN/mrcnn/model.py:722: The name tf.sparse_tensor_to_dense is deprecated. Please use tf.sparse.to_dense instead.
+
+WARNING:tensorflow:From /pvextractor/extractor/segmentation/Mask_RCNN/mrcnn/model.py:772: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:167: The name tf.get_default_session is deprecated. Please use tf.compat.v1.get_default_session instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:183: The name tf.global_variables is deprecated. Please use tf.compat.v1.global_variables instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:192: The name tf.is_variable_initialized is deprecated. Please use tf.compat.v1.is_variable_initialized instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:199: The name tf.variables_initializer is deprecated. Please use tf.compat.v1.variables_initializer instead.
+
+
+  0%|          | 0/50 [00:00<?, ?it/s]WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/keras/backend/tensorflow_backend.py:2499: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+
+ 16%|█▌        | 8/50 [01:00<05:18,  7.58s/it]
+ 32%|███▏      | 16/50 [01:57<04:12,  7.42s/it]
+ 48%|████▊     | 24/50 [02:55<03:11,  7.38s/it]
+ 64%|██████▍   | 32/50 [03:52<02:11,  7.30s/it]
+ 80%|████████  | 40/50 [04:48<01:12,  7.24s/it]
+ 96%|█████████▌| 48/50 [05:45<00:14,  7.19s/it]
+ 98%|█████████▊| 49/50 [06:41<00:08,  8.19s/it]
+ok
+test_run (tests.integration.test_split_sequences.TestSplitSequences) ... 
+  0%|          | 0/50 [00:00<?, ?it/s]
+ 18%|█▊        | 9/50 [00:00<00:00, 81.36it/s]
+ 34%|███▍      | 17/50 [00:00<00:00, 77.99it/s]
+ 46%|████▌     | 23/50 [00:00<00:00, 71.40it/s]
+ 58%|█████▊    | 29/50 [00:00<00:00, 64.59it/s]
+ 70%|███████   | 35/50 [00:00<00:00, 62.02it/s]
+ 82%|████████▏ | 41/50 [00:00<00:00, 59.36it/s]
+ 94%|█████████▍| 47/50 [00:00<00:00, 56.93it/s]
+100%|██████████| 50/50 [00:00<00:00, 60.75it/s]
+/pvextractor/extractor/preprocessing/split_tiffs.py:226: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/pv-drone-inspect-test-nc95gn4j/gps/gps.json' mode='w' encoding='UTF-8'>
+  output_dir, "gps", "gps.json"), "w"))
+ok
+test_run (tests.integration.test_tracking.TestTracking) ... 
+  0%|          | 0/50 [00:00<?, ?it/s]
+  4%|▍         | 2/50 [00:00<00:04, 10.29it/s]
+  6%|▌         | 3/50 [00:01<00:23,  2.01it/s]
+  8%|▊         | 4/50 [00:03<00:36,  1.25it/s]
+ 10%|█         | 5/50 [00:04<00:44,  1.00it/s]
+ 12%|█▏        | 6/50 [00:05<00:44,  1.02s/it]
+ 14%|█▍        | 7/50 [00:06<00:43,  1.01s/it]
+ 16%|█▌        | 8/50 [00:07<00:41,  1.01it/s]
+ 18%|█▊        | 9/50 [00:08<00:40,  1.02it/s]
+ 20%|██        | 10/50 [00:09<00:38,  1.03it/s]
+ 22%|██▏       | 11/50 [00:10<00:37,  1.05it/s]
+ 24%|██▍       | 12/50 [00:11<00:36,  1.05it/s]
+ 26%|██▌       | 13/50 [00:12<00:35,  1.05it/s]
+ 28%|██▊       | 14/50 [00:13<00:34,  1.05it/s]
+ 30%|███       | 15/50 [00:14<00:32,  1.06it/s]
+ 32%|███▏      | 16/50 [00:15<00:32,  1.04it/s]
+ 34%|███▍      | 17/50 [00:16<00:37,  1.12s/it]
+ 36%|███▌      | 18/50 [00:18<00:38,  1.19s/it]
+ 38%|███▊      | 19/50 [00:19<00:40,  1.31s/it]
+ 40%|████      | 20/50 [00:20<00:39,  1.30s/it]
+ 42%|████▏     | 21/50 [00:21<00:34,  1.19s/it]
+ 44%|████▍     | 22/50 [00:22<00:31,  1.11s/it]
+ 46%|████▌     | 23/50 [00:23<00:28,  1.06s/it]
+ 48%|████▊     | 24/50 [00:24<00:26,  1.02s/it]
+ 50%|█████     | 25/50 [00:25<00:24,  1.01it/s]
+ 52%|█████▏    | 26/50 [00:26<00:23,  1.02it/s]
+ 54%|█████▍    | 27/50 [00:27<00:22,  1.04it/s]
+ 56%|█████▌    | 28/50 [00:28<00:21,  1.04it/s]
+ 58%|█████▊    | 29/50 [00:29<00:20,  1.05it/s]
+ 60%|██████    | 30/50 [00:30<00:19,  1.05it/s]
+ 62%|██████▏   | 31/50 [00:31<00:19,  1.00s/it]
+ 64%|██████▍   | 32/50 [00:32<00:21,  1.17s/it]
+ 66%|██████▌   | 33/50 [00:34<00:21,  1.24s/it]
+ 68%|██████▊   | 34/50 [00:35<00:21,  1.35s/it]
+ 70%|███████   | 35/50 [00:37<00:19,  1.29s/it]
+ 72%|███████▏  | 36/50 [00:38<00:16,  1.18s/it]
+ 74%|███████▍  | 37/50 [00:38<00:14,  1.11s/it]
+ 76%|███████▌  | 38/50 [00:39<00:12,  1.07s/it]
+ 78%|███████▊  | 39/50 [00:40<00:11,  1.03s/it]
+ 80%|████████  | 40/50 [00:41<00:10,  1.01s/it]
+ 82%|████████▏ | 41/50 [00:42<00:08,  1.01it/s]
+ 84%|████████▍ | 42/50 [00:43<00:07,  1.04it/s]
+ 86%|████████▌ | 43/50 [00:44<00:06,  1.05it/s]
+ 88%|████████▊ | 44/50 [00:45<00:05,  1.06it/s]
+ 90%|█████████ | 45/50 [00:46<00:04,  1.05it/s]
+ 92%|█████████▏| 46/50 [00:47<00:04,  1.04s/it]
+ 94%|█████████▍| 47/50 [00:49<00:03,  1.18s/it]
+ 96%|█████████▌| 48/50 [00:50<00:02,  1.31s/it]
+ 98%|█████████▊| 49/50 [00:52<00:01,  1.35s/it]
+100%|██████████| 50/50 [00:53<00:00,  1.23s/it]
+100%|██████████| 50/50 [00:54<00:00,  1.08s/it]
+ok
+test_run (tests.integration.test_triangulate_modules.TestTriangulateModules) ... /pvextractor/extractor/mapping/common.py:17: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/cluster_000000/reconstruction.json' mode='r' encoding='UTF-8'>
+  reconstructions.extend(json.load(open(file, "r")))
+/pvextractor/extractor/mapping/triangulate_modules.py:353: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/reference_lla.pkl'>
+  pickle.dump(overall_origin, open(os.path.join(mapping_root, "reference_lla.pkl"), "wb"))
+/pvextractor/extractor/mapping/triangulate_modules.py:358: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/map_points.pkl'>
+  pickle.dump(map_points, open(os.path.join(mapping_root, "map_points.pkl"), "wb"))
+/pvextractor/extractor/mapping/triangulate_modules.py:251: ResourceWarning: unclosed file <_io.BufferedReader name='tests/integration/data/quadrilaterals/quadrilaterals.pkl'>
+  quadrilaterals = pickle.load(open(quadrilaterals_file, "rb"))
+
+  0%|          | 0/78 [00:00<?, ?it/s]
+ 14%|█▍        | 11/78 [00:00<00:00, 103.44it/s]
+ 35%|███▍      | 27/78 [00:00<00:00, 114.76it/s]
+ 54%|█████▍    | 42/78 [00:00<00:00, 120.58it/s]
+ 65%|██████▌   | 51/78 [00:00<00:00, 102.11it/s]
+ 77%|███████▋  | 60/78 [00:00<00:00, 91.87it/s] 
+ 91%|█████████ | 71/78 [00:00<00:00, 95.08it/s]
+100%|██████████| 78/78 [00:00<00:00, 112.02it/s]
+
+  0%|          | 0/19 [00:00<?, ?it/s]
+ 47%|████▋     | 9/19 [00:00<00:00, 89.50it/s]
+100%|██████████| 19/19 [00:00<00:00, 97.32it/s]
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+/pvextractor/extractor/mapping/triangulate_modules.py:376: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/merged_modules.pkl'>
+  pickle.dump(merge_candidates, open(os.path.join(mapping_root, "merged_modules.pkl"), "wb"))
+/pvextractor/extractor/mapping/triangulate_modules.py:379: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/pose_graph.pkl'>
+  pickle.dump(pose_graph, open(os.path.join(mapping_root, "pose_graph.pkl"), "wb"))
+/pvextractor/extractor/mapping/triangulate_modules.py:380: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/module_corners.pkl'>
+  pickle.dump(module_corners, open(os.path.join(mapping_root, "module_corners.pkl"), "wb"))
+/pvextractor/extractor/mapping/triangulate_modules.py:383: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/modules.pkl'>
+  os.path.join(mapping_root, "modules.pkl"), "wb"))
+/pvextractor/extractor/mapping/triangulate_modules.py:385: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/pv-drone-inspect-test-f1o5wz88/mapping/module_geolocations.geojson' mode='w' encoding='UTF-8'>
+  open(os.path.join(mapping_root, "module_geolocations.geojson"), "w"))
+ok
+
+======================================================================
+FAIL: test_run (tests.integration.test_prepare_opensfm.TestPrepareOpensfm)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/pvextractor/tests/integration/test_prepare_opensfm.py", line 61, in test_run
+    os.path.join(self.ground_truth_dir, "cluster_000000", "images")
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 43 tests in 638.596s
+
+FAILED (failures=1)
+2026-12-20 15:55:49,027 INFO: Removed outliers: 4
+2026-12-20 15:55:49,038 INFO: -------------------------------------------------------
+W1220 15:55:49.302157  7061 preprocessor.cc:62] Specified options.num_threads: 16 exceeds maximum available from the threading model Ceres was compiled with: 2.  Bounding to maximum number available.
+2026-12-20 15:55:51,378 DEBUG: Ceres Solver Report: Iterations: 13, Initial cost: 1.077701e+03, Final cost: 1.066900e+03, Termination: CONVERGENCE
+2026-12-20 15:55:51,494 INFO: Removed outliers: 0
+2026-12-20 15:55:51,616 INFO: Reconstruction 0: 19 images, 10917 points
+2026-12-20 15:55:51,616 INFO: 1 partial reconstructions in total.
+Files in /tmp/pv-drone-inspect-test-28cgtvbf/cluster_000000/images and tests/integration/data/mapping/cluster_000000/images that are not equal: ['frame_000000.jpg', 'frame_000001.jpg', 'frame_000002.jpg', 'frame_000005.jpg', 'frame_000008.jpg', 'frame_000011.jpg', 'frame_000014.jpg', 'frame_000017.jpg', 'frame_000020.jpg', 'frame_000023.jpg', 'frame_000026.jpg', 'frame_000028.jpg', 'frame_000030.jpg', 'frame_000032.jpg', 'frame_000034.jpg', 'frame_000036.jpg', 'frame_000038.jpg', 'frame_000041.jpg', 'frame_000044.jpg']
+ 
+ ############################################################################## 
+ #                                                                            # 
+ #               STARTING 3fe2cabd-a4e7-3e6c-88d7-2a02ae02c825                # 
+ #                                                                            # 
+ ############################################################################## 
+ executing: bash

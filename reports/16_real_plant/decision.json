@@ -1,0 +1,23 @@
+{
+ "best_hours": 1.09,
+ "go": false,
+ "gpu_cpu_agreement": {
+  "cpu_detections": 3319,
+  "frames": 100,
+  "gpu_detections": 3319,
+  "same_count": 100
+ },
+ "limit_hours": 8.0,
+ "protocol_sha256": "24afdd12bc4ff7e78fb6b452c9011202e73995d57adab9e33edd10917884e2df",
+ "reasons": [
+  "PV Hawk's own tests did not all pass in the container"
+ ],
+ "tests": {
+  "exit_code": 1,
+  "minutes": 10.8,
+  "passed": false,
+  "ran": 43,
+  "seconds": 638.596,
+  "verdict": "FAILED"
+ }
+}

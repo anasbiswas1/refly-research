@@ -1,0 +1,36 @@
+{
+ "exec_mode": "F3",
+ "gpu_in_container": true,
+ "host": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "host_cpus": 2,
+ "host_gpu": "Tesla T4, 580.82.07, 15360 MiB",
+ "hub_digest": "sha256:d36c95736e26645aed34173433a9d935f395a4ad1dfd6e087beadc38dc4106cc",
+ "image": "lubo1994/pv-hawk:v1.0.0",
+ "opensfm_built": [
+  "build/lib/opensfm/pybundle.cpython-36m-x86_64-linux-gnu.so",
+  "build/lib/opensfm/pydense.cpython-36m-x86_64-linux-gnu.so",
+  "build/lib/opensfm/pyfeatures.cpython-36m-x86_64-linux-gnu.so",
+  "build/lib/opensfm/pygeo.cpython-36m-x86_64-linux-gnu.so",
+  "build/lib/opensfm/pygeometry.cpython-36m-x86_64-linux-gnu.so",
+  "build/lib/opensfm/pymap.cpython-36m-x86_64-linux-gnu.so",
+  "build/lib/opensfm/pyrobust.cpython-36m-x86_64-linux-gnu.so",
+  "build/lib/opensfm/pysfm.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pybundle.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pydense.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pyfeatures.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pygeo.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pygeometry.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pymap.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pyrobust.cpython-36m-x86_64-linux-gnu.so",
+  "opensfm/pysfm.cpython-36m-x86_64-linux-gnu.so"
+ ],
+ "python_in_image": "executing:",
+ "setup_minutes": 4.3,
+ "source_commit": "12f58b419999a52af00ea35dacd79dae652be3f1",
+ "stored_manifest": "sha256:e6e1dfb76c22b51d9b1a48b08eb846a054f04e01a94ee865bfdbea2347b91a34",
+ "tensorflow_in_image": "bash",
+ "udocker": [
+  "version: 1.3.17",
+  "tarball: https://download.a.incd.pt/udocker/udocker-englib-1.2.11.tar.gz https://raw.githubusercontent.com/jorge-lip/udocker-builds/master/tarballs/udocker-englib-1.2.11.tar.gz"
+ ]
+}

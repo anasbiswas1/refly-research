@@ -1,0 +1,5 @@
+processor,frames,ok,run_s,detections
+gpu,20,True,33.22,382
+gpu,100,True,73.32,3319
+cpu,20,True,182.45,382
+cpu,100,True,737.16,3319

@@ -134,3 +134,9 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- figures-15 -->
 
 [Figure record](../reports/15_house/figures.json): after a review against the earlier figures, Figure 1 shows the paid products that are kept, the camera case and the algorithm numbers of the manuscript (1 option families, 2 flight test, 3 price search, 4 independent checks, 5 exact count and price, 6 refusal group, 7 acting on a plan); Figure 2A has its axis title again; Figure 5 shows the end values 432 and 431 and says that 431 is the count without a cap; Figure 6 has one key per panel and draws the counts without a limit as dashed lines; Figures 3 and 7 say "revoked" as the captions do. No number changed.
+
+## Real plant, data and software
+
+<!-- real-plant-16 -->
+
+[Decision](../reports/16_real_plant/summary.md): no-go (PV Hawk's own tests did not all pass in the container). Two public thermal scans of the same twelve rows of a real solar plant (PV Hawk release v1.0.0) and PV Hawk's own image, run through udocker; projected detector time for both scans 1.1 h, limit 8 h.

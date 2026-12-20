@@ -1,0 +1,3 @@
+processor,seconds_per_frame,startup_s,hours_both_scans
+gpu,0.501,23.2,1.09
+cpu,6.934,43.8,15.09
