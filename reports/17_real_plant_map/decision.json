@@ -1,0 +1,13 @@
+{
+ "cross_scan": {
+  "matched": 2377,
+  "max_m": 6.333,
+  "median_m": 0.633,
+  "p90_m": 1.184
+ },
+ "go": true,
+ "min_modules": 100,
+ "min_registered": 0.8,
+ "protocol_sha256": "75bc07258e6bf8faf8290ed211c609ca63f2048b7efc928281c7b2682ffeeccb",
+ "reasons": []
+}

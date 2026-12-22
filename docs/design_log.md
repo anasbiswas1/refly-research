@@ -152,3 +152,9 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- real-plant-16c -->
 
 [Finding](../reports/16c_real_plant_cause/summary.md): with undistort=True, the setting before PV Hawk commit a92923e (26 January 2022), the images are the same as the authors' reference images of 20 January 2022. The no-go records of notebooks 16 and 16b are unchanged.
+
+## Real plant, PV Hawk on both scans
+
+<!-- real-plant-17 -->
+
+[Results](../reports/17_real_plant_map/summary.md): PV Hawk ran unchanged on both public scans. Scan A: 2377 modules refined, 768 of 768 keyframes in the largest reconstruction. Scan B: 2373 modules, 2361 of 2361 keyframes. Gate for notebook 18: go.

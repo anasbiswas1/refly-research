@@ -1,0 +1,13 @@
+{
+ "files": {
+  "figures/17_real_plant_map/real_plant_map.pdf": "ad439fc341e0f786abeb9b382322e5e67775a67d2b81e4d477eb13afdcc311b6",
+  "figures/17_real_plant_map/real_plant_map.png": "296f8c68ae35cf0fc7d851845d2bbfb9e9a9624721bf34398b6c35774f70e317",
+  "reports/17_real_plant_map/decision.json": "93646221bca891be0b4224491f7939333b8133a74d1af5b68899c985a6004ea8",
+  "reports/17_real_plant_map/modules_scan_A.geojson": "de0cd624ec4a6fd1dbc9fb87ab910dfe9256b247e353cb0b56b9ed9366bdc4a5",
+  "reports/17_real_plant_map/modules_scan_B.geojson": "f099902852be35041afeab5606d80272b84ef735fcc9f2af41606c60a52a5699",
+  "reports/17_real_plant_map/scans.csv": "a65966f0ddcacb11b1607fbf148997d96cd1f49f155b23d0bd4fb68a8fad9200",
+  "reports/17_real_plant_map/steps.csv": "ddea87a96e1d24dfb8f4de1268595d6d5fe3f37e2c7db0f5e33274279217f28a",
+  "reports/17_real_plant_map/summary.md": "aced509c909348feca283690ed8805b1cf6bfee5ceb9a5d99215b07a2d9e76a2"
+ },
+ "stage": "17_real_plant_map"
+}
