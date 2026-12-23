@@ -1,0 +1,5 @@
+method,status,frames_reprocessed,new_flights,price,seconds,exact_search
+REFLY,processing only,354,0,708.0,64.736,False
+Exact optimum (MILP),limit,,,,132.937,
+Trip-aware greedy,found,355,0,710.0,40.281,
+Reprocess every frame,valid,2197,0,4394.0,0.0,

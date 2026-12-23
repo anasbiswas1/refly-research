@@ -1,0 +1,47 @@
+{
+ "join": {
+  "matched": 1332,
+  "modules_A": 2377,
+  "modules_B": 2373,
+  "residual_median_m": 0.719,
+  "residual_p90_m": 1.532,
+  "shift_east_m": -0.057,
+  "shift_north_m": 0.835,
+  "shift_up_m": 5.986
+ },
+ "keyframes": {
+  "A": 768,
+  "B": 2361
+ },
+ "panels": 1332,
+ "panels_without_pair": 0,
+ "plan": {
+  "flights": 0,
+  "frames": 354,
+  "price": 708.0,
+  "seconds": 64.736,
+  "status": "processing only"
+ },
+ "replay": {
+  "cost": 724.0,
+  "frames": 362,
+  "panels_confirmed": 1331,
+  "rounds": 3,
+  "views_planned_round1": 4716,
+  "views_recovered_round1": 4701
+ },
+ "second_way": null,
+ "service_b": {
+  "checkpoint": "sam_vit_h_4b8939.pth",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "model": "vit_h",
+  "points_per_side": 32,
+  "scale": 1,
+  "sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+  "torch": "2.14.1+cu130",
+  "way": "default"
+ },
+ "views_precision": 0.9753,
+ "views_recall": 0.9991
+}

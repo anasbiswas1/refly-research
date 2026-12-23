@@ -158,3 +158,8 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 <!-- real-plant-17 -->
 
 [Results](../reports/17_real_plant_map/summary.md): PV Hawk ran unchanged on both public scans. Scan A: 2377 modules refined, 768 of 768 keyframes in the largest reconstruction. Scan B: 2373 modules, 2361 of 2361 keyframes. Gate for notebook 18: go.
+
+<!-- real-plant-18 -->
+## Notebook 18: REFLY on the real plant
+
+Panels 1332; M1 precision 0.975, recall 0.999; plan processing only (354 frames, 0 flights, price 708.0); replay 1331 of 1332 panels confirmed in 3 round(s).

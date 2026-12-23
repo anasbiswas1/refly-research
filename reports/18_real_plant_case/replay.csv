@@ -1,0 +1,4 @@
+round,frames_added,frames_total,trips_planned,views_planned,views_recovered,panels_confirmed,panels,cost,panels_without_option,way
+1,354,354,0,4716,4701,1325,1332,708.0,0,default
+2,6,360,0,116,113,1330,1332,720.0,0,default
+3,2,362,0,10,9,1331,1332,724.0,,default
