@@ -63,3 +63,28 @@ The current manuscript uses these files:
 - **Figure 5.** The flight budget. [PDF](../figures/15_house/budget.pdf) · [PNG](../figures/15_house/budget.png)
 - **Figure 6.** Larger farms. [PDF](../figures/15_house/scale.pdf) · [PNG](../figures/15_house/scale.png)
 - **Figure 7.** A refusal group. [PDF](../figures/15_house/groups.pdf) · [PNG](../figures/15_house/groups.png)
+
+<!-- manuscript-19 -->
+
+## The manuscript's tables and figures
+
+The table numbers at the top of this page follow notebook 10. The manuscript now numbers its tables and figures as
+below; each line names the records that hold the numbers.
+
+- **Table 1.** Planning outcomes at two seconds. [CSV](../reports/10_evidence/tables/T1_planners.csv)
+- **Table 2.** Incremental work on the paired successes. [CSV](../reports/10_evidence/tables/T2_savings.csv)
+- **Table 3.** Larger farms without a flight limit. [CSV](../reports/11_scale/no_limit.csv)
+- **Table 4.** Refusal groups in both studies. [CSV](../reports/13_refusal_groups/census_table.csv)
+- **Table 5.** Answers on the larger farms by method. [Two-flight limit](../reports/11_scale/two_flight.csv) · [No limit](../reports/11_scale/no_limit.csv) · [Timed again with refusal groups](../reports/13_refusal_groups/summary.md)
+- **Table 6.** Verified completions under simulated failures. [CSV](../reports/10_evidence/tables/T5_execution.csv)
+- **Table 7.** The real plant after P0 is revoked: the plans and the replay. [Plans](../reports/19_real_plant_full/plan.csv) · [Replay](../reports/19_real_plant_full/replay.csv)
+- **Table 8.** The real plant with fewer stored frames. [Summary](../reports/19_real_plant_full/fewer_frames.csv) · [Draws](../reports/19_real_plant_full/draws.csv)
+- **Table S1.** Service withdrawals by farm design. [Per-farm records](../reports/06_confirmation/service_farms.csv)
+- **Table S2.** Planning times and proof status. [CSV](../reports/10_evidence/tables/S2_timing.csv)
+- **Table S3.** Changing one flight rule at a time. [CSV](../reports/10_evidence/tables/T4_sensitivity.csv)
+- **Table S4.** Charges on all cases and joint completions. [CSV](../reports/10_evidence/tables/T6_charges.csv)
+- **Figures 1 to 7.** As listed above (notebook 15).
+- **Figure 8.** The steps of the real-plant case. [PDF](../figures/19_real_plant_full/real_plant_steps.pdf) · [PNG](../figures/19_real_plant_full/real_plant_steps.png)
+- **Figure 9.** The real plant after the replay. [PDF](../figures/19_real_plant_full/real_plant_full.pdf) · [PNG](../figures/19_real_plant_full/real_plant_full.png)
+
+Real-plant records: [notebook 17, the maps](../reports/17_real_plant_map/summary.md) · [notebook 18, first case](../reports/18_real_plant_case/summary.md) · [notebook 19, the whole plant](../reports/19_real_plant_full/summary.md). Notebook 18 paired modules by nearest centre; notebook 19 shows that this joined most modules with their neighbour and replaces its panel results.

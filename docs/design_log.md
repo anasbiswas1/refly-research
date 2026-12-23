@@ -163,3 +163,8 @@ The two-flight limit matters for the number of feasible plans. Savings in flight
 ## Notebook 18: REFLY on the real plant
 
 Panels 1332; M1 precision 0.975, recall 0.999; plan processing only (354 frames, 0 flights, price 708.0); replay 1331 of 1332 panels confirmed in 3 round(s).
+
+<!-- real-plant-19 -->
+## Notebook 19: the real plant as a whole
+
+Panels 2373 by line and position (notebook 18's rule: 337 of 1332 pairs the same module); thermal check decisive True at shift 0; REFLY 0 flights, 539 frames, price 1078.0; flying again: new flights at least 79 (count open; the best plan found needs 202); replay 2371 of 2373 panels confirmed in 3 round(s).

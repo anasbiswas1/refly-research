@@ -1,0 +1,6 @@
+method,status,frames_reprocessed,new_flights,flights_at_least,flights_best_found,price,price_proved,lower_bound,seconds,seconds_to_flight_count,panels,panels_without_pair
+REFLY,best found,539,0,0,0,1078.0,False,760.0,479.543,14.678,2373,0
+Trip-aware greedy,found,530,0,,0,1060.0,,,157.842,,2373,0
+Reprocess every frame,valid,3122,0,,0,6244.0,,,0.0,,2373,0
+Flying again,count open,,,79,202,,False,,128.847,128.847,2373,0
+MILP,limit,,,,,,,,125.384,,2373,0

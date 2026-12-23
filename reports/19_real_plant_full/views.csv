@@ -1,0 +1,4 @@
+scan,keyframes,panels,views,detections,views_with_detection,precision,recall
+A,768,2373,26755,26305,26291,0.9827,0.9995
+B,2361,2373,18818,18142,18118,0.9628,0.9987
+both,3129,2373,45573,44447,44409,0.9745,0.9991

@@ -1,0 +1,218 @@
+{
+ "case": {
+  "blocks": 192,
+  "carried_with_rotation": 768,
+  "fit_left_median_m": 0.196,
+  "fit_left_p90_m": 0.375,
+  "frames_A": 768,
+  "frames_B": 2361,
+  "trips": 672,
+  "trips_over_four_blocks": 96,
+  "trips_over_two_blocks": 192,
+  "views_disagree": 0,
+  "views_engine": 45573,
+  "views_opencv": 45573
+ },
+ "fewer_stored_frames": [
+  {
+   "draws": 1,
+   "flights_saved_mean": 79.0,
+   "flying_again_at_least": 79,
+   "flying_again_flights": null,
+   "greedy_extra_flights": 0,
+   "greedy_flights_mean": 0.0,
+   "greedy_more_flights": 0,
+   "greedy_without_plan": 0,
+   "panels_left_out_max": 0,
+   "refly_count_open": 0,
+   "refly_flights_max": 0,
+   "refly_flights_mean": 0.0,
+   "refly_flights_min": 0,
+   "share_kept": 1.0
+  },
+  {
+   "draws": 10,
+   "flights_saved_mean": 78.3,
+   "flying_again_at_least": 79,
+   "flying_again_flights": null,
+   "greedy_extra_flights": 0,
+   "greedy_flights_mean": 0.7,
+   "greedy_more_flights": 0,
+   "greedy_without_plan": 0,
+   "panels_left_out_max": 0,
+   "refly_count_open": 0,
+   "refly_flights_max": 1,
+   "refly_flights_mean": 0.7,
+   "refly_flights_min": 0,
+   "share_kept": 0.75
+  },
+  {
+   "draws": 10,
+   "flights_saved_mean": 42.5,
+   "flying_again_at_least": 79,
+   "flying_again_flights": null,
+   "greedy_extra_flights": 85,
+   "greedy_flights_mean": 45.0,
+   "greedy_more_flights": 10,
+   "greedy_without_plan": 0,
+   "panels_left_out_max": 0,
+   "refly_count_open": 0,
+   "refly_flights_max": 39,
+   "refly_flights_mean": 36.5,
+   "refly_flights_min": 33,
+   "share_kept": 0.25
+  }
+ ],
+ "gate": {
+  "go": true,
+  "reason": "the thermal images agree with the matching by line and position"
+ },
+ "matching": {
+  "lines": 24,
+  "lines_left_out_A": [],
+  "lines_left_out_B": [],
+  "modules_A": 2377,
+  "modules_B": 2373,
+  "only_A": 4,
+  "only_B": 0,
+  "panels": 2373,
+  "per_line": 99,
+  "rows": 12,
+  "spacing_A_m": 1.0197,
+  "spacing_B_m": 1.0158,
+  "strays_A": 1,
+  "strays_B": 0
+ },
+ "notebook_18_pairs": {
+  "neighbour": 977,
+  "other": 18,
+  "pairs": 1332,
+  "same_module": 337,
+  "shift_east_m": -0.057,
+  "shift_north_m": 0.835
+ },
+ "panels": 2373,
+ "plan": [
+  {
+   "flights_at_least": 0,
+   "flights_best_found": 0,
+   "frames_reprocessed": 539,
+   "lower_bound": 760.0,
+   "method": "REFLY",
+   "new_flights": 0,
+   "panels": 2373,
+   "panels_without_pair": 0,
+   "price": 1078.0,
+   "price_proved": false,
+   "seconds": 479.543,
+   "seconds_to_flight_count": 14.678,
+   "status": "best found"
+  },
+  {
+   "flights_at_least": null,
+   "flights_best_found": 0,
+   "frames_reprocessed": 530,
+   "lower_bound": null,
+   "method": "Trip-aware greedy",
+   "new_flights": 0,
+   "panels": 2373,
+   "panels_without_pair": 0,
+   "price": 1060.0,
+   "price_proved": null,
+   "seconds": 157.842,
+   "seconds_to_flight_count": null,
+   "status": "found"
+  },
+  {
+   "flights_at_least": null,
+   "flights_best_found": 0,
+   "frames_reprocessed": 3122,
+   "lower_bound": null,
+   "method": "Reprocess every frame",
+   "new_flights": 0,
+   "panels": 2373,
+   "panels_without_pair": 0,
+   "price": 6244.0,
+   "price_proved": null,
+   "seconds": 0.0,
+   "seconds_to_flight_count": null,
+   "status": "valid"
+  },
+  {
+   "flights_at_least": 79,
+   "flights_best_found": 202,
+   "frames_reprocessed": null,
+   "lower_bound": null,
+   "method": "Flying again",
+   "new_flights": null,
+   "panels": 2373,
+   "panels_without_pair": 0,
+   "price": null,
+   "price_proved": false,
+   "seconds": 128.847,
+   "seconds_to_flight_count": 128.847,
+   "status": "count open"
+  },
+  {
+   "flights_at_least": null,
+   "flights_best_found": null,
+   "frames_reprocessed": null,
+   "lower_bound": null,
+   "method": "MILP",
+   "new_flights": null,
+   "panels": 2373,
+   "panels_without_pair": 0,
+   "price": null,
+   "price_proved": null,
+   "seconds": 125.384,
+   "seconds_to_flight_count": null,
+   "status": "limit"
+  }
+ ],
+ "replay": {
+  "cost": 1118.0,
+  "frames": 559,
+  "panels_confirmed": 2371,
+  "rounds": 3,
+  "views_planned_round1": 8515,
+  "views_recovered_round1": 8452
+ },
+ "second_way": null,
+ "service_p1": {
+  "checkpoint": "sam_vit_h_4b8939.pth",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "model": "vit_h",
+  "points_per_side": 32,
+  "scale": 1,
+  "sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+  "torch": "2.14.1+cu130",
+  "way": "default"
+ },
+ "spacing_check": {
+  "best_shift_0": 21,
+  "lines": 22,
+  "mean": {
+   "+0": 0.317,
+   "+1": 0.173,
+   "+2": -0.062,
+   "-1": 0.123,
+   "-2": -0.079
+  }
+ },
+ "thermal_check": {
+  "best_shift": 0,
+  "best_shift_0": 24,
+  "decisive": true,
+  "lines": 24,
+  "mean": {
+   "+0": 0.763,
+   "+1": 0.012,
+   "+2": -0.119,
+   "-1": 0.214,
+   "-2": -0.053
+  }
+ },
+ "views_precision": 0.9745,
+ "views_recall": 0.9991
+}

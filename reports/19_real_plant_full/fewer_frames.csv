@@ -1,0 +1,4 @@
+share_kept,draws,refly_flights_mean,refly_flights_min,refly_flights_max,refly_count_open,greedy_flights_mean,greedy_without_plan,greedy_more_flights,greedy_extra_flights,flying_again_flights,flying_again_at_least,flights_saved_mean,panels_left_out_max
+1.0,1,0.0,0,0,0,0.0,0,0,0,,79,79.0,0
+0.75,10,0.7,0,1,0,0.7,0,0,0,,79,78.3,0
+0.25,10,36.5,33,39,0,45.0,0,10,85,,79,42.5,0
